@@ -1,3 +1,4 @@
+import {createGp2Views} from './gp2-ui.js';
 const $=id=>document.getElementById(id);
 let showStudentId=false; let user=null,config={},view='home',lang=localStorage.getItem('lang')||'ar',eventSource=null,ticketCategory='general';
 const newChat=()=>({turns:[],pending:false,error:'',category:'general',refresh:null,allowCloudChat:false});
@@ -6,13 +7,15 @@ let ticketDraft=null;
 let authState={mode:'login',email:'',demoCode:''};
 const tx=(ar,en)=>lang==='ar'?ar:en;
 const labels={registration:['التسجيل','Registration'],course:['المواد','Courses'],account:['الدعم التقني','Account / IT'],schedule:['الجدول','Schedule'],student_affairs:['شؤون الطلبة','Student affairs'],medical:['المركز الصحي','Medical'],mental_health:['الإرشاد النفسي','Counseling'],general:['عام','General'],open:['مفتوح','Open'],in_progress:['قيد المعالجة','In progress'],closed:['مغلق','Closed'],low:['منخفضة','Low'],normal:['عادية','Normal'],high:['عالية','High'],requested:['مطلوب','Requested'],approved:['مقبول','Approved'],declined:['مرفوض','Declined']};
-const label=k=>labels[k]?.[lang==='ar'?0:1]||k;
+Object.assign(labels,{academic:['الشؤون الأكاديمية','Academic'],technical:['الدعم التقني','Technical'],financial:['الشؤون المالية','Financial'],scheduling:['الجداول','Scheduling'],facilities:['المرافق والخدمات','Facilities'],it:['مركز الحاسوب','Computer center'],finance:['الدائرة المالية','Finance'],medium:['متوسطة','Medium'],critical:['حرجة','Critical'],updated:['آخر تحديث','Last updated'],created:['الأحدث إنشاءً','Newest'],priority:['الأولوية','Priority'],oldest:['الأقدم','Oldest']});
+const label=k=>k===''?tx('الكل','All'):labels[k]?.[lang==='ar'?0:1]||config.departments?.find(d=>d.id===k)?.[lang==='ar'?'ar':'en']||k;
+let fieldSequence=0;
 function el(tag,attrs={},...children){const n=document.createElement(tag);for(const [k,v] of Object.entries(attrs)){if(k==='class')n.className=v;else if(k==='on')for(const [event,fn] of Object.entries(v))n.addEventListener(event,fn);else if(k==='text')n.textContent=v;else if(k==='checked')n.checked=v;else if(v!==false&&v!=null)n.setAttribute(k,v===true?'':String(v))}for(const child of children.flat(Infinity)){if(child!=null)n.append(child instanceof Node?child:document.createTextNode(String(child)))}return n}
 const p=(s,cls='')=>el('p',{class:cls},s);
 const btn=(text,fn,cls='')=>el('button',{type:'button',class:cls,on:{click:fn}},text);
 const panel=(...children)=>el('section',{class:'panel'},...children);
-const field=(text,name,type='text',other={})=>el('div',{},el('label',{for:name},text),el(type==='textarea'?'textarea':'input',{id:name,name,type:type==='textarea'?null:type,...other}));
-function dropdown(title,name,values,selected){const s=el('select',{name,id:name},values.map(k=>el('option',{value:k},label(k))));if(selected)s.value=selected;return el('div',{},el('label',{for:name},title),s)}
+const field=(text,name,type='text',other={})=>{const fieldId=name+'-'+ ++fieldSequence;return el('div',{},el('label',{for:fieldId},text),el(type==='textarea'?'textarea':'input',{id:fieldId,name,type:type==='textarea'?null:type,...other}))};
+function dropdown(title,name,values,selected){const fieldId=name+'-'+ ++fieldSequence;const s=el('select',{name,id:fieldId},values.map(k=>el('option',{value:k},label(k))));if(selected)s.value=selected;return el('div',{},el('label',{for:fieldId},title),s)}
 const values=form=>Object.fromEntries(new FormData(form).entries());
 function message(target,text,good=false){target.replaceChildren(el('div',{class:good?'success':'error',role:'status'},text))}
 function form(fields,submit,action){const status=el('div');const button=el('button',{type:'submit'},submit);const f=el('form',{},...fields,el('div',{class:'actions'},button),status);f.addEventListener('submit',async e=>{e.preventDefault();button.disabled=true;status.replaceChildren();try{await action(values(f),status,f)}catch(err){message(status,err.message)}finally{button.disabled=false}});return f}
@@ -119,7 +122,7 @@ function authScreen(mode='login',email='',demoCode=''){
  $('app').replaceChildren(el('div',{class:'login-layout'},identity,box));
  $('app').removeAttribute('aria-busy');
 }
-const navItems=()=>user.role==='student'?[['home',tx('الرئيسية','Home')],['assistant',tx('المساعد الذكي','Assistant')],['tickets',tx('طلباتي','My tickets')],['new',tx('طلب جديد','New ticket')],['appointments',tx('المواعيد','Appointments')],['notifications',tx('الإشعارات','Notifications')]]:[['home',tx('الرئيسية','Overview')],['tickets',tx('الطلبات','Tickets')],['appointments',tx('المواعيد','Appointments')],['notifications',tx('الإشعارات','Notifications')],...(user.role==='admin'?[['knowledge',tx('قاعدة المعرفة','Knowledge base')],['staff',tx('الموظفون','Staff')],['audit',tx('سجل النشاط','Audit log')]]:[])];
+const navItems=()=>user.role==='student'?[['home',tx('الرئيسية','Home')],['assistant',tx('المساعد الذكي','Assistant')],['tickets',tx('طلباتي','My tickets')],['new',tx('طلب جديد','New ticket')],['dataset',tx('شارك بمثال بحثي','Research example')],['appointments',tx('المواعيد','Appointments')],['notifications',tx('الإشعارات','Notifications')]]:[['home',tx('الرئيسية','Overview')],['tickets',tx('الطلبات','Tickets')],['incidents',tx('الحوادث المشتركة','Incidents')],['sla',tx('المهل والتصعيد','Deadlines')],['appointments',tx('المواعيد','Appointments')],['notifications',tx('الإشعارات','Notifications')],...(user.role==='admin'?[['knowledge',tx('قاعدة المعرفة','Knowledge base')],['faqs',tx('الحلول المعتمدة','Approved solutions')],['dataset',tx('بيانات البحث','Research data')],['staff',tx('الموظفون','Staff')],['departments',tx('الأقسام','Departments')],['audit',tx('سجل النشاط','Audit log')]]:[])];
 function connect(){eventSource?.close();eventSource=new EventSource('/api/events');eventSource.addEventListener('update',()=>{const n=$('live');if(n)n.textContent=tx('● تحديث جديد','● New update');if(['home','notifications'].includes(view)||(view==='tickets'&&![...document.querySelectorAll('#view textarea')].some(t=>t.value.trim())))render()})}
 let renderNum=0;
 async function render(){
@@ -162,7 +165,7 @@ function studentServices(){
 }
 const screens={
  async home(){
-  if(user.role!=='student'){const a=await api('/analytics');const stats=el('div',{class:'stats'},...[[tx('الطلبات','Total tickets'),a.total],[tx('أولوية عالية','High priority'),a.highPriority],[tx('التقييم','Rating'),a.averageRating?.toFixed(1)||'—']].map(([l,v])=>el('div',{class:'stat'},el('strong',{},v),p(l,'muted'))));return el('div',{},el('section',{class:'hero'},el('div',{class:'eyebrow'},'OPERATIONS / ANALYTICS'),el('h1',{},tx('لوحة الإدارة','Support operations')),p(tx('تابع الطلبات والإحصائيات حسب صلاحيات قسمك.','Monitor and prioritize requests within your authorized department.'))),stats,el('div',{class:'dashboard-grid'},panel(el('h2',{},tx('حسب القسم','By category')),...Object.entries(a.byCategory).map(([k,v])=>el('div',{class:'list-item'},el('div',{class:'row'},el('span',{class:'flex'},label(k)),el('strong',{},v)),el('progress',{value:v,max:Math.max(1,a.total)})))),panel(el('h2',{},tx('تحليل مختصر','Summary')),p(a.summary||a.insight),el('span',{class:'tag'},a.mode||'local'),...Object.entries(a.byStatus).map(([k,v])=>p(label(k)+': '+v)))));}
+  if(user.role!=='student')return gp2Views.dashboard();
   const tickets=await api('/tickets');
   const stats=[[tx('كل الطلبات','All requests'),tickets.length],[tx('قيد المتابعة','Active'),tickets.filter(t=>t.status!=='closed').length],[tx('تم الحل','Resolved'),tickets.filter(t=>t.status==='closed').length]];
   return el('div',{},el('section',{class:'hero'},el('h1',{},tx('أهلًا، ','Welcome, ')+user.name),
@@ -260,55 +263,21 @@ const screens={
    cloudConsent ? el('label',{class:'muted'},cloudConsent,' ',tx('استخدم OpenAI وأرسِل له رسالتي وآخر ٦ رسائل من هذه المحادثة','Use OpenAI and share this message and up to six recent messages from this chat')) : null,
    el('div',{class:'assistant-footer'},p(tx('لا تشارك كلمات المرور أو المعلومات الشخصية.','Keep passwords and personal information private.'),'muted')));
  },
- async new(){
-  const category=ticketCategory;
-  const draft=ticketDraft;
-  ticketCategory='general';
-  ticketDraft=null;
-  const suggestion=el('div');
-  const f=form([
-   field(tx('عنوان المشكلة','Title'),'title','text',{required:true,maxlength:150}),
-   field(tx('وصف المشكلة','Description'),'description','textarea',{required:true,maxlength:5000}),
-   dropdown(tx('القسم','Category'),'category',config.categories,category),
-   dropdown(tx('الأولوية','Priority'),'priority',['low','normal','high'],'normal'),
-   field(tx('المرفقات (ملفان، 3MB لكل واحد)','Attachments (two, 3MB each)'),'files','file',{multiple:true,accept:'image/png,image/jpeg,application/pdf,text/plain'})
-  ],tx('إرسال الطلب','Submit ticket'),async(data,status,form)=>{
-   const files=await Promise.all([...form.elements.files.files].map(downloadFile));
-   await api('/tickets',{...data,files});view='tickets';render();
-  });
-  if(draft){f.elements.title.value=draft.title;f.elements.description.value=draft.description}
-  return panel(el('h2',{},tx('إنشاء طلب دعم','Create support ticket')),
-   p(draft ? tx('هذه مسودة من المحادثة. راجع القسم والوصف واحذف أي معلومة خاصة قبل الإرسال.','This draft came from the chat. Review the category and description and remove any private information before sending.') : tx('اختر القسم والأولوية المناسبين لمشكلتك.','Choose the category and priority for your issue.'),'muted'),
-   btn(tx('✦ اقتراح القسم والأولوية','✦ Suggest category & priority'),async()=>{
-    try {
-     const r=await api('/classify',{text:f.elements.title.value+' '+f.elements.description.value});
-     f.elements.category.value=r.category;f.elements.priority.value=r.priority;
-     message(suggestion,label(r.category)+' · '+label(r.priority),true);
-    } catch(error){message(suggestion,error.message)}
-   },'secondary'),suggestion,f);
- },
- async tickets(){const all=await api('/tickets');const list=el('div');const search=el('input',{placeholder:tx('ابحث بعنوان أو قسم','Search title or category'),'aria-label':'Search tickets'});const filter=el('select',{'aria-label':'Filter status'},['all','open','in_progress','closed'].map(k=>el('option',{value:k},k==='all'?tx('الكل','All'):label(k))));const update=()=>{const filtered=all.filter(t=>(filter.value==='all'||t.status===filter.value)&&(t.title+' '+label(t.category)).toLowerCase().includes(search.value.toLowerCase()));list.replaceChildren(...(filtered.length?filtered.map(ticketCard):[p(tx('لا يوجد طلبات','No tickets'),'empty')]))};search.addEventListener('input',update);filter.addEventListener('change',update);update();return panel(el('div',{class:'row'},el('h2',{class:'flex'},tx('طلبات الدعم','Support tickets')),btn(tx('تحديث','Refresh'),()=>render(),'secondary'),user.role!=='student'?btn(showStudentId?tx('إخفاء الرقم الجامعي','Hide university ID'):tx('إظهار الرقم الجامعي','Show university ID'),()=>{showStudentId=!showStudentId;render()},'secondary'):null),el('div',{class:'formrow'},search,filter),list)},
- async appointments(){const list=await api('/appointments');return panel(el('h2',{},tx('المواعيد','Appointments')),user.role==='student'?form([dropdown(tx('القسم','Department'),'department',config.categories,'general'),field(tx('الوقت المقترح','Requested date and time'),'when','datetime-local',{required:true}),field(tx('ملاحظة','Note'),'note','textarea',{maxlength:500})],tx('طلب موعد','Request appointment'),async d=>{await api('/appointments',{...d,when:new Date(d.when).toISOString()});render()}):null,...list.map(a=>el('div',{class:'ticket'},el('strong',{},label(a.department)),p(date(a.requested_at)+' · '+label(a.status)),p(a.note),user.role!=='student'&&a.status==='requested'?el('div',{class:'actions'},btn(tx('قبول','Approve'),async()=>{await api('/appointments/status',{id:a.id,status:'approved'});render()}),btn(tx('رفض','Decline'),async()=>{await api('/appointments/status',{id:a.id,status:'declined'});render()},'danger')):null)))},
+ async new(){return gp2Views.newTicket()},
+ async tickets(){return gp2Views.tickets()},
+ async incidents(){return gp2Views.incidents()},
+ async sla(){return gp2Views.sla()},
+ async faqs(){return gp2Views.faqs()},
+ async dataset(){return gp2Views.dataset()},
+ async departments(){return gp2Views.departmentSettings()},
+ async appointments(){const list=await api('/appointments');return panel(el('h2',{},tx('المواعيد','Appointments')),user.role==='student'?form([dropdown(tx('القسم','Department'),'department',config.departments.map(d=>d.id),'general'),field(tx('الوقت المقترح','Requested date and time'),'when','datetime-local',{required:true}),field(tx('ملاحظة','Note'),'note','textarea',{maxlength:500})],tx('طلب موعد','Request appointment'),async d=>{await api('/appointments',{...d,when:new Date(d.when).toISOString()});render()}):null,...list.map(a=>el('div',{class:'ticket'},el('strong',{},label(a.department)),p(date(a.requested_at)+' · '+label(a.status)),p(a.note),user.role!=='student'&&a.status==='requested'?el('div',{class:'actions'},btn(tx('قبول','Approve'),async()=>{await api('/appointments/status',{id:a.id,status:'approved'});render()}),btn(tx('رفض','Decline'),async()=>{await api('/appointments/status',{id:a.id,status:'declined'});render()},'danger')):null)))},
  async notifications(){const list=await api('/notifications');return panel(el('h2',{},tx('الإشعارات','Notifications')),btn(tx('تحديد الكل كمقروء','Mark all as read'),async()=>{await api('/notifications/read',{});render()},'secondary'),...list.map(n=>el('div',{class:'notification '+(n.read_at?'read':'')},n.message,p(date(n.created_at),'muted'))),!list.length?p(tx('لا إشعارات','No notifications'),'empty'):null)},
  async knowledge(){const docs=await api('/documents');return panel(el('h2',{},tx('قاعدة المعرفة العامة','Public knowledge base')),p(tx('أضف فقط وثائق رسمية عامة ومسموح باستخدامها، دون بيانات شخصية.','Only add approved public official documents without personal information.'),'muted'),form([field(tx('عنوان المصدر','Source title'),'title','text',{required:true}),field(tx('الرابط أو المرجع','URL or reference'),'source','text',{required:true}),field(tx('نص موثوق (أو ارفع ملفًا)','Verified text (or upload file)'),'content','textarea'),field(tx('ملف PDF أو TXT','PDF or TXT file'),'file','file',{accept:'application/pdf,text/plain'}),el('label',{},el('input',{type:'checkbox',name:'approved',required:true}),tx(' أؤكد أن المصدر عام ومصرح باستخدامه',' I confirm this source is approved and public'))],tx('إضافة مصدر','Add source'),async(data,status,f)=>{const file=f.elements.file.files[0];await api('/documents',{...data,approved:true,file:file?await downloadFile(file):null});render()}),...docs.map(d=>el('div',{class:'list-item row'},el('div',{class:'flex'},el('strong',{},d.title),p(d.source,'muted')),btn(tx('حذف','Delete'),async()=>{if(confirm(tx('حذف المصدر؟','Delete source?'))){await api('/documents/delete',{id:d.id});render()}},'danger'))))},
- async staff(){return panel(el('h2',{},tx('إضافة موظف مختص','Create department staff')),p(tx('الموظف يرى فقط طلبات قسمه؛ الإدارة العامة لا ترى الطلبات الصحية والنفسية.','Staff can only access their own department; general admins cannot view medical or counseling requests.'),'muted'),form([field(tx('الاسم','Name'),'name','text',{required:true}),field(tx('البريد','Email'),'email','email',{required:true}),field(tx('كلمة مرور مؤقتة','Temporary password'),'password','password',{required:true,minlength:10}),dropdown(tx('القسم','Department'),'department',config.categories,'general')],tx('إنشاء موظف','Create staff'),async(data,status,f)=>{await api('/staff',data);f.reset();message(status,tx('تم إنشاء الموظف','Staff account created'),true)}))},
+ async staff(){return panel(el('h2',{},tx('إضافة موظف مختص','Create department staff')),p(tx('الموظف يرى فقط طلبات قسمه؛ الإدارة العامة لا ترى الطلبات الصحية والنفسية.','Staff can only access their own department; general admins cannot view medical or counseling requests.'),'muted'),form([field(tx('الاسم','Name'),'name','text',{required:true}),field(tx('البريد','Email'),'email','email',{required:true}),field(tx('كلمة مرور مؤقتة','Temporary password'),'password','password',{required:true,minlength:10}),dropdown(tx('القسم','Department'),'department',config.departments.map(d=>d.id),'general')],tx('إنشاء موظف','Create staff'),async(data,status,f)=>{await api('/staff',data);f.reset();message(status,tx('تم إنشاء الموظف','Staff account created'),true)}))},
  async audit(){const rows=await api('/audit');return panel(el('h2',{},tx('سجل العمليات الإدارية','Administrative audit')),p(tx('يعرض عمليات إدارة المعرفة والموظفين دون محتوى الطلبات الحساسة.','Knowledge and staff actions; sensitive ticket contents are not exposed.'),'muted'),...rows.map(r=>el('div',{class:'list-item'},r.action,p(date(r.created_at),'muted'))))}
 };
-function ticketCard(t){
- const status=el('div');const controls=[];
- const reply=el('textarea',{placeholder:tx('اكتب ردًا','Write a reply'),'aria-label':'Reply'});
- if(t.status!=='closed'){controls.push(reply,el('div',{class:'actions'},btn(tx('إرسال الرد','Send reply'),async()=>{try{await api('/reply',{ticketId:t.id,message:reply.value});render()}catch(e){message(status,e.message)}}),user.role!=='student'?btn(tx('✦ اقتراح صياغة','✦ Suggest draft'),async()=>{try{reply.value=(await api('/draft',{ticketId:t.id,lang})).draft}catch(e){message(status,e.message)}},'secondary'):null))}
- if(user.role!=='student'){const sel=el('select',{'aria-label':'Ticket status'},['open','in_progress','closed'].map(s=>el('option',{value:s},label(s))));sel.value=t.status;controls.push(el('div',{class:'row'},el('div',{class:'flex'},sel),btn(tx('تحديث الحالة','Update status'),async()=>{try{await api('/status',{ticketId:t.id,status:sel.value});render()}catch(e){message(status,e.message)}},'secondary')))}
- else if(t.status==='closed'){const rate=el('select',{'aria-label':'Rating'},[1,2,3,4,5].map(n=>el('option',{value:n},'★'.repeat(n))));rate.value=t.rating||5;controls.push(el('div',{class:'row'},el('div',{class:'flex'},rate),btn(tx('تقييم','Rate'),async()=>{try{await api('/rate',{ticketId:t.id,rating:Number(rate.value)});render()}catch(e){message(status,e.message)}})))}
- const meta=[
-  [tx('القسم','Category'),label(t.category)],
-  [tx('الأولوية','Priority'),el('span',{class:'tag '+t.priority},label(t.priority))],
-  [tx('تاريخ الطلب','Created'),date(t.created_at)]
- ];
- if(t.student)meta.push([tx('الطالب','Student'),t.student.name+' · '+(showStudentId?(t.student.university_id||'—'):'••••••')]);
- const details=el('dl',{class:'record-details'},meta.map(([title,value])=>el('div',{},el('dt',{},title),el('dd',{},value))));
- return el('article',{class:'ticket'},el('div',{class:'ticket-top'},el('h3',{},t.title),el('span',{class:'tag '+t.status},label(t.status))),details,p(t.description),...t.attachments.map(f=>el('div',{},el('a',{href:'/api/download?id='+encodeURIComponent(f.id)},'↓ '+f.name))),...t.replies.map(r=>el('div',{class:'chatline'},el('strong',{},r.sender_name+' · '+date(r.created_at)),p(r.message))),...controls,status);
-}
+function ticketCard(t){return gp2Views.ticketCard(t)}
+const gp2Views=createGp2Views({el,btn,field,dropdown,tx,label,api,form,message,p,panel,date,downloadFile,user:()=>user,config:()=>config,navigate:target=>{view=target;render()},refresh:render,reloadConfig:async()=>{config=await api('/config')},takeDraft:()=>{const draft={category:ticketCategory,...ticketDraft};ticketDraft=null;ticketCategory='general';return draft}});
 (async()=>{try{config=await api('/config');user=(await api('/me')).user;if(user)connect();render();if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{})}catch(e){message($('app'),e.message)}})();
 
 
