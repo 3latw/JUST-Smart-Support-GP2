@@ -1,0 +1,23 @@
+# Changelog
+
+## 2.0.0 — 2026-12-07
+
+### Added
+
+- Trained and compared three TF-IDF classifiers, portable local SVM inference, bilingual synthetic development corpus and measured evaluation figures.
+- Four priority levels, department routing, independent assignment, history, staff overrides and student reopening.
+- Human-reviewed duplicate/incident workflows, official FAQ recommendations and recorded solution outcomes.
+- Persistent SLA reminders/escalation and generic email outbox; scoped operational charts and filters.
+- Voluntary non-identifying student research collection, administrator review/export and academic department configuration.
+- Implementation-aligned database dictionary, ER diagram, API contracts, drift checks and expanded regression tests.
+
+### Changed
+
+- GP2 categories separate finance and facilities; legacy aliases migrate to new categories. Priority `normal` becomes `medium`.
+- Staff access follows assigned department, including downloads. Protected text cannot be routed to general access by a conflicting category selection.
+- Local launcher works with the included trained model without requiring Ollama. Docker includes the model artifact.
+
+### Limits
+
+- Committed data are synthetic; actual student collection and independent evaluation remain field work.
+- Production deployment, institutional policy and real email credentials require team configuration and verification.

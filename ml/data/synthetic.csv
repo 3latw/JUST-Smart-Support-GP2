@@ -1,0 +1,961 @@
+id,description,category,priority,department,language,source,consent,group_id
+syn-registration-00-ar-0,مش قادر اسجل مادة جديدة من البوابة,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-00
+syn-registration-00-ar-1,يا جماعة مش قادر اسجل مادة جديدة من البوابة مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-00
+syn-registration-00-ar-2,مرحبا، مش قادر اسجل مادة جديدة من البوابة وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-00
+syn-registration-00-en-0,I cannot register for a course through the registration portal,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-00
+syn-registration-00-en-1,"Hey, i cannot register for a course through the registration portal. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-00
+syn-registration-00-en-2,Hello support team. I cannot register for a course through the registration portal. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-00
+syn-registration-01-ar-0,شعبة التسجيل ممتلئة وبدي اضيف المساق,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-01
+syn-registration-01-ar-1,يا جماعة شعبة التسجيل ممتلئة وبدي اضيف المساق مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-01
+syn-registration-01-ar-2,مرحبا، شعبة التسجيل ممتلئة وبدي اضيف المساق وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-01
+syn-registration-01-en-0,The course registration section is full and I need to enroll,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-01
+syn-registration-01-en-1,"Hey, the course registration section is full and I need to enroll. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-01
+syn-registration-01-en-2,Hello support team. The course registration section is full and I need to enroll. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-01
+syn-registration-02-ar-0,خيار سحب المادة مش ظاهر في نظام التسجيل,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-02
+syn-registration-02-ar-1,يا جماعة خيار سحب المادة مش ظاهر في نظام التسجيل مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-02
+syn-registration-02-ar-2,مرحبا، خيار سحب المادة مش ظاهر في نظام التسجيل وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-02
+syn-registration-02-en-0,The course withdrawal option is missing in registration,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-02
+syn-registration-02-en-1,"Hey, the course withdrawal option is missing in registration. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-02
+syn-registration-02-en-2,Hello support team. The course withdrawal option is missing in registration. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-02
+syn-registration-03-ar-0,بدي الغي تسجيل مساق قبل نهاية فترة السحب,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-03
+syn-registration-03-ar-1,يا جماعة بدي الغي تسجيل مساق قبل نهاية فترة السحب مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-03
+syn-registration-03-ar-2,مرحبا، بدي الغي تسجيل مساق قبل نهاية فترة السحب وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-03
+syn-registration-03-en-0,I need to withdraw my course enrollment before the withdrawal period ends,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-03
+syn-registration-03-en-1,"Hey, i need to withdraw my course enrollment before the withdrawal period ends. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-03
+syn-registration-03-en-2,Hello support team. I need to withdraw my course enrollment before the withdrawal period ends. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-03
+syn-registration-04-ar-0,التسجيل برفض اضافة مادة بسبب المتطلب السابق,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-04
+syn-registration-04-ar-1,يا جماعة التسجيل برفض اضافة مادة بسبب المتطلب السابق مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-04
+syn-registration-04-ar-2,مرحبا، التسجيل برفض اضافة مادة بسبب المتطلب السابق وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-04
+syn-registration-04-en-0,Enrollment is blocked because the prerequisite is not recognized,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-04
+syn-registration-04-en-1,"Hey, enrollment is blocked because the prerequisite is not recognized. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-04
+syn-registration-04-en-2,Hello support team. Enrollment is blocked because the prerequisite is not recognized. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-04
+syn-registration-05-ar-0,انحسبت ساعات التسجيل غلط بعد الاضافة والسحب,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-05
+syn-registration-05-ar-1,يا جماعة انحسبت ساعات التسجيل غلط بعد الاضافة والسحب مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-05
+syn-registration-05-ar-2,مرحبا، انحسبت ساعات التسجيل غلط بعد الاضافة والسحب وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-05
+syn-registration-05-en-0,My enrolled credit hours are wrong after adding and dropping courses,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-05
+syn-registration-05-en-1,"Hey, my enrolled credit hours are wrong after adding and dropping courses. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-05
+syn-registration-05-en-2,Hello support team. My enrolled credit hours are wrong after adding and dropping courses. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-05
+syn-registration-06-ar-0,تسجيل الفصل الصيفي ما بفتح عندي,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-06
+syn-registration-06-ar-1,يا جماعة تسجيل الفصل الصيفي ما بفتح عندي مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-06
+syn-registration-06-ar-2,مرحبا، تسجيل الفصل الصيفي ما بفتح عندي وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-06
+syn-registration-06-en-0,Summer semester enrollment is not opening for me,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-06
+syn-registration-06-en-1,"Hey, summer semester enrollment is not opening for me. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-06
+syn-registration-06-en-2,Hello support team. Summer semester enrollment is not opening for me. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-06
+syn-registration-07-ar-0,بدي اعرف متى يبدأ التسجيل للفصل القادم,registration,low,registration,ar,synthetic,not_applicable,registration-scenario-07
+syn-registration-07-ar-1,يا جماعة بدي اعرف متى يبدأ التسجيل للفصل القادم مين بقدر يساعدني؟,registration,low,registration,ar,synthetic,not_applicable,registration-scenario-07
+syn-registration-07-ar-2,مرحبا، بدي اعرف متى يبدأ التسجيل للفصل القادم وبحتاج مساعدة من الجامعة.,registration,low,registration,ar,synthetic,not_applicable,registration-scenario-07
+syn-registration-07-en-0,When does course registration open for the next semester,registration,low,registration,en,synthetic,not_applicable,registration-scenario-07
+syn-registration-07-en-1,"Hey, when does course registration open for the next semester. Can someone help?",registration,low,registration,en,synthetic,not_applicable,registration-scenario-07
+syn-registration-07-en-2,Hello support team. When does course registration open for the next semester. Please help me with this issue.,registration,low,registration,en,synthetic,not_applicable,registration-scenario-07
+syn-registration-08-ar-0,نظام القبول مش راضي يثبت قبولي,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-08
+syn-registration-08-ar-1,يا جماعة نظام القبول مش راضي يثبت قبولي مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-08
+syn-registration-08-ar-2,مرحبا، نظام القبول مش راضي يثبت قبولي وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-08
+syn-registration-08-en-0,The admission system will not confirm my university acceptance,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-08
+syn-registration-08-en-1,"Hey, the admission system will not confirm my university acceptance. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-08
+syn-registration-08-en-2,Hello support team. The admission system will not confirm my university acceptance. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-08
+syn-registration-09-ar-0,طلب تأجيل الفصل لسه عالق عند القبول والتسجيل,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-09
+syn-registration-09-ar-1,يا جماعة طلب تأجيل الفصل لسه عالق عند القبول والتسجيل مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-09
+syn-registration-09-ar-2,مرحبا، طلب تأجيل الفصل لسه عالق عند القبول والتسجيل وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-09
+syn-registration-09-en-0,My semester postponement request is pending with admissions,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-09
+syn-registration-09-en-1,"Hey, my semester postponement request is pending with admissions. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-09
+syn-registration-09-en-2,Hello support team. My semester postponement request is pending with admissions. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-09
+syn-registration-10-ar-0,بدي اغير تخصصي وطلب التحويل مش ظاهر بالتسجيل,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-10
+syn-registration-10-ar-1,يا جماعة بدي اغير تخصصي وطلب التحويل مش ظاهر بالتسجيل مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-10
+syn-registration-10-ar-2,مرحبا، بدي اغير تخصصي وطلب التحويل مش ظاهر بالتسجيل وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-10
+syn-registration-10-en-0,My change of major application is missing from admissions,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-10
+syn-registration-10-en-1,"Hey, my change of major application is missing from admissions. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-10
+syn-registration-10-en-2,Hello support team. My change of major application is missing from admissions. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-10
+syn-registration-11-ar-0,عدد الساعات المسموح تسجيلها اقل من المتوقع,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-11
+syn-registration-11-ar-1,يا جماعة عدد الساعات المسموح تسجيلها اقل من المتوقع مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-11
+syn-registration-11-ar-2,مرحبا، عدد الساعات المسموح تسجيلها اقل من المتوقع وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-11
+syn-registration-11-en-0,The enrollment credit limit is lower than expected,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-11
+syn-registration-11-en-1,"Hey, the enrollment credit limit is lower than expected. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-11
+syn-registration-11-en-2,Hello support team. The enrollment credit limit is lower than expected. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-11
+syn-registration-12-ar-0,التسجيل حاط منع اكاديمي رغم الموافقة على تسجيلي,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-12
+syn-registration-12-ar-1,يا جماعة التسجيل حاط منع اكاديمي رغم الموافقة على تسجيلي مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-12
+syn-registration-12-ar-2,مرحبا، التسجيل حاط منع اكاديمي رغم الموافقة على تسجيلي وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-12
+syn-registration-12-en-0,Registration has an enrollment hold despite approval,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-12
+syn-registration-12-en-1,"Hey, registration has an enrollment hold despite approval. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-12
+syn-registration-12-en-2,Hello support team. Registration has an enrollment hold despite approval. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-12
+syn-registration-13-ar-0,حذفت مساق بالغلط وبدي ارجع اسجله,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-13
+syn-registration-13-ar-1,يا جماعة حذفت مساق بالغلط وبدي ارجع اسجله مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-13
+syn-registration-13-ar-2,مرحبا، حذفت مساق بالغلط وبدي ارجع اسجله وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-13
+syn-registration-13-en-0,I accidentally dropped a course and need to enroll again,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-13
+syn-registration-13-en-1,"Hey, i accidentally dropped a course and need to enroll again. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-13
+syn-registration-13-en-2,Hello support team. I accidentally dropped a course and need to enroll again. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-13
+syn-registration-14-ar-0,مش لاقي رقم الشعبة المطلوبة للتسجيل,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-14
+syn-registration-14-ar-1,يا جماعة مش لاقي رقم الشعبة المطلوبة للتسجيل مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-14
+syn-registration-14-ar-2,مرحبا، مش لاقي رقم الشعبة المطلوبة للتسجيل وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-14
+syn-registration-14-en-0,I cannot find the section number needed for enrollment,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-14
+syn-registration-14-en-1,"Hey, i cannot find the section number needed for enrollment. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-14
+syn-registration-14-en-2,Hello support team. I cannot find the section number needed for enrollment. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-14
+syn-registration-15-ar-0,طلب معادلة مواد الجامعة السابقة ما انعكس بالتسجيل,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-15
+syn-registration-15-ar-1,يا جماعة طلب معادلة مواد الجامعة السابقة ما انعكس بالتسجيل مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-15
+syn-registration-15-ar-2,مرحبا، طلب معادلة مواد الجامعة السابقة ما انعكس بالتسجيل وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-15
+syn-registration-15-en-0,Transferred course credits have not appeared in my registration record,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-15
+syn-registration-15-en-1,"Hey, transferred course credits have not appeared in my registration record. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-15
+syn-registration-15-en-2,Hello support team. Transferred course credits have not appeared in my registration record. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-15
+syn-registration-16-ar-0,قدمت طلب اعادة قيد ولسه التسجيل موقوف,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-16
+syn-registration-16-ar-1,يا جماعة قدمت طلب اعادة قيد ولسه التسجيل موقوف مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-16
+syn-registration-16-ar-2,مرحبا، قدمت طلب اعادة قيد ولسه التسجيل موقوف وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-16
+syn-registration-16-en-0,My readmission application has not restored enrollment,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-16
+syn-registration-16-en-1,"Hey, my readmission application has not restored enrollment. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-16
+syn-registration-16-en-2,Hello support team. My readmission application has not restored enrollment. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-16
+syn-registration-17-ar-0,بدي اطلع كشف تسجيل مواد الفصل الحالي,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-17
+syn-registration-17-ar-1,يا جماعة بدي اطلع كشف تسجيل مواد الفصل الحالي مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-17
+syn-registration-17-ar-2,مرحبا، بدي اطلع كشف تسجيل مواد الفصل الحالي وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-17
+syn-registration-17-en-0,I need a current semester course enrollment statement,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-17
+syn-registration-17-en-1,"Hey, i need a current semester course enrollment statement. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-17
+syn-registration-17-en-2,Hello support team. I need a current semester course enrollment statement. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-17
+syn-registration-18-ar-0,موعد تسجيلي المخصص مر بدون ما تفتح البوابة,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-18
+syn-registration-18-ar-1,يا جماعة موعد تسجيلي المخصص مر بدون ما تفتح البوابة مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-18
+syn-registration-18-ar-2,مرحبا، موعد تسجيلي المخصص مر بدون ما تفتح البوابة وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-18
+syn-registration-18-en-0,My allocated enrollment slot passed without registration opening,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-18
+syn-registration-18-en-1,"Hey, my allocated enrollment slot passed without registration opening. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-18
+syn-registration-18-en-2,Hello support team. My allocated enrollment slot passed without registration opening. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-18
+syn-registration-19-ar-0,زر تثبيت التسجيل بعطيني فشل حفظ,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-19
+syn-registration-19-ar-1,يا جماعة زر تثبيت التسجيل بعطيني فشل حفظ مين بقدر يساعدني؟,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-19
+syn-registration-19-ar-2,مرحبا، زر تثبيت التسجيل بعطيني فشل حفظ وبحتاج مساعدة من الجامعة.,registration,medium,registration,ar,synthetic,not_applicable,registration-scenario-19
+syn-registration-19-en-0,The confirm enrollment button fails to save my registration,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-19
+syn-registration-19-en-1,"Hey, the confirm enrollment button fails to save my registration. Can someone help?",registration,medium,registration,en,synthetic,not_applicable,registration-scenario-19
+syn-registration-19-en-2,Hello support team. The confirm enrollment button fails to save my registration. Please help me with this issue.,registration,medium,registration,en,synthetic,not_applicable,registration-scenario-19
+syn-academic-00-ar-0,علامتي النهائية غلط وبدي اقدم اعتراض,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-00
+syn-academic-00-ar-1,يا جماعة علامتي النهائية غلط وبدي اقدم اعتراض مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-00
+syn-academic-00-ar-2,مرحبا، علامتي النهائية غلط وبدي اقدم اعتراض وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-00
+syn-academic-00-en-0,My final grade is incorrect and I want an academic appeal,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-00
+syn-academic-00-en-1,"Hey, my final grade is incorrect and I want an academic appeal. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-00
+syn-academic-00-en-2,Hello support team. My final grade is incorrect and I want an academic appeal. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-00
+syn-academic-01-ar-0,الدكتور ما رصد علامة المشروع,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-01
+syn-academic-01-ar-1,يا جماعة الدكتور ما رصد علامة المشروع مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-01
+syn-academic-01-ar-2,مرحبا، الدكتور ما رصد علامة المشروع وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-01
+syn-academic-01-en-0,The instructor has not recorded my project grade,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-01
+syn-academic-01-en-1,"Hey, the instructor has not recorded my project grade. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-01
+syn-academic-01-en-2,Hello support team. The instructor has not recorded my project grade. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-01
+syn-academic-02-ar-0,بدي مراجعة ورقة الامتحان مع القسم الاكاديمي,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-02
+syn-academic-02-ar-1,يا جماعة بدي مراجعة ورقة الامتحان مع القسم الاكاديمي مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-02
+syn-academic-02-ar-2,مرحبا، بدي مراجعة ورقة الامتحان مع القسم الاكاديمي وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-02
+syn-academic-02-en-0,I need an exam paper review with my academic department,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-02
+syn-academic-02-en-1,"Hey, i need an exam paper review with my academic department. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-02
+syn-academic-02-en-2,Hello support team. I need an exam paper review with my academic department. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-02
+syn-academic-03-ar-0,معدلي التراكمي مش محسوب صح,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-03
+syn-academic-03-ar-1,يا جماعة معدلي التراكمي مش محسوب صح مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-03
+syn-academic-03-ar-2,مرحبا، معدلي التراكمي مش محسوب صح وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-03
+syn-academic-03-en-0,My cumulative academic GPA has been calculated incorrectly,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-03
+syn-academic-03-en-1,"Hey, my cumulative academic GPA has been calculated incorrectly. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-03
+syn-academic-03-en-2,Hello support team. My cumulative academic GPA has been calculated incorrectly. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-03
+syn-academic-04-ar-0,بدي موافقة المرشد الاكاديمي على الخطة الدراسية,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-04
+syn-academic-04-ar-1,يا جماعة بدي موافقة المرشد الاكاديمي على الخطة الدراسية مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-04
+syn-academic-04-ar-2,مرحبا، بدي موافقة المرشد الاكاديمي على الخطة الدراسية وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-04
+syn-academic-04-en-0,I need my academic advisor to approve my study plan,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-04
+syn-academic-04-en-1,"Hey, i need my academic advisor to approve my study plan. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-04
+syn-academic-04-en-2,Hello support team. I need my academic advisor to approve my study plan. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-04
+syn-academic-05-ar-0,غيابي بالمحاضرة مسجل غلط عند المدرس,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-05
+syn-academic-05-ar-1,يا جماعة غيابي بالمحاضرة مسجل غلط عند المدرس مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-05
+syn-academic-05-ar-2,مرحبا، غيابي بالمحاضرة مسجل غلط عند المدرس وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-05
+syn-academic-05-en-0,The lecturer recorded my class attendance incorrectly,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-05
+syn-academic-05-en-1,"Hey, the lecturer recorded my class attendance incorrectly. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-05
+syn-academic-05-en-2,Hello support team. The lecturer recorded my class attendance incorrectly. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-05
+syn-academic-06-ar-0,بدي اعرف شروط مشروع التخرج من القسم,academic,low,academic,ar,synthetic,not_applicable,academic-scenario-06
+syn-academic-06-ar-1,يا جماعة بدي اعرف شروط مشروع التخرج من القسم مين بقدر يساعدني؟,academic,low,academic,ar,synthetic,not_applicable,academic-scenario-06
+syn-academic-06-ar-2,مرحبا، بدي اعرف شروط مشروع التخرج من القسم وبحتاج مساعدة من الجامعة.,academic,low,academic,ar,synthetic,not_applicable,academic-scenario-06
+syn-academic-06-en-0,What are my academic department graduation project requirements,academic,low,academic,en,synthetic,not_applicable,academic-scenario-06
+syn-academic-06-en-1,"Hey, what are my academic department graduation project requirements. Can someone help?",academic,low,academic,en,synthetic,not_applicable,academic-scenario-06
+syn-academic-06-en-2,Hello support team. What are my academic department graduation project requirements. Please help me with this issue.,academic,low,academic,en,synthetic,not_applicable,academic-scenario-06
+syn-academic-07-ar-0,طلب الامتحان التعويضي محتاج موافقة رئيس القسم,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-07
+syn-academic-07-ar-1,يا جماعة طلب الامتحان التعويضي محتاج موافقة رئيس القسم مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-07
+syn-academic-07-ar-2,مرحبا، طلب الامتحان التعويضي محتاج موافقة رئيس القسم وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-07
+syn-academic-07-en-0,My makeup examination request needs academic department approval,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-07
+syn-academic-07-en-1,"Hey, my makeup examination request needs academic department approval. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-07
+syn-academic-07-en-2,Hello support team. My makeup examination request needs academic department approval. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-07
+syn-academic-08-ar-0,تقييم التدريب العملي مش مضاف بالسجل الاكاديمي,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-08
+syn-academic-08-ar-1,يا جماعة تقييم التدريب العملي مش مضاف بالسجل الاكاديمي مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-08
+syn-academic-08-ar-2,مرحبا، تقييم التدريب العملي مش مضاف بالسجل الاكاديمي وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-08
+syn-academic-08-en-0,My internship assessment is absent from the academic record,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-08
+syn-academic-08-en-1,"Hey, my internship assessment is absent from the academic record. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-08
+syn-academic-08-en-2,Hello support team. My internship assessment is absent from the academic record. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-08
+syn-academic-09-ar-0,عندي اعتراض على توزيع علامات المادة,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-09
+syn-academic-09-ar-1,يا جماعة عندي اعتراض على توزيع علامات المادة مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-09
+syn-academic-09-ar-2,مرحبا، عندي اعتراض على توزيع علامات المادة وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-09
+syn-academic-09-en-0,I have an academic complaint about the course grading rubric,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-09
+syn-academic-09-en-1,"Hey, i have an academic complaint about the course grading rubric. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-09
+syn-academic-09-en-2,Hello support team. I have an academic complaint about the course grading rubric. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-09
+syn-academic-10-ar-0,مشرف البحث ما تحدد من القسم,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-10
+syn-academic-10-ar-1,يا جماعة مشرف البحث ما تحدد من القسم مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-10
+syn-academic-10-ar-2,مرحبا، مشرف البحث ما تحدد من القسم وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-10
+syn-academic-10-en-0,My department has not assigned a research supervisor,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-10
+syn-academic-10-en-1,"Hey, my department has not assigned a research supervisor. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-10
+syn-academic-10-en-2,Hello support team. My department has not assigned a research supervisor. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-10
+syn-academic-11-ar-0,الساعات المعتمدة بالمخطط الدراسي مش متطابقة,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-11
+syn-academic-11-ar-1,يا جماعة الساعات المعتمدة بالمخطط الدراسي مش متطابقة مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-11
+syn-academic-11-ar-2,مرحبا، الساعات المعتمدة بالمخطط الدراسي مش متطابقة وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-11
+syn-academic-11-en-0,The approved academic curriculum credit requirements do not match,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-11
+syn-academic-11-en-1,"Hey, the approved academic curriculum credit requirements do not match. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-11
+syn-academic-11-en-2,Hello support team. The approved academic curriculum credit requirements do not match. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-11
+syn-academic-12-ar-0,بدي وصف مساق رسمي من القسم الاكاديمي,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-12
+syn-academic-12-ar-1,يا جماعة بدي وصف مساق رسمي من القسم الاكاديمي مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-12
+syn-academic-12-ar-2,مرحبا، بدي وصف مساق رسمي من القسم الاكاديمي وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-12
+syn-academic-12-en-0,I need an official course syllabus from the academic department,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-12
+syn-academic-12-en-1,"Hey, i need an official course syllabus from the academic department. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-12
+syn-academic-12-en-2,Hello support team. I need an official course syllabus from the academic department. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-12
+syn-academic-13-ar-0,العلامة ناقصة جزء المختبر,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-13
+syn-academic-13-ar-1,يا جماعة العلامة ناقصة جزء المختبر مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-13
+syn-academic-13-ar-2,مرحبا، العلامة ناقصة جزء المختبر وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-13
+syn-academic-13-en-0,The laboratory assessment is missing from my course grade,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-13
+syn-academic-13-en-1,"Hey, the laboratory assessment is missing from my course grade. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-13
+syn-academic-13-en-2,Hello support team. The laboratory assessment is missing from my course grade. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-13
+syn-academic-14-ar-0,بدي موعد مع المرشد لمناقشة الانذار الاكاديمي,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-14
+syn-academic-14-ar-1,يا جماعة بدي موعد مع المرشد لمناقشة الانذار الاكاديمي مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-14
+syn-academic-14-ar-2,مرحبا، بدي موعد مع المرشد لمناقشة الانذار الاكاديمي وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-14
+syn-academic-14-en-0,I need an advisor appointment about my academic warning,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-14
+syn-academic-14-en-1,"Hey, i need an advisor appointment about my academic warning. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-14
+syn-academic-14-en-2,Hello support team. I need an advisor appointment about my academic warning. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-14
+syn-academic-15-ar-0,تقرير المناقشة لمشروع التخرج ما اعتمد,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-15
+syn-academic-15-ar-1,يا جماعة تقرير المناقشة لمشروع التخرج ما اعتمد مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-15
+syn-academic-15-ar-2,مرحبا، تقرير المناقشة لمشروع التخرج ما اعتمد وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-15
+syn-academic-15-en-0,My graduation project defense assessment has not been approved,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-15
+syn-academic-15-en-1,"Hey, my graduation project defense assessment has not been approved. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-15
+syn-academic-15-en-2,Hello support team. My graduation project defense assessment has not been approved. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-15
+syn-academic-16-ar-0,بدي موافقة القسم على موضوع البحث,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-16
+syn-academic-16-ar-1,يا جماعة بدي موافقة القسم على موضوع البحث مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-16
+syn-academic-16-ar-2,مرحبا، بدي موافقة القسم على موضوع البحث وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-16
+syn-academic-16-en-0,I need academic approval for my research topic,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-16
+syn-academic-16-en-1,"Hey, i need academic approval for my research topic. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-16
+syn-academic-16-en-2,Hello support team. I need academic approval for my research topic. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-16
+syn-academic-17-ar-0,ما وصلتني تغذية راجعة على الواجب من المدرس,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-17
+syn-academic-17-ar-1,يا جماعة ما وصلتني تغذية راجعة على الواجب من المدرس مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-17
+syn-academic-17-ar-2,مرحبا، ما وصلتني تغذية راجعة على الواجب من المدرس وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-17
+syn-academic-17-en-0,The instructor has not provided assignment assessment feedback,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-17
+syn-academic-17-en-1,"Hey, the instructor has not provided assignment assessment feedback. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-17
+syn-academic-17-en-2,Hello support team. The instructor has not provided assignment assessment feedback. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-17
+syn-academic-18-ar-0,طلب التخرج محتاج تدقيق الخطة من القسم,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-18
+syn-academic-18-ar-1,يا جماعة طلب التخرج محتاج تدقيق الخطة من القسم مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-18
+syn-academic-18-ar-2,مرحبا، طلب التخرج محتاج تدقيق الخطة من القسم وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-18
+syn-academic-18-en-0,My graduation request requires an academic study plan review,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-18
+syn-academic-18-en-1,"Hey, my graduation request requires an academic study plan review. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-18
+syn-academic-18-en-2,Hello support team. My graduation request requires an academic study plan review. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-18
+syn-academic-19-ar-0,بدي اعترض على حرمان مادة عند رئيس القسم,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-19
+syn-academic-19-ar-1,يا جماعة بدي اعترض على حرمان مادة عند رئيس القسم مين بقدر يساعدني؟,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-19
+syn-academic-19-ar-2,مرحبا، بدي اعترض على حرمان مادة عند رئيس القسم وبحتاج مساعدة من الجامعة.,academic,medium,academic,ar,synthetic,not_applicable,academic-scenario-19
+syn-academic-19-en-0,I want to appeal a course disqualification to my department chair,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-19
+syn-academic-19-en-1,"Hey, i want to appeal a course disqualification to my department chair. Can someone help?",academic,medium,academic,en,synthetic,not_applicable,academic-scenario-19
+syn-academic-19-en-2,Hello support team. I want to appeal a course disqualification to my department chair. Please help me with this issue.,academic,medium,academic,en,synthetic,not_applicable,academic-scenario-19
+syn-technical-00-ar-0,نسيت باسورد الايليرننغ ومش قادر افوت,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-00
+syn-technical-00-ar-1,يا جماعة نسيت باسورد الايليرننغ ومش قادر افوت مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-00
+syn-technical-00-ar-2,مرحبا، نسيت باسورد الايليرننغ ومش قادر افوت وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-00
+syn-technical-00-en-0,I forgot my e-learning password and cannot sign in,technical,medium,it,en,synthetic,not_applicable,technical-scenario-00
+syn-technical-00-en-1,"Hey, i forgot my e-learning password and cannot sign in. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-00
+syn-technical-00-en-2,Hello support team. I forgot my e-learning password and cannot sign in. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-00
+syn-technical-01-ar-0,موقع مودل مش شغال عند الطلاب,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-01
+syn-technical-01-ar-1,يا جماعة موقع مودل مش شغال عند الطلاب مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-01
+syn-technical-01-ar-2,مرحبا، موقع مودل مش شغال عند الطلاب وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-01
+syn-technical-01-en-0,The Moodle learning platform is unavailable for students,technical,medium,it,en,synthetic,not_applicable,technical-scenario-01
+syn-technical-01-en-1,"Hey, the Moodle learning platform is unavailable for students. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-01
+syn-technical-01-en-2,Hello support team. The Moodle learning platform is unavailable for students. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-01
+syn-technical-02-ar-0,حساب البريد الجامعي ما بيفتح,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-02
+syn-technical-02-ar-1,يا جماعة حساب البريد الجامعي ما بيفتح مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-02
+syn-technical-02-ar-2,مرحبا، حساب البريد الجامعي ما بيفتح وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-02
+syn-technical-02-en-0,My university email account will not sign in,technical,medium,it,en,synthetic,not_applicable,technical-scenario-02
+syn-technical-02-en-1,"Hey, my university email account will not sign in. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-02
+syn-technical-02-en-2,Hello support team. My university email account will not sign in. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-02
+syn-technical-03-ar-0,رمز التحقق بخطوتين ما بوصل لحسابي,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-03
+syn-technical-03-ar-1,يا جماعة رمز التحقق بخطوتين ما بوصل لحسابي مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-03
+syn-technical-03-ar-2,مرحبا، رمز التحقق بخطوتين ما بوصل لحسابي وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-03
+syn-technical-03-en-0,The two factor authentication code is not arriving,technical,medium,it,en,synthetic,not_applicable,technical-scenario-03
+syn-technical-03-en-1,"Hey, the two factor authentication code is not arriving. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-03
+syn-technical-03-en-2,Hello support team. The two factor authentication code is not arriving. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-03
+syn-technical-04-ar-0,الواي فاي الجامعي برفض اتصال جهازي,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-04
+syn-technical-04-ar-1,يا جماعة الواي فاي الجامعي برفض اتصال جهازي مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-04
+syn-technical-04-ar-2,مرحبا، الواي فاي الجامعي برفض اتصال جهازي وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-04
+syn-technical-04-en-0,Campus WiFi refuses to connect my device,technical,medium,it,en,synthetic,not_applicable,technical-scenario-04
+syn-technical-04-en-1,"Hey, campus WiFi refuses to connect my device. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-04
+syn-technical-04-en-2,Hello support team. Campus WiFi refuses to connect my device. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-04
+syn-technical-05-ar-0,بوابة الطالب بتعلق على صفحة الدخول,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-05
+syn-technical-05-ar-1,يا جماعة بوابة الطالب بتعلق على صفحة الدخول مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-05
+syn-technical-05-ar-2,مرحبا، بوابة الطالب بتعلق على صفحة الدخول وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-05
+syn-technical-05-en-0,The student portal freezes on the login screen,technical,medium,it,en,synthetic,not_applicable,technical-scenario-05
+syn-technical-05-en-1,"Hey, the student portal freezes on the login screen. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-05
+syn-technical-05-en-2,Hello support team. The student portal freezes on the login screen. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-05
+syn-technical-06-ar-0,رفع الملف على مودل بفشل تقنيا,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-06
+syn-technical-06-ar-1,يا جماعة رفع الملف على مودل بفشل تقنيا مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-06
+syn-technical-06-ar-2,مرحبا، رفع الملف على مودل بفشل تقنيا وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-06
+syn-technical-06-en-0,Uploading my file to Moodle fails with a technical error,technical,medium,it,en,synthetic,not_applicable,technical-scenario-06
+syn-technical-06-en-1,"Hey, uploading my file to Moodle fails with a technical error. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-06
+syn-technical-06-en-2,Hello support team. Uploading my file to Moodle fails with a technical error. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-06
+syn-technical-07-ar-0,بدي استعيد كلمة مرور حساب الجامعة,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-07
+syn-technical-07-ar-1,يا جماعة بدي استعيد كلمة مرور حساب الجامعة مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-07
+syn-technical-07-ar-2,مرحبا، بدي استعيد كلمة مرور حساب الجامعة وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-07
+syn-technical-07-en-0,I need to reset my university account password,technical,medium,it,en,synthetic,not_applicable,technical-scenario-07
+syn-technical-07-en-1,"Hey, i need to reset my university account password. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-07
+syn-technical-07-en-2,Hello support team. I need to reset my university account password. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-07
+syn-technical-08-ar-0,التطبيق بعطيني خطأ خادم عند تسجيل الدخول,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-08
+syn-technical-08-ar-1,يا جماعة التطبيق بعطيني خطأ خادم عند تسجيل الدخول مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-08
+syn-technical-08-ar-2,مرحبا، التطبيق بعطيني خطأ خادم عند تسجيل الدخول وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-08
+syn-technical-08-en-0,The application returns a server error when I log in,technical,low,it,en,synthetic,not_applicable,technical-scenario-08
+syn-technical-08-en-1,"Hey, the application returns a server error when I log in. Can someone help?",technical,low,it,en,synthetic,not_applicable,technical-scenario-08
+syn-technical-08-en-2,Hello support team. The application returns a server error when I log in. Please help me with this issue.,technical,low,it,en,synthetic,not_applicable,technical-scenario-08
+syn-technical-09-ar-0,مشكلة ربط حساب تيمز بالبريد الجامعي,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-09
+syn-technical-09-ar-1,يا جماعة مشكلة ربط حساب تيمز بالبريد الجامعي مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-09
+syn-technical-09-ar-2,مرحبا، مشكلة ربط حساب تيمز بالبريد الجامعي وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-09
+syn-technical-09-en-0,My Teams account will not link with university email,technical,medium,it,en,synthetic,not_applicable,technical-scenario-09
+syn-technical-09-en-1,"Hey, my Teams account will not link with university email. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-09
+syn-technical-09-en-2,Hello support team. My Teams account will not link with university email. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-09
+syn-technical-10-ar-0,الشبكة في مختبر الحاسوب مقطوعة,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-10
+syn-technical-10-ar-1,يا جماعة الشبكة في مختبر الحاسوب مقطوعة مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-10
+syn-technical-10-ar-2,مرحبا، الشبكة في مختبر الحاسوب مقطوعة وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-10
+syn-technical-10-en-0,The computer laboratory network connection is down,technical,medium,it,en,synthetic,not_applicable,technical-scenario-10
+syn-technical-10-en-1,"Hey, the computer laboratory network connection is down. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-10
+syn-technical-10-en-2,Hello support team. The computer laboratory network connection is down. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-10
+syn-technical-11-ar-0,ما بقدر احمل المحاضرات بسبب خطأ بالموقع,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-11
+syn-technical-11-ar-1,يا جماعة ما بقدر احمل المحاضرات بسبب خطأ بالموقع مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-11
+syn-technical-11-ar-2,مرحبا، ما بقدر احمل المحاضرات بسبب خطأ بالموقع وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-11
+syn-technical-11-en-0,A website error prevents downloading lecture files,technical,medium,it,en,synthetic,not_applicable,technical-scenario-11
+syn-technical-11-en-1,"Hey, a website error prevents downloading lecture files. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-11
+syn-technical-11-en-2,Hello support team. A website error prevents downloading lecture files. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-11
+syn-technical-12-ar-0,تم قفل حسابي بعد محاولات دخول,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-12
+syn-technical-12-ar-1,يا جماعة تم قفل حسابي بعد محاولات دخول مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-12
+syn-technical-12-ar-2,مرحبا، تم قفل حسابي بعد محاولات دخول وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-12
+syn-technical-12-en-0,My account is locked after failed login attempts,technical,medium,it,en,synthetic,not_applicable,technical-scenario-12
+syn-technical-12-en-1,"Hey, my account is locked after failed login attempts. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-12
+syn-technical-12-en-2,Hello support team. My account is locked after failed login attempts. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-12
+syn-technical-13-ar-0,تغيير الباسورد مش راضي ينحفظ,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-13
+syn-technical-13-ar-1,يا جماعة تغيير الباسورد مش راضي ينحفظ مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-13
+syn-technical-13-ar-2,مرحبا، تغيير الباسورد مش راضي ينحفظ وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-13
+syn-technical-13-en-0,The password reset system will not save my new password,technical,medium,it,en,synthetic,not_applicable,technical-scenario-13
+syn-technical-13-en-1,"Hey, the password reset system will not save my new password. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-13
+syn-technical-13-en-2,Hello support team. The password reset system will not save my new password. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-13
+syn-technical-14-ar-0,متصفح الجامعة بحولني لصفحة خطأ,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-14
+syn-technical-14-ar-1,يا جماعة متصفح الجامعة بحولني لصفحة خطأ مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-14
+syn-technical-14-ar-2,مرحبا، متصفح الجامعة بحولني لصفحة خطأ وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-14
+syn-technical-14-en-0,The university web service redirects to an error page,technical,medium,it,en,synthetic,not_applicable,technical-scenario-14
+syn-technical-14-en-1,"Hey, the university web service redirects to an error page. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-14
+syn-technical-14-en-2,Hello support team. The university web service redirects to an error page. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-14
+syn-technical-15-ar-0,الانترنت بفصل كل دقيقة على شبكة الجامعة,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-15
+syn-technical-15-ar-1,يا جماعة الانترنت بفصل كل دقيقة على شبكة الجامعة مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-15
+syn-technical-15-ar-2,مرحبا، الانترنت بفصل كل دقيقة على شبكة الجامعة وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-15
+syn-technical-15-en-0,Campus internet disconnects every minute,technical,medium,it,en,synthetic,not_applicable,technical-scenario-15
+syn-technical-15-en-1,"Hey, campus internet disconnects every minute. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-15
+syn-technical-15-en-2,Hello support team. Campus internet disconnects every minute. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-15
+syn-technical-16-ar-0,بدي تفعيل البرنامج المرخص من مركز الحاسوب,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-16
+syn-technical-16-ar-1,يا جماعة بدي تفعيل البرنامج المرخص من مركز الحاسوب مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-16
+syn-technical-16-ar-2,مرحبا، بدي تفعيل البرنامج المرخص من مركز الحاسوب وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-16
+syn-technical-16-en-0,I need licensed software activation from the computer center,technical,medium,it,en,synthetic,not_applicable,technical-scenario-16
+syn-technical-16-en-1,"Hey, i need licensed software activation from the computer center. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-16
+syn-technical-16-en-2,Hello support team. I need licensed software activation from the computer center. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-16
+syn-technical-17-ar-0,ملفات حساب الجامعة ما بتتزامن,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-17
+syn-technical-17-ar-1,يا جماعة ملفات حساب الجامعة ما بتتزامن مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-17
+syn-technical-17-ar-2,مرحبا، ملفات حساب الجامعة ما بتتزامن وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-17
+syn-technical-17-en-0,My university cloud account files will not synchronize,technical,medium,it,en,synthetic,not_applicable,technical-scenario-17
+syn-technical-17-en-1,"Hey, my university cloud account files will not synchronize. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-17
+syn-technical-17-en-2,Hello support team. My university cloud account files will not synchronize. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-17
+syn-technical-18-ar-0,خدمة الدخول الموحد بترفض كلمة المرور الصحيحة,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-18
+syn-technical-18-ar-1,يا جماعة خدمة الدخول الموحد بترفض كلمة المرور الصحيحة مين بقدر يساعدني؟,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-18
+syn-technical-18-ar-2,مرحبا، خدمة الدخول الموحد بترفض كلمة المرور الصحيحة وبحتاج مساعدة من الجامعة.,technical,medium,it,ar,synthetic,not_applicable,technical-scenario-18
+syn-technical-18-en-0,Single sign on rejects my correct password,technical,medium,it,en,synthetic,not_applicable,technical-scenario-18
+syn-technical-18-en-1,"Hey, single sign on rejects my correct password. Can someone help?",technical,medium,it,en,synthetic,not_applicable,technical-scenario-18
+syn-technical-18-en-2,Hello support team. Single sign on rejects my correct password. Please help me with this issue.,technical,medium,it,en,synthetic,not_applicable,technical-scenario-18
+syn-technical-19-ar-0,امتحاني بعد ساعة ومودل مش راضي يحمل,technical,critical,it,ar,synthetic,not_applicable,technical-scenario-19
+syn-technical-19-ar-1,يا جماعة امتحاني بعد ساعة ومودل مش راضي يحمل مين بقدر يساعدني؟,technical,critical,it,ar,synthetic,not_applicable,technical-scenario-19
+syn-technical-19-ar-2,مرحبا، امتحاني بعد ساعة ومودل مش راضي يحمل وبحتاج مساعدة من الجامعة.,technical,critical,it,ar,synthetic,not_applicable,technical-scenario-19
+syn-technical-19-en-0,My exam starts in one hour and Moodle will not load,technical,critical,it,en,synthetic,not_applicable,technical-scenario-19
+syn-technical-19-en-1,"Hey, my exam starts in one hour and Moodle will not load. Can someone help?",technical,critical,it,en,synthetic,not_applicable,technical-scenario-19
+syn-technical-19-en-2,Hello support team. My exam starts in one hour and Moodle will not load. Please help me with this issue.,technical,critical,it,en,synthetic,not_applicable,technical-scenario-19
+syn-financial-00-ar-0,دفعت الرسوم بس الدفعة مش ظاهرة,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-00
+syn-financial-00-ar-1,يا جماعة دفعت الرسوم بس الدفعة مش ظاهرة مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-00
+syn-financial-00-ar-2,مرحبا، دفعت الرسوم بس الدفعة مش ظاهرة وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-00
+syn-financial-00-en-0,My tuition payment is not showing in the financial balance,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-00
+syn-financial-00-en-1,"Hey, my tuition payment is not showing in the financial balance. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-00
+syn-financial-00-en-2,Hello support team. My tuition payment is not showing in the financial balance. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-00
+syn-financial-01-ar-0,بدي استرجع رسوم مادة انسحبت منها,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-01
+syn-financial-01-ar-1,يا جماعة بدي استرجع رسوم مادة انسحبت منها مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-01
+syn-financial-01-ar-2,مرحبا، بدي استرجع رسوم مادة انسحبت منها وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-01
+syn-financial-01-en-0,I need a tuition refund for a withdrawn course,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-01
+syn-financial-01-en-1,"Hey, i need a tuition refund for a withdrawn course. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-01
+syn-financial-01-en-2,Hello support team. I need a tuition refund for a withdrawn course. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-01
+syn-financial-02-ar-0,الفاتورة الجامعية فيها رسوم اضافية غلط,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-02
+syn-financial-02-ar-1,يا جماعة الفاتورة الجامعية فيها رسوم اضافية غلط مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-02
+syn-financial-02-ar-2,مرحبا، الفاتورة الجامعية فيها رسوم اضافية غلط وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-02
+syn-financial-02-en-0,My university invoice includes incorrect extra charges,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-02
+syn-financial-02-en-1,"Hey, my university invoice includes incorrect extra charges. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-02
+syn-financial-02-en-2,Hello support team. My university invoice includes incorrect extra charges. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-02
+syn-financial-03-ar-0,دفعت مرتين وبدي استرد الدفعة المكررة,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-03
+syn-financial-03-ar-1,يا جماعة دفعت مرتين وبدي استرد الدفعة المكررة مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-03
+syn-financial-03-ar-2,مرحبا، دفعت مرتين وبدي استرد الدفعة المكررة وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-03
+syn-financial-03-en-0,I paid tuition twice and need the duplicate payment refunded,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-03
+syn-financial-03-en-1,"Hey, i paid tuition twice and need the duplicate payment refunded. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-03
+syn-financial-03-en-2,Hello support team. I paid tuition twice and need the duplicate payment refunded. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-03
+syn-financial-04-ar-0,القسط المالي مش محسوب بالرصيد,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-04
+syn-financial-04-ar-1,يا جماعة القسط المالي مش محسوب بالرصيد مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-04
+syn-financial-04-ar-2,مرحبا، القسط المالي مش محسوب بالرصيد وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-04
+syn-financial-04-en-0,My installment payment is missing from the account balance,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-04
+syn-financial-04-en-1,"Hey, my installment payment is missing from the account balance. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-04
+syn-financial-04-en-2,Hello support team. My installment payment is missing from the account balance. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-04
+syn-financial-05-ar-0,طلب تقسيط الرسوم لسه عند المالية,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-05
+syn-financial-05-ar-1,يا جماعة طلب تقسيط الرسوم لسه عند المالية مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-05
+syn-financial-05-ar-2,مرحبا، طلب تقسيط الرسوم لسه عند المالية وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-05
+syn-financial-05-en-0,My tuition installment application is pending with finance,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-05
+syn-financial-05-en-1,"Hey, my tuition installment application is pending with finance. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-05
+syn-financial-05-en-2,Hello support team. My tuition installment application is pending with finance. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-05
+syn-financial-06-ar-0,بدي وصل قبض رسمي للرسوم المدفوعة,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-06
+syn-financial-06-ar-1,يا جماعة بدي وصل قبض رسمي للرسوم المدفوعة مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-06
+syn-financial-06-ar-2,مرحبا، بدي وصل قبض رسمي للرسوم المدفوعة وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-06
+syn-financial-06-en-0,I need an official receipt for my tuition payment,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-06
+syn-financial-06-en-1,"Hey, i need an official receipt for my tuition payment. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-06
+syn-financial-06-en-2,Hello support team. I need an official receipt for my tuition payment. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-06
+syn-financial-07-ar-0,المنحة المالية ما انخصمت من الرسوم,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-07
+syn-financial-07-ar-1,يا جماعة المنحة المالية ما انخصمت من الرسوم مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-07
+syn-financial-07-ar-2,مرحبا، المنحة المالية ما انخصمت من الرسوم وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-07
+syn-financial-07-en-0,My scholarship credit was not deducted from tuition fees,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-07
+syn-financial-07-en-1,"Hey, my scholarship credit was not deducted from tuition fees. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-07
+syn-financial-07-en-2,Hello support team. My scholarship credit was not deducted from tuition fees. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-07
+syn-financial-08-ar-0,حساب الرسوم لكل ساعة طالع غلط,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-08
+syn-financial-08-ar-1,يا جماعة حساب الرسوم لكل ساعة طالع غلط مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-08
+syn-financial-08-ar-2,مرحبا، حساب الرسوم لكل ساعة طالع غلط وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-08
+syn-financial-08-en-0,The tuition charge per credit hour is incorrect,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-08
+syn-financial-08-en-1,"Hey, the tuition charge per credit hour is incorrect. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-08
+syn-financial-08-en-2,Hello support team. The tuition charge per credit hour is incorrect. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-08
+syn-financial-09-ar-0,عملية الدفع الالكتروني سحبت المبلغ بدون تسجيله,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-09
+syn-financial-09-ar-1,يا جماعة عملية الدفع الالكتروني سحبت المبلغ بدون تسجيله مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-09
+syn-financial-09-ar-2,مرحبا، عملية الدفع الالكتروني سحبت المبلغ بدون تسجيله وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-09
+syn-financial-09-en-0,An electronic payment withdrew money without posting the payment,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-09
+syn-financial-09-en-1,"Hey, an electronic payment withdrew money without posting the payment. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-09
+syn-financial-09-en-2,Hello support team. An electronic payment withdrew money without posting the payment. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-09
+syn-financial-10-ar-0,عندي رصيد دائن وبدي استرداده من المالية,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-10
+syn-financial-10-ar-1,يا جماعة عندي رصيد دائن وبدي استرداده من المالية مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-10
+syn-financial-10-ar-2,مرحبا، عندي رصيد دائن وبدي استرداده من المالية وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-10
+syn-financial-10-en-0,I have a credit balance and need a refund from finance,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-10
+syn-financial-10-en-1,"Hey, i have a credit balance and need a refund from finance. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-10
+syn-financial-10-en-2,Hello support team. I have a credit balance and need a refund from finance. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-10
+syn-financial-11-ar-0,رسوم المختبر انحسبت مرتين على الفاتورة,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-11
+syn-financial-11-ar-1,يا جماعة رسوم المختبر انحسبت مرتين على الفاتورة مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-11
+syn-financial-11-ar-2,مرحبا، رسوم المختبر انحسبت مرتين على الفاتورة وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-11
+syn-financial-11-en-0,Laboratory fees were charged twice on my invoice,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-11
+syn-financial-11-en-1,"Hey, laboratory fees were charged twice on my invoice. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-11
+syn-financial-11-en-2,Hello support team. Laboratory fees were charged twice on my invoice. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-11
+syn-financial-12-ar-0,بدي كشف حساب مالي للفصل,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-12
+syn-financial-12-ar-1,يا جماعة بدي كشف حساب مالي للفصل مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-12
+syn-financial-12-ar-2,مرحبا، بدي كشف حساب مالي للفصل وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-12
+syn-financial-12-en-0,I need a university financial account statement,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-12
+syn-financial-12-en-1,"Hey, i need a university financial account statement. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-12
+syn-financial-12-en-2,Hello support team. I need a university financial account statement. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-12
+syn-financial-13-ar-0,الاعفاء من الرسوم ما تفعل,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-13
+syn-financial-13-ar-1,يا جماعة الاعفاء من الرسوم ما تفعل مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-13
+syn-financial-13-ar-2,مرحبا، الاعفاء من الرسوم ما تفعل وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-13
+syn-financial-13-en-0,My tuition fee exemption has not been applied,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-13
+syn-financial-13-en-1,"Hey, my tuition fee exemption has not been applied. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-13
+syn-financial-13-en-2,Hello support team. My tuition fee exemption has not been applied. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-13
+syn-financial-14-ar-0,صار خطأ بتحويل مبلغ الرسوم من البنك,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-14
+syn-financial-14-ar-1,يا جماعة صار خطأ بتحويل مبلغ الرسوم من البنك مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-14
+syn-financial-14-ar-2,مرحبا، صار خطأ بتحويل مبلغ الرسوم من البنك وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-14
+syn-financial-14-en-0,There is an error in my bank transfer for tuition,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-14
+syn-financial-14-en-1,"Hey, there is an error in my bank transfer for tuition. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-14
+syn-financial-14-en-2,Hello support team. There is an error in my bank transfer for tuition. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-14
+syn-financial-15-ar-0,بدي اعرف مبلغ الرسوم المستحقة,financial,low,finance,ar,synthetic,not_applicable,financial-scenario-15
+syn-financial-15-ar-1,يا جماعة بدي اعرف مبلغ الرسوم المستحقة مين بقدر يساعدني؟,financial,low,finance,ar,synthetic,not_applicable,financial-scenario-15
+syn-financial-15-ar-2,مرحبا، بدي اعرف مبلغ الرسوم المستحقة وبحتاج مساعدة من الجامعة.,financial,low,finance,ar,synthetic,not_applicable,financial-scenario-15
+syn-financial-15-en-0,How much tuition do I owe on my financial account,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-15
+syn-financial-15-en-1,"Hey, how much tuition do I owe on my financial account. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-15
+syn-financial-15-en-2,Hello support team. How much tuition do I owe on my financial account. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-15
+syn-financial-16-ar-0,رسوم التأخير مضافة رغم اني دفعت بالوقت,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-16
+syn-financial-16-ar-1,يا جماعة رسوم التأخير مضافة رغم اني دفعت بالوقت مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-16
+syn-financial-16-ar-2,مرحبا، رسوم التأخير مضافة رغم اني دفعت بالوقت وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-16
+syn-financial-16-en-0,A late payment charge was added despite on time tuition payment,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-16
+syn-financial-16-en-1,"Hey, a late payment charge was added despite on time tuition payment. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-16
+syn-financial-16-en-2,Hello support team. A late payment charge was added despite on time tuition payment. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-16
+syn-financial-17-ar-0,كفالة الدفع المالي لسه مش معتمدة,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-17
+syn-financial-17-ar-1,يا جماعة كفالة الدفع المالي لسه مش معتمدة مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-17
+syn-financial-17-ar-2,مرحبا، كفالة الدفع المالي لسه مش معتمدة وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-17
+syn-financial-17-en-0,My financial payment guarantee is not approved,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-17
+syn-financial-17-en-1,"Hey, my financial payment guarantee is not approved. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-17
+syn-financial-17-en-2,Hello support team. My financial payment guarantee is not approved. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-17
+syn-financial-18-ar-0,خصم الاشقاء مش ظاهر على فاتورة الرسوم,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-18
+syn-financial-18-ar-1,يا جماعة خصم الاشقاء مش ظاهر على فاتورة الرسوم مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-18
+syn-financial-18-ar-2,مرحبا، خصم الاشقاء مش ظاهر على فاتورة الرسوم وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-18
+syn-financial-18-en-0,The sibling tuition discount is absent from my invoice,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-18
+syn-financial-18-en-1,"Hey, the sibling tuition discount is absent from my invoice. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-18
+syn-financial-18-en-2,Hello support team. The sibling tuition discount is absent from my invoice. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-18
+syn-financial-19-ar-0,المبلغ المسترد وصل ناقص وبدي مراجعة مالية,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-19
+syn-financial-19-ar-1,يا جماعة المبلغ المسترد وصل ناقص وبدي مراجعة مالية مين بقدر يساعدني؟,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-19
+syn-financial-19-ar-2,مرحبا، المبلغ المسترد وصل ناقص وبدي مراجعة مالية وبحتاج مساعدة من الجامعة.,financial,medium,finance,ar,synthetic,not_applicable,financial-scenario-19
+syn-financial-19-en-0,My tuition refund amount is short and needs financial review,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-19
+syn-financial-19-en-1,"Hey, my tuition refund amount is short and needs financial review. Can someone help?",financial,medium,finance,en,synthetic,not_applicable,financial-scenario-19
+syn-financial-19-en-2,Hello support team. My tuition refund amount is short and needs financial review. Please help me with this issue.,financial,medium,finance,en,synthetic,not_applicable,financial-scenario-19
+syn-scheduling-00-ar-0,في تعارض بجدول المحاضرات بين مادتين,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-00
+syn-scheduling-00-ar-1,يا جماعة في تعارض بجدول المحاضرات بين مادتين مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-00
+syn-scheduling-00-ar-2,مرحبا، في تعارض بجدول المحاضرات بين مادتين وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-00
+syn-scheduling-00-en-0,Two lectures overlap in my class timetable,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-00
+syn-scheduling-00-en-1,"Hey, two lectures overlap in my class timetable. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-00
+syn-scheduling-00-en-2,Hello support team. Two lectures overlap in my class timetable. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-00
+syn-scheduling-01-ar-0,عندي امتحانين بنفس الوقت بالجدول,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-01
+syn-scheduling-01-ar-1,يا جماعة عندي امتحانين بنفس الوقت بالجدول مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-01
+syn-scheduling-01-ar-2,مرحبا، عندي امتحانين بنفس الوقت بالجدول وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-01
+syn-scheduling-01-en-0,Two exams are scheduled at the same time,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-01
+syn-scheduling-01-en-1,"Hey, two exams are scheduled at the same time. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-01
+syn-scheduling-01-en-2,Hello support team. Two exams are scheduled at the same time. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-01
+syn-scheduling-02-ar-0,موعد المختبر متعارض مع المحاضرة,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-02
+syn-scheduling-02-ar-1,يا جماعة موعد المختبر متعارض مع المحاضرة مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-02
+syn-scheduling-02-ar-2,مرحبا، موعد المختبر متعارض مع المحاضرة وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-02
+syn-scheduling-02-en-0,My laboratory session conflicts with a scheduled lecture,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-02
+syn-scheduling-02-en-1,"Hey, my laboratory session conflicts with a scheduled lecture. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-02
+syn-scheduling-02-en-2,Hello support team. My laboratory session conflicts with a scheduled lecture. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-02
+syn-scheduling-03-ar-0,تغيرت قاعة المحاضرة بالجدول بدون تحديث,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-03
+syn-scheduling-03-ar-1,يا جماعة تغيرت قاعة المحاضرة بالجدول بدون تحديث مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-03
+syn-scheduling-03-ar-2,مرحبا، تغيرت قاعة المحاضرة بالجدول بدون تحديث وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-03
+syn-scheduling-03-en-0,The timetable has not updated a lecture room change,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-03
+syn-scheduling-03-en-1,"Hey, the timetable has not updated a lecture room change. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-03
+syn-scheduling-03-en-2,Hello support team. The timetable has not updated a lecture room change. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-03
+syn-scheduling-04-ar-0,بدي اعرف وقت المحاضرة بعد تعديل الجدول,scheduling,low,scheduling,ar,synthetic,not_applicable,scheduling-scenario-04
+syn-scheduling-04-ar-1,يا جماعة بدي اعرف وقت المحاضرة بعد تعديل الجدول مين بقدر يساعدني؟,scheduling,low,scheduling,ar,synthetic,not_applicable,scheduling-scenario-04
+syn-scheduling-04-ar-2,مرحبا، بدي اعرف وقت المحاضرة بعد تعديل الجدول وبحتاج مساعدة من الجامعة.,scheduling,low,scheduling,ar,synthetic,not_applicable,scheduling-scenario-04
+syn-scheduling-04-en-0,What is the lecture time after the timetable change,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-04
+syn-scheduling-04-en-1,"Hey, what is the lecture time after the timetable change. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-04
+syn-scheduling-04-en-2,Hello support team. What is the lecture time after the timetable change. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-04
+syn-scheduling-05-ar-0,المحاضرة ملغية بس لسه ظاهرة بالجدول,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-05
+syn-scheduling-05-ar-1,يا جماعة المحاضرة ملغية بس لسه ظاهرة بالجدول مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-05
+syn-scheduling-05-ar-2,مرحبا، المحاضرة ملغية بس لسه ظاهرة بالجدول وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-05
+syn-scheduling-05-en-0,A cancelled class is still listed in the timetable,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-05
+syn-scheduling-05-en-1,"Hey, a cancelled class is still listed in the timetable. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-05
+syn-scheduling-05-en-2,Hello support team. A cancelled class is still listed in the timetable. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-05
+syn-scheduling-06-ar-0,جدول الامتحانات النهائية مش ظاهر,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-06
+syn-scheduling-06-ar-1,يا جماعة جدول الامتحانات النهائية مش ظاهر مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-06
+syn-scheduling-06-ar-2,مرحبا، جدول الامتحانات النهائية مش ظاهر وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-06
+syn-scheduling-06-en-0,The final examination timetable is missing,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-06
+syn-scheduling-06-en-1,"Hey, the final examination timetable is missing. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-06
+syn-scheduling-06-en-2,Hello support team. The final examination timetable is missing. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-06
+syn-scheduling-07-ar-0,التوقيت في الجدول الاسبوعي مختلف عن اعلان المدرس,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-07
+syn-scheduling-07-ar-1,يا جماعة التوقيت في الجدول الاسبوعي مختلف عن اعلان المدرس مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-07
+syn-scheduling-07-ar-2,مرحبا، التوقيت في الجدول الاسبوعي مختلف عن اعلان المدرس وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-07
+syn-scheduling-07-en-0,The weekly timetable time differs from the announced class time,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-07
+syn-scheduling-07-en-1,"Hey, the weekly timetable time differs from the announced class time. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-07
+syn-scheduling-07-en-2,Hello support team. The weekly timetable time differs from the announced class time. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-07
+syn-scheduling-08-ar-0,عندي تعارض بين موعد التدريب وموعد المختبر,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-08
+syn-scheduling-08-ar-1,يا جماعة عندي تعارض بين موعد التدريب وموعد المختبر مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-08
+syn-scheduling-08-ar-2,مرحبا، عندي تعارض بين موعد التدريب وموعد المختبر وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-08
+syn-scheduling-08-en-0,My scheduled internship time overlaps with a lab session,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-08
+syn-scheduling-08-en-1,"Hey, my scheduled internship time overlaps with a lab session. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-08
+syn-scheduling-08-en-2,Hello support team. My scheduled internship time overlaps with a lab session. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-08
+syn-scheduling-09-ar-0,بدي انقل شعبة بسبب تعارض مواعيد,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-09
+syn-scheduling-09-ar-1,يا جماعة بدي انقل شعبة بسبب تعارض مواعيد مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-09
+syn-scheduling-09-ar-2,مرحبا، بدي انقل شعبة بسبب تعارض مواعيد وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-09
+syn-scheduling-09-en-0,I need to change sections because of timetable conflicts,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-09
+syn-scheduling-09-en-1,"Hey, i need to change sections because of timetable conflicts. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-09
+syn-scheduling-09-en-2,Hello support team. I need to change sections because of timetable conflicts. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-09
+syn-scheduling-10-ar-0,موعد الامتحان التعويضي مش محدد بالجدول,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-10
+syn-scheduling-10-ar-1,يا جماعة موعد الامتحان التعويضي مش محدد بالجدول مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-10
+syn-scheduling-10-ar-2,مرحبا، موعد الامتحان التعويضي مش محدد بالجدول وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-10
+syn-scheduling-10-en-0,The makeup exam date has not been scheduled,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-10
+syn-scheduling-10-en-1,"Hey, the makeup exam date has not been scheduled. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-10
+syn-scheduling-10-en-2,Hello support team. The makeup exam date has not been scheduled. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-10
+syn-scheduling-11-ar-0,الجدول حاط نفس المحاضرة مرتين بالاسبوع,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-11
+syn-scheduling-11-ar-1,يا جماعة الجدول حاط نفس المحاضرة مرتين بالاسبوع مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-11
+syn-scheduling-11-ar-2,مرحبا، الجدول حاط نفس المحاضرة مرتين بالاسبوع وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-11
+syn-scheduling-11-en-0,The same lecture is duplicated in the weekly timetable,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-11
+syn-scheduling-11-en-1,"Hey, the same lecture is duplicated in the weekly timetable. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-11
+syn-scheduling-11-en-2,Hello support team. The same lecture is duplicated in the weekly timetable. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-11
+syn-scheduling-12-ar-0,بدي اعرف ايام دوام المساق من الجدول,scheduling,low,scheduling,ar,synthetic,not_applicable,scheduling-scenario-12
+syn-scheduling-12-ar-1,يا جماعة بدي اعرف ايام دوام المساق من الجدول مين بقدر يساعدني؟,scheduling,low,scheduling,ar,synthetic,not_applicable,scheduling-scenario-12
+syn-scheduling-12-ar-2,مرحبا، بدي اعرف ايام دوام المساق من الجدول وبحتاج مساعدة من الجامعة.,scheduling,low,scheduling,ar,synthetic,not_applicable,scheduling-scenario-12
+syn-scheduling-12-en-0,Which weekdays is the course scheduled to meet,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-12
+syn-scheduling-12-en-1,"Hey, which weekdays is the course scheduled to meet. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-12
+syn-scheduling-12-en-2,Hello support team. Which weekdays is the course scheduled to meet. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-12
+syn-scheduling-13-ar-0,قاعة الامتحان وتوقيته مش مذكورين,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-13
+syn-scheduling-13-ar-1,يا جماعة قاعة الامتحان وتوقيته مش مذكورين مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-13
+syn-scheduling-13-ar-2,مرحبا، قاعة الامتحان وتوقيته مش مذكورين وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-13
+syn-scheduling-13-en-0,The examination room and scheduled time are not listed,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-13
+syn-scheduling-13-en-1,"Hey, the examination room and scheduled time are not listed. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-13
+syn-scheduling-13-en-2,Hello support team. The examination room and scheduled time are not listed. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-13
+syn-scheduling-14-ar-0,صار تعديل بوقت المحاضرة وما انعكس بالجدول,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-14
+syn-scheduling-14-ar-1,يا جماعة صار تعديل بوقت المحاضرة وما انعكس بالجدول مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-14
+syn-scheduling-14-ar-2,مرحبا، صار تعديل بوقت المحاضرة وما انعكس بالجدول وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-14
+syn-scheduling-14-en-0,A lecture time change has not appeared in the timetable,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-14
+syn-scheduling-14-en-1,"Hey, a lecture time change has not appeared in the timetable. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-14
+syn-scheduling-14-en-2,Hello support team. A lecture time change has not appeared in the timetable. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-14
+syn-scheduling-15-ar-0,المختبر محجوز لشعبتين بنفس الساعة,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-15
+syn-scheduling-15-ar-1,يا جماعة المختبر محجوز لشعبتين بنفس الساعة مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-15
+syn-scheduling-15-ar-2,مرحبا، المختبر محجوز لشعبتين بنفس الساعة وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-15
+syn-scheduling-15-en-0,Two class sections are scheduled in the same laboratory hour,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-15
+syn-scheduling-15-en-1,"Hey, two class sections are scheduled in the same laboratory hour. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-15
+syn-scheduling-15-en-2,Hello support team. Two class sections are scheduled in the same laboratory hour. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-15
+syn-scheduling-16-ar-0,موعد المناقشة متعارض مع امتحاني,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-16
+syn-scheduling-16-ar-1,يا جماعة موعد المناقشة متعارض مع امتحاني مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-16
+syn-scheduling-16-ar-2,مرحبا، موعد المناقشة متعارض مع امتحاني وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-16
+syn-scheduling-16-en-0,My project defense schedule conflicts with an examination,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-16
+syn-scheduling-16-en-1,"Hey, my project defense schedule conflicts with an examination. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-16
+syn-scheduling-16-en-2,Hello support team. My project defense schedule conflicts with an examination. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-16
+syn-scheduling-17-ar-0,الجدول اليومي بعرض توقيت قديم,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-17
+syn-scheduling-17-ar-1,يا جماعة الجدول اليومي بعرض توقيت قديم مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-17
+syn-scheduling-17-ar-2,مرحبا، الجدول اليومي بعرض توقيت قديم وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-17
+syn-scheduling-17-en-0,The daily timetable displays an outdated class time,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-17
+syn-scheduling-17-en-1,"Hey, the daily timetable displays an outdated class time. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-17
+syn-scheduling-17-en-2,Hello support team. The daily timetable displays an outdated class time. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-17
+syn-scheduling-18-ar-0,بدي تعديل موعد جلسة المختبر,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-18
+syn-scheduling-18-ar-1,يا جماعة بدي تعديل موعد جلسة المختبر مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-18
+syn-scheduling-18-ar-2,مرحبا، بدي تعديل موعد جلسة المختبر وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-18
+syn-scheduling-18-en-0,I need a laboratory session rescheduled,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-18
+syn-scheduling-18-en-1,"Hey, i need a laboratory session rescheduled. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-18
+syn-scheduling-18-en-2,Hello support team. I need a laboratory session rescheduled. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-18
+syn-scheduling-19-ar-0,محاضرتي يوم الخميس مش موجودة بجدولي,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-19
+syn-scheduling-19-ar-1,يا جماعة محاضرتي يوم الخميس مش موجودة بجدولي مين بقدر يساعدني؟,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-19
+syn-scheduling-19-ar-2,مرحبا، محاضرتي يوم الخميس مش موجودة بجدولي وبحتاج مساعدة من الجامعة.,scheduling,medium,scheduling,ar,synthetic,not_applicable,scheduling-scenario-19
+syn-scheduling-19-en-0,My Thursday lecture is missing from my weekly timetable,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-19
+syn-scheduling-19-en-1,"Hey, my Thursday lecture is missing from my weekly timetable. Can someone help?",scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-19
+syn-scheduling-19-en-2,Hello support team. My Thursday lecture is missing from my weekly timetable. Please help me with this issue.,scheduling,medium,scheduling,en,synthetic,not_applicable,scheduling-scenario-19
+syn-student_affairs-00-ar-0,بدي اشارك بنادي طلابي ومش عارف الاجراء,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-00
+syn-student_affairs-00-ar-1,يا جماعة بدي اشارك بنادي طلابي ومش عارف الاجراء مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-00
+syn-student_affairs-00-ar-2,مرحبا، بدي اشارك بنادي طلابي ومش عارف الاجراء وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-00
+syn-student_affairs-00-en-0,I need help joining a student club,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-00
+syn-student_affairs-00-en-1,"Hey, i need help joining a student club. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-00
+syn-student_affairs-00-en-2,Hello support team. I need help joining a student club. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-00
+syn-student_affairs-01-ar-0,بطاقتي الطلابية ضاعت وبدي بدل فاقد,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-01
+syn-student_affairs-01-ar-1,يا جماعة بطاقتي الطلابية ضاعت وبدي بدل فاقد مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-01
+syn-student_affairs-01-ar-2,مرحبا، بطاقتي الطلابية ضاعت وبدي بدل فاقد وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-01
+syn-student_affairs-01-en-0,I lost my student ID card and need a replacement,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-01
+syn-student_affairs-01-en-1,"Hey, i lost my student ID card and need a replacement. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-01
+syn-student_affairs-01-en-2,Hello support team. I lost my student ID card and need a replacement. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-01
+syn-student_affairs-02-ar-0,طلب النشاط الطلابي عند العمادة لسه معلق,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-02
+syn-student_affairs-02-ar-1,يا جماعة طلب النشاط الطلابي عند العمادة لسه معلق مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-02
+syn-student_affairs-02-ar-2,مرحبا، طلب النشاط الطلابي عند العمادة لسه معلق وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-02
+syn-student_affairs-02-en-0,My student activity request is pending at student affairs,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-02
+syn-student_affairs-02-en-1,"Hey, my student activity request is pending at student affairs. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-02
+syn-student_affairs-02-en-2,Hello support team. My student activity request is pending at student affairs. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-02
+syn-student_affairs-03-ar-0,بدي اعرف كيف اسجل بفريق التطوع الطلابي,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-03
+syn-student_affairs-03-ar-1,يا جماعة بدي اعرف كيف اسجل بفريق التطوع الطلابي مين بقدر يساعدني؟,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-03
+syn-student_affairs-03-ar-2,مرحبا، بدي اعرف كيف اسجل بفريق التطوع الطلابي وبحتاج مساعدة من الجامعة.,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-03
+syn-student_affairs-03-en-0,How do I join the student volunteering team,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-03
+syn-student_affairs-03-en-1,"Hey, how do I join the student volunteering team. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-03
+syn-student_affairs-03-en-2,Hello support team. How do I join the student volunteering team. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-03
+syn-student_affairs-04-ar-0,عندي مشكلة بطلب المشاركة بالانتخابات الطلابية,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-04
+syn-student_affairs-04-ar-1,يا جماعة عندي مشكلة بطلب المشاركة بالانتخابات الطلابية مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-04
+syn-student_affairs-04-ar-2,مرحبا، عندي مشكلة بطلب المشاركة بالانتخابات الطلابية وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-04
+syn-student_affairs-04-en-0,I have a problem with my student election participation request,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-04
+syn-student_affairs-04-en-1,"Hey, i have a problem with my student election participation request. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-04
+syn-student_affairs-04-en-2,Hello support team. I have a problem with my student election participation request. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-04
+syn-student_affairs-05-ar-0,بدي اثبات مشاركة بنشاط طلابي,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-05
+syn-student_affairs-05-ar-1,يا جماعة بدي اثبات مشاركة بنشاط طلابي مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-05
+syn-student_affairs-05-ar-2,مرحبا، بدي اثبات مشاركة بنشاط طلابي وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-05
+syn-student_affairs-05-en-0,I need a certificate for participation in a student activity,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-05
+syn-student_affairs-05-en-1,"Hey, i need a certificate for participation in a student activity. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-05
+syn-student_affairs-05-en-2,Hello support team. I need a certificate for participation in a student activity. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-05
+syn-student_affairs-06-ar-0,الطلب الخاص باتحاد الطلبة ما وصل للعمادة,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-06
+syn-student_affairs-06-ar-1,يا جماعة الطلب الخاص باتحاد الطلبة ما وصل للعمادة مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-06
+syn-student_affairs-06-ar-2,مرحبا، الطلب الخاص باتحاد الطلبة ما وصل للعمادة وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-06
+syn-student_affairs-06-en-0,My student union request has not reached student affairs,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-06
+syn-student_affairs-06-en-1,"Hey, my student union request has not reached student affairs. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-06
+syn-student_affairs-06-en-2,Hello support team. My student union request has not reached student affairs. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-06
+syn-student_affairs-07-ar-0,بدي استفسر عن الانشطة الرياضية للطلاب,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-07
+syn-student_affairs-07-ar-1,يا جماعة بدي استفسر عن الانشطة الرياضية للطلاب مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-07
+syn-student_affairs-07-ar-2,مرحبا، بدي استفسر عن الانشطة الرياضية للطلاب وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-07
+syn-student_affairs-07-en-0,I have an inquiry about student sports activities,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-07
+syn-student_affairs-07-en-1,"Hey, i have an inquiry about student sports activities. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-07
+syn-student_affairs-07-en-2,Hello support team. I have an inquiry about student sports activities. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-07
+syn-student_affairs-08-ar-0,طلب تجديد البطاقة الجامعية لسه ما خلص,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-08
+syn-student_affairs-08-ar-1,يا جماعة طلب تجديد البطاقة الجامعية لسه ما خلص مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-08
+syn-student_affairs-08-ar-2,مرحبا، طلب تجديد البطاقة الجامعية لسه ما خلص وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-08
+syn-student_affairs-08-en-0,My student ID card renewal has not been processed,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-08
+syn-student_affairs-08-en-1,"Hey, my student ID card renewal has not been processed. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-08
+syn-student_affairs-08-en-2,Hello support team. My student ID card renewal has not been processed. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-08
+syn-student_affairs-09-ar-0,بدي حجز مشاركة بمسابقة طلابية,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-09
+syn-student_affairs-09-ar-1,يا جماعة بدي حجز مشاركة بمسابقة طلابية مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-09
+syn-student_affairs-09-ar-2,مرحبا، بدي حجز مشاركة بمسابقة طلابية وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-09
+syn-student_affairs-09-en-0,I need to enter a student competition,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-09
+syn-student_affairs-09-en-1,"Hey, i need to enter a student competition. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-09
+syn-student_affairs-09-en-2,Hello support team. I need to enter a student competition. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-09
+syn-student_affairs-10-ar-0,ترشيحي للجائزة الطلابية مش ظاهر,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-10
+syn-student_affairs-10-ar-1,يا جماعة ترشيحي للجائزة الطلابية مش ظاهر مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-10
+syn-student_affairs-10-ar-2,مرحبا، ترشيحي للجائزة الطلابية مش ظاهر وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-10
+syn-student_affairs-10-en-0,My student award nomination is missing,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-10
+syn-student_affairs-10-en-1,"Hey, my student award nomination is missing. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-10
+syn-student_affairs-10-en-2,Hello support team. My student award nomination is missing. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-10
+syn-student_affairs-11-ar-0,بدي اذن لتنظيم فعالية لنادي الطلاب,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-11
+syn-student_affairs-11-ar-1,يا جماعة بدي اذن لتنظيم فعالية لنادي الطلاب مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-11
+syn-student_affairs-11-ar-2,مرحبا، بدي اذن لتنظيم فعالية لنادي الطلاب وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-11
+syn-student_affairs-11-en-0,I need student affairs permission for a student club event,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-11
+syn-student_affairs-11-en-1,"Hey, i need student affairs permission for a student club event. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-11
+syn-student_affairs-11-en-2,Hello support team. I need student affairs permission for a student club event. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-11
+syn-student_affairs-12-ar-0,مش قادر اسجل بالرحلة الطلابية,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-12
+syn-student_affairs-12-ar-1,يا جماعة مش قادر اسجل بالرحلة الطلابية مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-12
+syn-student_affairs-12-ar-2,مرحبا، مش قادر اسجل بالرحلة الطلابية وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-12
+syn-student_affairs-12-en-0,I cannot join the student affairs trip,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-12
+syn-student_affairs-12-en-1,"Hey, i cannot join the student affairs trip. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-12
+syn-student_affairs-12-en-2,Hello support team. I cannot join the student affairs trip. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-12
+syn-student_affairs-13-ar-0,بدي انضم لنشاط ثقافي بالعمادة,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-13
+syn-student_affairs-13-ar-1,يا جماعة بدي انضم لنشاط ثقافي بالعمادة مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-13
+syn-student_affairs-13-ar-2,مرحبا، بدي انضم لنشاط ثقافي بالعمادة وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-13
+syn-student_affairs-13-en-0,I want to join a cultural student activity,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-13
+syn-student_affairs-13-en-1,"Hey, i want to join a cultural student activity. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-13
+syn-student_affairs-13-en-2,Hello support team. I want to join a cultural student activity. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-13
+syn-student_affairs-14-ar-0,طلب دعم المبادرة الطلابية محتاج متابعة,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-14
+syn-student_affairs-14-ar-1,يا جماعة طلب دعم المبادرة الطلابية محتاج متابعة مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-14
+syn-student_affairs-14-ar-2,مرحبا، طلب دعم المبادرة الطلابية محتاج متابعة وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-14
+syn-student_affairs-14-en-0,My student initiative support request needs follow up,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-14
+syn-student_affairs-14-en-1,"Hey, my student initiative support request needs follow up. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-14
+syn-student_affairs-14-en-2,Hello support team. My student initiative support request needs follow up. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-14
+syn-student_affairs-15-ar-0,بدي اقدم شكوى على اجراء انضباط طلابي,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-15
+syn-student_affairs-15-ar-1,يا جماعة بدي اقدم شكوى على اجراء انضباط طلابي مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-15
+syn-student_affairs-15-ar-2,مرحبا، بدي اقدم شكوى على اجراء انضباط طلابي وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-15
+syn-student_affairs-15-en-0,I want to appeal a student disciplinary procedure,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-15
+syn-student_affairs-15-en-1,"Hey, i want to appeal a student disciplinary procedure. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-15
+syn-student_affairs-15-en-2,Hello support team. I want to appeal a student disciplinary procedure. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-15
+syn-student_affairs-16-ar-0,كيف احدث معلومات بطاقتي الطلابية,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-16
+syn-student_affairs-16-ar-1,يا جماعة كيف احدث معلومات بطاقتي الطلابية مين بقدر يساعدني؟,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-16
+syn-student_affairs-16-ar-2,مرحبا، كيف احدث معلومات بطاقتي الطلابية وبحتاج مساعدة من الجامعة.,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-16
+syn-student_affairs-16-en-0,How can I update my student ID card information,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-16
+syn-student_affairs-16-en-1,"Hey, how can I update my student ID card information. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-16
+syn-student_affairs-16-en-2,Hello support team. How can I update my student ID card information. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-16
+syn-student_affairs-17-ar-0,بدي خطاب مشاركة من عمادة شؤون الطلبة,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-17
+syn-student_affairs-17-ar-1,يا جماعة بدي خطاب مشاركة من عمادة شؤون الطلبة مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-17
+syn-student_affairs-17-ar-2,مرحبا، بدي خطاب مشاركة من عمادة شؤون الطلبة وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-17
+syn-student_affairs-17-en-0,I need a participation letter from the student affairs deanship,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-17
+syn-student_affairs-17-en-1,"Hey, i need a participation letter from the student affairs deanship. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-17
+syn-student_affairs-17-en-2,Hello support team. I need a participation letter from the student affairs deanship. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-17
+syn-student_affairs-18-ar-0,ساعات التطوع الطلابي مش مسجلة,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-18
+syn-student_affairs-18-ar-1,يا جماعة ساعات التطوع الطلابي مش مسجلة مين بقدر يساعدني؟,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-18
+syn-student_affairs-18-ar-2,مرحبا، ساعات التطوع الطلابي مش مسجلة وبحتاج مساعدة من الجامعة.,student_affairs,medium,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-18
+syn-student_affairs-18-en-0,My student volunteering hours have not been recorded,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-18
+syn-student_affairs-18-en-1,"Hey, my student volunteering hours have not been recorded. Can someone help?",student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-18
+syn-student_affairs-18-en-2,Hello support team. My student volunteering hours have not been recorded. Please help me with this issue.,student_affairs,medium,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-18
+syn-student_affairs-19-ar-0,بدي اعرف شروط تأسيس نادي طلابي,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-19
+syn-student_affairs-19-ar-1,يا جماعة بدي اعرف شروط تأسيس نادي طلابي مين بقدر يساعدني؟,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-19
+syn-student_affairs-19-ar-2,مرحبا، بدي اعرف شروط تأسيس نادي طلابي وبحتاج مساعدة من الجامعة.,student_affairs,low,student_affairs,ar,synthetic,not_applicable,student_affairs-scenario-19
+syn-student_affairs-19-en-0,What are the requirements to establish a student club,student_affairs,low,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-19
+syn-student_affairs-19-en-1,"Hey, what are the requirements to establish a student club. Can someone help?",student_affairs,low,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-19
+syn-student_affairs-19-en-2,Hello support team. What are the requirements to establish a student club. Please help me with this issue.,student_affairs,low,student_affairs,en,synthetic,not_applicable,student_affairs-scenario-19
+syn-facilities-00-ar-0,المكيف خربان بقاعة المحاضرات,facilities,low,facilities,ar,synthetic,not_applicable,facilities-scenario-00
+syn-facilities-00-ar-1,يا جماعة المكيف خربان بقاعة المحاضرات مين بقدر يساعدني؟,facilities,low,facilities,ar,synthetic,not_applicable,facilities-scenario-00
+syn-facilities-00-ar-2,مرحبا، المكيف خربان بقاعة المحاضرات وبحتاج مساعدة من الجامعة.,facilities,low,facilities,ar,synthetic,not_applicable,facilities-scenario-00
+syn-facilities-00-en-0,The classroom air conditioner is broken,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-00
+syn-facilities-00-en-1,"Hey, the classroom air conditioner is broken. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-00
+syn-facilities-00-en-2,Hello support team. The classroom air conditioner is broken. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-00
+syn-facilities-01-ar-0,انارة الممر في المبنى مش شغالة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-01
+syn-facilities-01-ar-1,يا جماعة انارة الممر في المبنى مش شغالة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-01
+syn-facilities-01-ar-2,مرحبا، انارة الممر في المبنى مش شغالة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-01
+syn-facilities-01-en-0,The building corridor lights are not working,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-01
+syn-facilities-01-en-1,"Hey, the building corridor lights are not working. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-01
+syn-facilities-01-en-2,Hello support team. The building corridor lights are not working. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-01
+syn-facilities-02-ar-0,دورة المياه في الكلية بحاجة صيانة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-02
+syn-facilities-02-ar-1,يا جماعة دورة المياه في الكلية بحاجة صيانة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-02
+syn-facilities-02-ar-2,مرحبا، دورة المياه في الكلية بحاجة صيانة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-02
+syn-facilities-02-en-0,The faculty restroom needs maintenance,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-02
+syn-facilities-02-en-1,"Hey, the faculty restroom needs maintenance. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-02
+syn-facilities-02-en-2,Hello support team. The faculty restroom needs maintenance. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-02
+syn-facilities-03-ar-0,المصعد في مبنى الكلية متعطل,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-03
+syn-facilities-03-ar-1,يا جماعة المصعد في مبنى الكلية متعطل مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-03
+syn-facilities-03-ar-2,مرحبا، المصعد في مبنى الكلية متعطل وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-03
+syn-facilities-03-en-0,The faculty building elevator is out of service,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-03
+syn-facilities-03-en-1,"Hey, the faculty building elevator is out of service. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-03
+syn-facilities-03-en-2,Hello support team. The faculty building elevator is out of service. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-03
+syn-facilities-04-ar-0,باص الجامعة ما اجا على الموقف,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-04
+syn-facilities-04-ar-1,يا جماعة باص الجامعة ما اجا على الموقف مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-04
+syn-facilities-04-ar-2,مرحبا، باص الجامعة ما اجا على الموقف وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-04
+syn-facilities-04-en-0,The campus shuttle did not reach the bus stop,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-04
+syn-facilities-04-en-1,"Hey, the campus shuttle did not reach the bus stop. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-04
+syn-facilities-04-en-2,Hello support team. The campus shuttle did not reach the bus stop. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-04
+syn-facilities-05-ar-0,بدي ابلغ عن كرسي مكسور بالقاعة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-05
+syn-facilities-05-ar-1,يا جماعة بدي ابلغ عن كرسي مكسور بالقاعة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-05
+syn-facilities-05-ar-2,مرحبا، بدي ابلغ عن كرسي مكسور بالقاعة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-05
+syn-facilities-05-en-0,I want to report a broken classroom chair,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-05
+syn-facilities-05-en-1,"Hey, i want to report a broken classroom chair. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-05
+syn-facilities-05-en-2,Hello support team. I want to report a broken classroom chair. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-05
+syn-facilities-06-ar-0,في تسريب مياه بسقف المكتبة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-06
+syn-facilities-06-ar-1,يا جماعة في تسريب مياه بسقف المكتبة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-06
+syn-facilities-06-ar-2,مرحبا، في تسريب مياه بسقف المكتبة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-06
+syn-facilities-06-en-0,There is a water leak in the library ceiling,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-06
+syn-facilities-06-en-1,"Hey, there is a water leak in the library ceiling. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-06
+syn-facilities-06-en-2,Hello support team. There is a water leak in the library ceiling. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-06
+syn-facilities-07-ar-0,خدمة استعارة كتب المكتبة مش متاحة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-07
+syn-facilities-07-ar-1,يا جماعة خدمة استعارة كتب المكتبة مش متاحة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-07
+syn-facilities-07-ar-2,مرحبا، خدمة استعارة كتب المكتبة مش متاحة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-07
+syn-facilities-07-en-0,The library book borrowing service is unavailable,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-07
+syn-facilities-07-en-1,"Hey, the library book borrowing service is unavailable. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-07
+syn-facilities-07-en-2,Hello support team. The library book borrowing service is unavailable. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-07
+syn-facilities-08-ar-0,مدخل المبنى بحاجة منحدر للكراسي المتحركة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-08
+syn-facilities-08-ar-1,يا جماعة مدخل المبنى بحاجة منحدر للكراسي المتحركة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-08
+syn-facilities-08-ar-2,مرحبا، مدخل المبنى بحاجة منحدر للكراسي المتحركة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-08
+syn-facilities-08-en-0,The building entrance needs a wheelchair access ramp,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-08
+syn-facilities-08-en-1,"Hey, the building entrance needs a wheelchair access ramp. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-08
+syn-facilities-08-en-2,Hello support team. The building entrance needs a wheelchair access ramp. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-08
+syn-facilities-09-ar-0,باب المختبر ما بسكر وبده صيانة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-09
+syn-facilities-09-ar-1,يا جماعة باب المختبر ما بسكر وبده صيانة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-09
+syn-facilities-09-ar-2,مرحبا، باب المختبر ما بسكر وبده صيانة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-09
+syn-facilities-09-en-0,The laboratory door will not close and needs repair,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-09
+syn-facilities-09-en-1,"Hey, the laboratory door will not close and needs repair. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-09
+syn-facilities-09-en-2,Hello support team. The laboratory door will not close and needs repair. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-09
+syn-facilities-10-ar-0,بدي اعرف وين ابلغ عن نظافة القاعات,facilities,low,facilities,ar,synthetic,not_applicable,facilities-scenario-10
+syn-facilities-10-ar-1,يا جماعة بدي اعرف وين ابلغ عن نظافة القاعات مين بقدر يساعدني؟,facilities,low,facilities,ar,synthetic,not_applicable,facilities-scenario-10
+syn-facilities-10-ar-2,مرحبا، بدي اعرف وين ابلغ عن نظافة القاعات وبحتاج مساعدة من الجامعة.,facilities,low,facilities,ar,synthetic,not_applicable,facilities-scenario-10
+syn-facilities-10-en-0,Where can I report classroom cleaning problems,facilities,low,facilities,en,synthetic,not_applicable,facilities-scenario-10
+syn-facilities-10-en-1,"Hey, where can I report classroom cleaning problems. Can someone help?",facilities,low,facilities,en,synthetic,not_applicable,facilities-scenario-10
+syn-facilities-10-en-2,Hello support team. Where can I report classroom cleaning problems. Please help me with this issue.,facilities,low,facilities,en,synthetic,not_applicable,facilities-scenario-10
+syn-facilities-11-ar-0,مياه الشرب مش متوفرة بالمبنى,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-11
+syn-facilities-11-ar-1,يا جماعة مياه الشرب مش متوفرة بالمبنى مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-11
+syn-facilities-11-ar-2,مرحبا، مياه الشرب مش متوفرة بالمبنى وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-11
+syn-facilities-11-en-0,Drinking water is unavailable in the building,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-11
+syn-facilities-11-en-1,"Hey, drinking water is unavailable in the building. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-11
+syn-facilities-11-en-2,Hello support team. Drinking water is unavailable in the building. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-11
+syn-facilities-12-ar-0,مواقف السيارات الجامعية مسكرة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-12
+syn-facilities-12-ar-1,يا جماعة مواقف السيارات الجامعية مسكرة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-12
+syn-facilities-12-ar-2,مرحبا، مواقف السيارات الجامعية مسكرة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-12
+syn-facilities-12-en-0,The campus parking area is closed,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-12
+syn-facilities-12-en-1,"Hey, the campus parking area is closed. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-12
+syn-facilities-12-en-2,Hello support team. The campus parking area is closed. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-12
+syn-facilities-13-ar-0,في مشكلة بخدمة الطعام في الكافتيريا,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-13
+syn-facilities-13-ar-1,يا جماعة في مشكلة بخدمة الطعام في الكافتيريا مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-13
+syn-facilities-13-ar-2,مرحبا، في مشكلة بخدمة الطعام في الكافتيريا وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-13
+syn-facilities-13-en-0,There is a problem with the campus cafeteria food service,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-13
+syn-facilities-13-en-1,"Hey, there is a problem with the campus cafeteria food service. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-13
+syn-facilities-13-en-2,Hello support team. There is a problem with the campus cafeteria food service. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-13
+syn-facilities-14-ar-0,التدفئة مش شغالة بقاعة الدراسة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-14
+syn-facilities-14-ar-1,يا جماعة التدفئة مش شغالة بقاعة الدراسة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-14
+syn-facilities-14-ar-2,مرحبا، التدفئة مش شغالة بقاعة الدراسة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-14
+syn-facilities-14-en-0,The study room heating is not working,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-14
+syn-facilities-14-en-1,"Hey, the study room heating is not working. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-14
+syn-facilities-14-en-2,Hello support team. The study room heating is not working. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-14
+syn-facilities-15-ar-0,بدي استفسر عن مواعيد باصات الجامعة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-15
+syn-facilities-15-ar-1,يا جماعة بدي استفسر عن مواعيد باصات الجامعة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-15
+syn-facilities-15-ar-2,مرحبا، بدي استفسر عن مواعيد باصات الجامعة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-15
+syn-facilities-15-en-0,I need information about campus shuttle bus service times,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-15
+syn-facilities-15-en-1,"Hey, i need information about campus shuttle bus service times. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-15
+syn-facilities-15-en-2,Hello support team. I need information about campus shuttle bus service times. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-15
+syn-facilities-16-ar-0,لوحة الارشاد للمباني مكسورة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-16
+syn-facilities-16-ar-1,يا جماعة لوحة الارشاد للمباني مكسورة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-16
+syn-facilities-16-ar-2,مرحبا، لوحة الارشاد للمباني مكسورة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-16
+syn-facilities-16-en-0,The campus building direction sign is damaged,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-16
+syn-facilities-16-en-1,"Hey, the campus building direction sign is damaged. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-16
+syn-facilities-16-en-2,Hello support team. The campus building direction sign is damaged. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-16
+syn-facilities-17-ar-0,في عطل بمقبس الكهرباء بقاعة الدراسة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-17
+syn-facilities-17-ar-1,يا جماعة في عطل بمقبس الكهرباء بقاعة الدراسة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-17
+syn-facilities-17-ar-2,مرحبا، في عطل بمقبس الكهرباء بقاعة الدراسة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-17
+syn-facilities-17-en-0,An electrical outlet in the study room is broken,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-17
+syn-facilities-17-en-1,"Hey, an electrical outlet in the study room is broken. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-17
+syn-facilities-17-en-2,Hello support team. An electrical outlet in the study room is broken. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-17
+syn-facilities-18-ar-0,خدمة تصوير الوثائق في المكتبة متوقفة,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-18
+syn-facilities-18-ar-1,يا جماعة خدمة تصوير الوثائق في المكتبة متوقفة مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-18
+syn-facilities-18-ar-2,مرحبا، خدمة تصوير الوثائق في المكتبة متوقفة وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-18
+syn-facilities-18-en-0,The library document photocopying service is unavailable,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-18
+syn-facilities-18-en-1,"Hey, the library document photocopying service is unavailable. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-18
+syn-facilities-18-en-2,Hello support team. The library document photocopying service is unavailable. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-18
+syn-facilities-19-ar-0,بدي ابلغ عن زجاج مكسور بالمبنى,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-19
+syn-facilities-19-ar-1,يا جماعة بدي ابلغ عن زجاج مكسور بالمبنى مين بقدر يساعدني؟,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-19
+syn-facilities-19-ar-2,مرحبا، بدي ابلغ عن زجاج مكسور بالمبنى وبحتاج مساعدة من الجامعة.,facilities,medium,facilities,ar,synthetic,not_applicable,facilities-scenario-19
+syn-facilities-19-en-0,I need to report a broken window in the building,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-19
+syn-facilities-19-en-1,"Hey, i need to report a broken window in the building. Can someone help?",facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-19
+syn-facilities-19-en-2,Hello support team. I need to report a broken window in the building. Please help me with this issue.,facilities,medium,facilities,en,synthetic,not_applicable,facilities-scenario-19
+syn-general-00-ar-0,كيف بقدر اتواصل مع استعلامات الجامعة,general,low,general,ar,synthetic,not_applicable,general-scenario-00
+syn-general-00-ar-1,يا جماعة كيف بقدر اتواصل مع استعلامات الجامعة مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-00
+syn-general-00-ar-2,مرحبا، كيف بقدر اتواصل مع استعلامات الجامعة وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-00
+syn-general-00-en-0,How can I contact the university information desk,general,medium,general,en,synthetic,not_applicable,general-scenario-00
+syn-general-00-en-1,"Hey, how can I contact the university information desk. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-00
+syn-general-00-en-2,Hello support team. How can I contact the university information desk. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-00
+syn-general-01-ar-0,بدي اعرف عنوان الجامعة الرسمي,general,low,general,ar,synthetic,not_applicable,general-scenario-01
+syn-general-01-ar-1,يا جماعة بدي اعرف عنوان الجامعة الرسمي مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-01
+syn-general-01-ar-2,مرحبا، بدي اعرف عنوان الجامعة الرسمي وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-01
+syn-general-01-en-0,What is the official university address,general,medium,general,en,synthetic,not_applicable,general-scenario-01
+syn-general-01-en-1,"Hey, what is the official university address. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-01
+syn-general-01-en-2,Hello support team. What is the official university address. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-01
+syn-general-02-ar-0,مين الجهة المناسبة لاستفساري العام,general,medium,general,ar,synthetic,not_applicable,general-scenario-02
+syn-general-02-ar-1,يا جماعة مين الجهة المناسبة لاستفساري العام مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-02
+syn-general-02-ar-2,مرحبا، مين الجهة المناسبة لاستفساري العام وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-02
+syn-general-02-en-0,Which office should receive my general inquiry,general,medium,general,en,synthetic,not_applicable,general-scenario-02
+syn-general-02-en-1,"Hey, which office should receive my general inquiry. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-02
+syn-general-02-en-2,Hello support team. Which office should receive my general inquiry. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-02
+syn-general-03-ar-0,بدي دليل الخدمات الجامعية بشكل عام,general,medium,general,ar,synthetic,not_applicable,general-scenario-03
+syn-general-03-ar-1,يا جماعة بدي دليل الخدمات الجامعية بشكل عام مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-03
+syn-general-03-ar-2,مرحبا، بدي دليل الخدمات الجامعية بشكل عام وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-03
+syn-general-03-en-0,I need a general university services directory,general,medium,general,en,synthetic,not_applicable,general-scenario-03
+syn-general-03-en-1,"Hey, i need a general university services directory. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-03
+syn-general-03-en-2,Hello support team. I need a general university services directory. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-03
+syn-general-04-ar-0,وين بلاقي ارقام التواصل العامة للجامعة,general,low,general,ar,synthetic,not_applicable,general-scenario-04
+syn-general-04-ar-1,يا جماعة وين بلاقي ارقام التواصل العامة للجامعة مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-04
+syn-general-04-ar-2,مرحبا، وين بلاقي ارقام التواصل العامة للجامعة وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-04
+syn-general-04-en-0,Where can I find the general university contact directory,general,low,general,en,synthetic,not_applicable,general-scenario-04
+syn-general-04-en-1,"Hey, where can I find the general university contact directory. Can someone help?",general,low,general,en,synthetic,not_applicable,general-scenario-04
+syn-general-04-en-2,Hello support team. Where can I find the general university contact directory. Please help me with this issue.,general,low,general,en,synthetic,not_applicable,general-scenario-04
+syn-general-05-ar-0,بدي اعرف طريقة تقديم اقتراح للجامعة,general,low,general,ar,synthetic,not_applicable,general-scenario-05
+syn-general-05-ar-1,يا جماعة بدي اعرف طريقة تقديم اقتراح للجامعة مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-05
+syn-general-05-ar-2,مرحبا، بدي اعرف طريقة تقديم اقتراح للجامعة وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-05
+syn-general-05-en-0,How can I submit a general suggestion to the university,general,medium,general,en,synthetic,not_applicable,general-scenario-05
+syn-general-05-en-1,"Hey, how can I submit a general suggestion to the university. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-05
+syn-general-05-en-2,Hello support team. How can I submit a general suggestion to the university. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-05
+syn-general-06-ar-0,عندي سؤال عام ومش عارف لمين اوجهه,general,medium,general,ar,synthetic,not_applicable,general-scenario-06
+syn-general-06-ar-1,يا جماعة عندي سؤال عام ومش عارف لمين اوجهه مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-06
+syn-general-06-ar-2,مرحبا، عندي سؤال عام ومش عارف لمين اوجهه وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-06
+syn-general-06-en-0,I have a general question and do not know which office handles it,general,medium,general,en,synthetic,not_applicable,general-scenario-06
+syn-general-06-en-1,"Hey, i have a general question and do not know which office handles it. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-06
+syn-general-06-en-2,Hello support team. I have a general question and do not know which office handles it. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-06
+syn-general-07-ar-0,هل يوجد دليل للطالب الجديد,general,medium,general,ar,synthetic,not_applicable,general-scenario-07
+syn-general-07-ar-1,يا جماعة هل يوجد دليل للطالب الجديد مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-07
+syn-general-07-ar-2,مرحبا، هل يوجد دليل للطالب الجديد وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-07
+syn-general-07-en-0,Is there a general guide for new students,general,medium,general,en,synthetic,not_applicable,general-scenario-07
+syn-general-07-en-1,"Hey, is there a general guide for new students. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-07
+syn-general-07-en-2,Hello support team. Is there a general guide for new students. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-07
+syn-general-08-ar-0,بدي معلومات عامة عن الكليات الموجودة,general,medium,general,ar,synthetic,not_applicable,general-scenario-08
+syn-general-08-ar-1,يا جماعة بدي معلومات عامة عن الكليات الموجودة مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-08
+syn-general-08-ar-2,مرحبا، بدي معلومات عامة عن الكليات الموجودة وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-08
+syn-general-08-en-0,I need general information about the university faculties,general,medium,general,en,synthetic,not_applicable,general-scenario-08
+syn-general-08-en-1,"Hey, i need general information about the university faculties. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-08
+syn-general-08-en-2,Hello support team. I need general information about the university faculties. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-08
+syn-general-09-ar-0,وين بلاقي الاخبار الرسمية للجامعة,general,low,general,ar,synthetic,not_applicable,general-scenario-09
+syn-general-09-ar-1,يا جماعة وين بلاقي الاخبار الرسمية للجامعة مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-09
+syn-general-09-ar-2,مرحبا، وين بلاقي الاخبار الرسمية للجامعة وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-09
+syn-general-09-en-0,Where are official university announcements published,general,low,general,en,synthetic,not_applicable,general-scenario-09
+syn-general-09-en-1,"Hey, where are official university announcements published. Can someone help?",general,low,general,en,synthetic,not_applicable,general-scenario-09
+syn-general-09-en-2,Hello support team. Where are official university announcements published. Please help me with this issue.,general,low,general,en,synthetic,not_applicable,general-scenario-09
+syn-general-10-ar-0,بدي رابط الموقع الرسمي للجامعة,general,medium,general,ar,synthetic,not_applicable,general-scenario-10
+syn-general-10-ar-1,يا جماعة بدي رابط الموقع الرسمي للجامعة مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-10
+syn-general-10-ar-2,مرحبا، بدي رابط الموقع الرسمي للجامعة وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-10
+syn-general-10-en-0,I need the official university website link,general,medium,general,en,synthetic,not_applicable,general-scenario-10
+syn-general-10-en-1,"Hey, i need the official university website link. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-10
+syn-general-10-en-2,Hello support team. I need the official university website link. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-10
+syn-general-11-ar-0,كيف اتأكد ان الاعلان صادر عن الجامعة,general,low,general,ar,synthetic,not_applicable,general-scenario-11
+syn-general-11-ar-1,يا جماعة كيف اتأكد ان الاعلان صادر عن الجامعة مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-11
+syn-general-11-ar-2,مرحبا، كيف اتأكد ان الاعلان صادر عن الجامعة وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-11
+syn-general-11-en-0,How can I verify an official university announcement,general,medium,general,en,synthetic,not_applicable,general-scenario-11
+syn-general-11-en-1,"Hey, how can I verify an official university announcement. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-11
+syn-general-11-en-2,Hello support team. How can I verify an official university announcement. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-11
+syn-general-12-ar-0,بدي اسأل عن ساعات عمل الاستعلامات,general,medium,general,ar,synthetic,not_applicable,general-scenario-12
+syn-general-12-ar-1,يا جماعة بدي اسأل عن ساعات عمل الاستعلامات مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-12
+syn-general-12-ar-2,مرحبا، بدي اسأل عن ساعات عمل الاستعلامات وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-12
+syn-general-12-en-0,What are the general information desk opening hours,general,low,general,en,synthetic,not_applicable,general-scenario-12
+syn-general-12-en-1,"Hey, what are the general information desk opening hours. Can someone help?",general,low,general,en,synthetic,not_applicable,general-scenario-12
+syn-general-12-en-2,Hello support team. What are the general information desk opening hours. Please help me with this issue.,general,low,general,en,synthetic,not_applicable,general-scenario-12
+syn-general-13-ar-0,وين الاقي الاسئلة العامة المتكررة,general,low,general,ar,synthetic,not_applicable,general-scenario-13
+syn-general-13-ar-1,يا جماعة وين الاقي الاسئلة العامة المتكررة مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-13
+syn-general-13-ar-2,مرحبا، وين الاقي الاسئلة العامة المتكررة وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-13
+syn-general-13-en-0,Where can I read general university frequently asked questions,general,low,general,en,synthetic,not_applicable,general-scenario-13
+syn-general-13-en-1,"Hey, where can I read general university frequently asked questions. Can someone help?",general,low,general,en,synthetic,not_applicable,general-scenario-13
+syn-general-13-en-2,Hello support team. Where can I read general university frequently asked questions. Please help me with this issue.,general,low,general,en,synthetic,not_applicable,general-scenario-13
+syn-general-14-ar-0,بدي ارسل ملاحظة عامة عن تجربة الطالب,general,medium,general,ar,synthetic,not_applicable,general-scenario-14
+syn-general-14-ar-1,يا جماعة بدي ارسل ملاحظة عامة عن تجربة الطالب مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-14
+syn-general-14-ar-2,مرحبا، بدي ارسل ملاحظة عامة عن تجربة الطالب وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-14
+syn-general-14-en-0,I would like to send general feedback about the student experience,general,medium,general,en,synthetic,not_applicable,general-scenario-14
+syn-general-14-en-1,"Hey, i would like to send general feedback about the student experience. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-14
+syn-general-14-en-2,Hello support team. I would like to send general feedback about the student experience. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-14
+syn-general-15-ar-0,هل في دليل تعريفي للزوار,general,medium,general,ar,synthetic,not_applicable,general-scenario-15
+syn-general-15-ar-1,يا جماعة هل في دليل تعريفي للزوار مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-15
+syn-general-15-ar-2,مرحبا، هل في دليل تعريفي للزوار وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-15
+syn-general-15-en-0,Is there a general university visitor guide,general,medium,general,en,synthetic,not_applicable,general-scenario-15
+syn-general-15-en-1,"Hey, is there a general university visitor guide. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-15
+syn-general-15-en-2,Hello support team. Is there a general university visitor guide. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-15
+syn-general-16-ar-0,كيف بلاقي الجهة المسؤولة عن خدمة معينة,general,low,general,ar,synthetic,not_applicable,general-scenario-16
+syn-general-16-ar-1,يا جماعة كيف بلاقي الجهة المسؤولة عن خدمة معينة مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-16
+syn-general-16-ar-2,مرحبا، كيف بلاقي الجهة المسؤولة عن خدمة معينة وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-16
+syn-general-16-en-0,How do I identify the university office responsible for a service,general,medium,general,en,synthetic,not_applicable,general-scenario-16
+syn-general-16-en-1,"Hey, how do I identify the university office responsible for a service. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-16
+syn-general-16-en-2,Hello support team. How do I identify the university office responsible for a service. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-16
+syn-general-17-ar-0,بدي معلومات عامة عن طريقة التواصل الرسمي,general,medium,general,ar,synthetic,not_applicable,general-scenario-17
+syn-general-17-ar-1,يا جماعة بدي معلومات عامة عن طريقة التواصل الرسمي مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-17
+syn-general-17-ar-2,مرحبا، بدي معلومات عامة عن طريقة التواصل الرسمي وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-17
+syn-general-17-en-0,I need general information about official university correspondence,general,medium,general,en,synthetic,not_applicable,general-scenario-17
+syn-general-17-en-1,"Hey, i need general information about official university correspondence. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-17
+syn-general-17-en-2,Hello support team. I need general information about official university correspondence. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-17
+syn-general-18-ar-0,وين بنشروا التعليمات العامة للطلبة,general,low,general,ar,synthetic,not_applicable,general-scenario-18
+syn-general-18-ar-1,يا جماعة وين بنشروا التعليمات العامة للطلبة مين بقدر يساعدني؟,general,low,general,ar,synthetic,not_applicable,general-scenario-18
+syn-general-18-ar-2,مرحبا، وين بنشروا التعليمات العامة للطلبة وبحتاج مساعدة من الجامعة.,general,low,general,ar,synthetic,not_applicable,general-scenario-18
+syn-general-18-en-0,Where are general instructions for university students published,general,low,general,en,synthetic,not_applicable,general-scenario-18
+syn-general-18-en-1,"Hey, where are general instructions for university students published. Can someone help?",general,low,general,en,synthetic,not_applicable,general-scenario-18
+syn-general-18-en-2,Hello support team. Where are general instructions for university students published. Please help me with this issue.,general,low,general,en,synthetic,not_applicable,general-scenario-18
+syn-general-19-ar-0,بدي استفسر عن نموذج طلب معلومات عام,general,medium,general,ar,synthetic,not_applicable,general-scenario-19
+syn-general-19-ar-1,يا جماعة بدي استفسر عن نموذج طلب معلومات عام مين بقدر يساعدني؟,general,medium,general,ar,synthetic,not_applicable,general-scenario-19
+syn-general-19-ar-2,مرحبا، بدي استفسر عن نموذج طلب معلومات عام وبحتاج مساعدة من الجامعة.,general,medium,general,ar,synthetic,not_applicable,general-scenario-19
+syn-general-19-en-0,I need help finding the general information request form,general,medium,general,en,synthetic,not_applicable,general-scenario-19
+syn-general-19-en-1,"Hey, i need help finding the general information request form. Can someone help?",general,medium,general,en,synthetic,not_applicable,general-scenario-19
+syn-general-19-en-2,Hello support team. I need help finding the general information request form. Please help me with this issue.,general,medium,general,en,synthetic,not_applicable,general-scenario-19

@@ -195,8 +195,9 @@
     ]
   },
   "input_sha256": {
-    "synthetic.csv": "9f5bf39e145e0d3692013e1857e258bd83c1685e0399de1605ce6a012dd2db49"
+    "synthetic.csv": "5b7e31e3196ea4dfb680c44f0d7d98f7efd5b81739a447556297cffc2753216f"
   },
+  "hash_normalization": "UTF-8 bytes with CRLF normalized to LF",
   "confidence_selection": [
     {
       "threshold": 0.05,

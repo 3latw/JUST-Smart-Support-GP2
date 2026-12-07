@@ -1,0 +1,26 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {schema} from '../server/db.js';
+import {gp2Schema} from '../server/gp2-schema.js';
+
+const root=new URL('../',import.meta.url),check=process.argv.includes('--check');
+const tables=[...schema,...gp2Schema].filter(s=>s.startsWith('CREATE TABLE')).map(sql=>{const [,name,body]=sql.match(/CREATE TABLE IF NOT EXISTS (\w+) \((.*)\)$/);return {name,columns:body.split(/,(?![^()]*\))/).map(c=>c.trim())}});
+const dictionary=['# Database dictionary','','Generated from `server/db.js` and `server/gp2-schema.js`; regenerate with `npm run docs`. Text timestamps use ISO 8601 UTC; booleans use integers for shared SQLite/PostgreSQL SQL.',''];
+const er=['# Entity relationship diagram','','Generated from actual declared foreign keys. `users.department` is a legacy text field validated by application code, not a database foreign key. Event actor can be a user ID or `system`.','','```mermaid','erDiagram'];
+for(const table of tables){
+ dictionary.push('## '+table.name,'','| Column | SQL declaration |','|---|---|',...table.columns.map(c=>{const [name,...rest]=c.split(' ');return '| '+name+' | '+rest.join(' ')+' |'}),'');
+ er.push('    '+table.name+' {');
+ for(const column of table.columns){const [name,type]=column.split(' ');er.push('        '+type+' '+name+(/PRIMARY KEY/.test(column)?' PK':/REFERENCES/.test(column)?' FK':''))}
+ er.push('    }');
+}
+for(const table of tables)for(const column of table.columns){const match=column.match(/^(\w+).*REFERENCES (\w+)\((\w+)\)/);if(match)er.push(`    ${match[2]} ||--${/PRIMARY KEY/.test(column)?'o|':'o{'} ${table.name} : "${match[1]}"`)}
+er.push('```','');
+const routes=[];
+for(const name of ['server/app.js','server/gp2.js','server/dataset.js']){const content=await readFile(new URL(name,root),'utf8');for(const match of content.matchAll(/register\('(GET|POST)','(\/api\/[^']+)'/g))routes.push({method:match[1],path:match[2],file:name})}
+routes.push({method:'GET',path:'/api/events',file:'server/app.js'},{method:'GET',path:'/api/download',file:'server/app.js'});
+routes.sort((a,b)=>a.path.localeCompare(b.path)||a.method.localeCompare(b.method));
+const inventory=['# Implemented API inventory','','Generated from route registrations. Request/response and authorization contracts are explained in [API.md](API.md).','','| Method | Path | Owning source |','|---|---|---|',...routes.map(r=>`| ${r.method} | ${r.path} | [${r.file}](../${r.file}) |`),''];
+for(const [name,lines] of [['docs/DATABASE.md',dictionary],['docs/ER.md',er],['docs/API-inventory.md',inventory]]){
+ const content=lines.join('\n');
+ if(check){if((await readFile(new URL(name,root),'utf8')).replace(/\r\n/g,'\n')!==content)throw Error('Documentation drift: '+name)}else await writeFile(new URL(name,root),content);
+}
+console.log(`${check?'Verified':'Generated'} ${tables.length} table definitions and ${routes.length} API routes`);

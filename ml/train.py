@@ -37,7 +37,7 @@ def read_dataset(paths):
             for row in csv.DictReader(stream):
                 if row.get('category') not in CATEGORIES or row.get('language') not in ['ar', 'en'] or row.get('priority') not in ['critical', 'high', 'medium', 'low']:
                     raise ValueError('Invalid category, language or priority')
-                if row.get('department') not in ['registration','academic','it','finance','scheduling','student_affairs','facilities','general']:
+                if row.get('department') not in ['registration','academic','it','finance','scheduling','student_affairs','facilities','general'] and not re.fullmatch(r'academic-[a-z0-9-]+',row.get('department','')):
                     raise ValueError('Invalid department')
                 if row.get('source') not in ['synthetic', 'student', 'manual']:
                     raise ValueError('Source must be explicit')
@@ -120,7 +120,7 @@ def main():
     output = Path(args.output); output.mkdir(parents=True, exist_ok=True)
     (output / 'model.json').write_text(json.dumps(export, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     manifests = {key: [rows[i]['id'] for i in indexes] for key, indexes in split.items()}
-    report = {'selected_model': name, 'selection_metric': 'validation macro F1', 'seed': 42, 'sklearn_version': sklearn.__version__, 'records': len(rows), 'sources': source_counts, 'by_category': dict(Counter(r['category'] for r in rows)), 'by_language': dict(Counter(r['language'] for r in rows)), 'split_sizes': {k: len(v) for k,v in split.items()}, 'split_groups': {k: sorted(set(rows[i]['group_id'] for i in v)) for k,v in split.items()}, 'input_sha256': {str(Path(p).name): hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in args.data}, 'confidence_selection': thresholds, 'threshold': threshold, 'results': results, 'limitation': 'Synthetic development benchmark is not evidence of real student generalization. Collect consented anonymous student examples and run independent evaluation.'}
+    report = {'selected_model': name, 'selection_metric': 'validation macro F1', 'seed': 42, 'sklearn_version': sklearn.__version__, 'records': len(rows), 'sources': source_counts, 'by_category': dict(Counter(r['category'] for r in rows)), 'by_language': dict(Counter(r['language'] for r in rows)), 'split_sizes': {k: len(v) for k,v in split.items()}, 'split_groups': {k: sorted(set(rows[i]['group_id'] for i in v)) for k,v in split.items()}, 'input_sha256': {str(Path(p).name): hashlib.sha256(Path(p).read_bytes().replace(b'\r\n',b'\n')).hexdigest() for p in args.data}, 'hash_normalization': 'UTF-8 bytes with CRLF normalized to LF', 'confidence_selection': thresholds, 'threshold': threshold, 'results': results, 'limitation': 'Synthetic development benchmark is not evidence of real student generalization. Collect consented anonymous student examples and run independent evaluation.'}
     (output / 'evaluation.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
     (output / 'split-manifest.json').write_text(json.dumps(manifests, indent=2), encoding='utf-8')
     fixtures = []

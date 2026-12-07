@@ -1,4 +1,6 @@
-# GP2 requirements audit
+# GP2 requirements audit — historical baseline
+
+> This audit records the gaps before implementation. For the delivered behavior and remaining field work, read [GP2-REPORT.md](GP2-REPORT.md).
 
 Date: 7 December 2026. Baseline: `3latw/JUST-Smart-Support@e83ae9f85670a29582b5cd24b53cfcd9111b463c`.
 
