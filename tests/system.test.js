@@ -354,7 +354,7 @@ test('Complete workflow: verified account, roles, access, tickets, files, assess
  await t.test('staff and other student login',async()=>{for(const [c,email] of [[admin,'admin@demo.test'],[medical,'medical@demo.test'],[other,'student@demo.test']])assert.equal((await c('/api/login',{email,password:'DemoPass123!'})).status,200)});
  let ticket,secret,attachment;
  await t.test('create/classify tickets and validate attachments',async()=>{
-  const cls=await student('/api/classify',{text:'urgent account login'});assert.equal(cls.data.category,'account');assert.equal(cls.data.priority,'high');
+  const cls=await student('/api/classify',{text:'urgent account login'});assert.equal(cls.data.category,'technical');assert.equal(cls.data.priority,'high'); // GP2 taxonomy: legacy account -> technical
   r=await student('/api/tickets',{title:'Login problem',description:'<img src=x onerror=alert(1)>',category:'account',priority:'high',files:[{name:'example.txt',mime:'text/plain',data:Buffer.from('hello').toString('base64')}]});assert.equal(r.status,200);ticket=r.data.id;
   r=await student('/api/tickets',{title:'Confidential request',description:'private',category:'medical'});assert.equal(r.status,200);secret=r.data.id;
   r=await student('/api/tickets');assert.equal(r.data.length,2);attachment=r.data.find(x=>x.id===ticket).attachments[0].id;

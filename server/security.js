@@ -12,5 +12,9 @@ export function passwordOf(value){if(typeof value!=='string'||value.length<10||v
 export function safeUser(u){const {password,...rest}=u;return rest}
 export function cookies(req){return Object.fromEntries((req.headers.cookie||'').split(';').map(s=>s.trim().split('=')).filter(a=>a.length===2))}
 export const sensitive=category=>['medical','mental_health'].includes(category);
-export function canAccess(user,ticket){return user.role==='student'?ticket.user_id===user.id:user.role==='admin'?!sensitive(ticket.category):user.role==='staff'&&user.department===ticket.category}
+export function canAccess(user,ticket){
+ const department=ticket.department_id||ticket.category;
+ const protectedTicket=sensitive(ticket.category)||sensitive(department);
+ return user.role==='student'?ticket.user_id===user.id:user.role==='admin'?!protectedTicket:user.role==='staff'&&user.department===department;
+}
 

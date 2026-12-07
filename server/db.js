@@ -31,5 +31,18 @@ export async function openDb({file='data/support.sqlite',url}={}) {
     close=async()=>db.close();
   }
   for(const stmt of schema) await query(stmt);
-  return {query,one:async(sql,...params)=>(await query(sql,...params))[0],close};
+  // A transaction always uses one PostgreSQL client; SQLite writers serialize.
+  let queue=Promise.resolve();
+  const transaction=fn=>{
+    const run=async()=>{
+      const client=url?await db.connect():null;
+      const txQuery=client?async(sql,...params)=>{let i=0;return (await client.query(sql.replace(/\?/g,()=>'$'+ ++i),params)).rows}:query;
+      const tx={query:txQuery,one:async(sql,...params)=>(await txQuery(sql,...params))[0]};
+      try{await txQuery('BEGIN');const value=await fn(tx);await txQuery('COMMIT');return value}
+      catch(error){await txQuery('ROLLBACK');throw error}finally{client?.release()}
+    };
+    const result=queue.then(run);queue=result.catch(()=>{});return result;
+  };
+  const queuedQuery=async(sql,...params)=>{await queue;return query(sql,...params)};
+  return {query:queuedQuery,one:async(sql,...params)=>(await queuedQuery(sql,...params))[0],close,transaction};
 }

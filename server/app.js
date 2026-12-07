@@ -9,6 +9,7 @@ import {fileURLToPath} from 'node:url';
 import {openDb} from './db.js';
 import {id,now,digest,token,hashPassword,checkPassword,HttpError,requireText,emailOf,passwordOf,safeUser,cookies,canAccess,sensitive} from './security.js';
 import {categories,classify,answer,smartClassify,smartDraft,smartInsight} from './ai.js';
+import {installGp2} from './gp2.js';
 const root=fileURLToPath(new URL('../public/',import.meta.url));
 const statuses=['open','in_progress','closed'];
 const priorities=['low','normal','high'];
@@ -73,7 +74,7 @@ export async function createApp(config={}){
   else if(!await one('SELECT id FROM users WHERE email=?',config.adminEmail.toLowerCase()))await createUser({name:'Administrator',email:emailOf(config.adminEmail),password:passwordOf(config.adminPassword),role:'admin',verified:1});
  }
  const guard=(u,roles)=>{if(!u||!u.verified)throw new HttpError(401,'Sign in and verify your email');if(roles&&!roles.includes(u.role))throw new HttpError(403,'Not authorized');return u};
- const getTicket=async(u,tid)=>{guard(u);const t=await one('SELECT * FROM tickets WHERE id=?',tid);if(!t||!canAccess(u,t))throw new HttpError(404,'Ticket not found');return t};
+ const getTicket=async(u,tid)=>{guard(u);const t=await one('SELECT t.*,m.department_id FROM tickets t JOIN ticket_meta m ON m.ticket_id=t.id WHERE t.id=?',tid);if(!t||!canAccess(u,t))throw new HttpError(404,'Ticket not found');return t};
  const scoped=async(u)=>{guard(u);if(u.role==='student')return q('SELECT * FROM tickets WHERE user_id=? ORDER BY updated_at DESC',u.id);
  if(u.role==='staff')return q('SELECT * FROM tickets WHERE category=? ORDER BY updated_at DESC',u.department);
  return q("SELECT * FROM tickets WHERE category NOT IN ('medical','mental_health') ORDER BY updated_at DESC");};
@@ -131,6 +132,7 @@ export async function createApp(config={}){
  register('GET','/api/appointments',async({user})=>{guard(user);if(user.role==='student')return q('SELECT * FROM appointments WHERE user_id=? ORDER BY created_at DESC',user.id);if(user.role==='staff')return q('SELECT * FROM appointments WHERE department=? ORDER BY created_at DESC',user.department);return q("SELECT * FROM appointments WHERE department NOT IN ('medical','mental_health') ORDER BY created_at DESC")});
  register('POST','/api/appointments',async({user,data})=>{guard(user,['student']);const when=new Date(data.when);if(!Number.isFinite(+when)||+when<Date.now())throw new HttpError(400,'Choose a future appointment');const a={id:id(),user_id:user.id,department:category(data.department),requested_at:when.toISOString(),status:'requested',note:typeof data.note==='string'?data.note.trim().slice(0,500):'',created_at:now()};await q('INSERT INTO appointments VALUES (?,?,?,?,?,?,?)',...Object.values(a));return a});
  register('POST','/api/appointments/status',async({user,data})=>{guard(user,['admin','staff']);const a=await one('SELECT * FROM appointments WHERE id=?',data.id);if(!a||!canAccess(user,{category:a.department,user_id:a.user_id}))throw new HttpError(404,'Appointment not found');const status=select(data.status,['approved','declined'],'status');await q('UPDATE appointments SET status=? WHERE id=?',status,a.id);await notify(a.user_id,'Your appointment request was updated');return{ok:true}});
+ const gp2=await installGp2({db,config,register,guard,event,sendEmail,createUser,audit,filePayload});
  const server=createServer(async(req,res)=>{
   res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('X-Frame-Options','DENY');res.setHeader('Referrer-Policy','no-referrer');res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
   try{
@@ -144,11 +146,11 @@ export async function createApp(config={}){
     if(req.method==='POST'){const key=(user?.id||req.socket.remoteAddress)+'|'+path;const entry=limits.get(key);const limit=['/api/login','/api/register','/api/verify','/api/password/forgot','/api/password/reset','/api/verification/resend'].includes(path)?12:90;const time=Date.now();if(limits.size>20000)for(const [k,v] of limits)if(v.until<time)limits.delete(k);if(!entry||entry.until<time)limits.set(key,{count:1,until:time+60000});else if(++entry.count>limit)throw new HttpError(429,'Too many requests');if(!(req.headers['content-type']||'').startsWith('application/json'))throw new HttpError(415,'JSON required')}
     const data=req.method==='POST'?await body(req):{};const result=await handler({req,res,user,data});return output(res,200,result);
    }
-   const allowed=['/','/index.html','/app.js','/styles.css','/manifest.json','/sw.js','/icon.svg','/just-logo.png'];if(req.method!=='GET'||!allowed.includes(path))throw new HttpError(404,'Not found');
+   const allowed=['/','/index.html','/app.js','/gp2-ui.js','/styles.css','/manifest.json','/sw.js','/icon.svg','/just-logo.png'];if(req.method!=='GET'||!allowed.includes(path))throw new HttpError(404,'Not found');
    const file=path==='/'?'index.html':path.slice(1);res.writeHead(200,{'Content-Type':mimeTypes[extname(file)]||'application/octet-stream','Cache-Control':'no-cache'});res.end(await readFile(join(root,file)));
   }catch(error){if(res.headersSent){res.end();return}if(error instanceof HttpError)return output(res,error.status,{error:error.message});console.error('Unexpected request failure:',error.code||error.name);output(res,500,{error:'Unexpected server error'})}
  });
- return{server,db,async close(){for(const set of subscribers.values())for(const res of set)res.end();await new Promise(resolve=>server.close(resolve));await db.close()}};
+ return{server,db,gp2,async close(){await gp2.close();for(const set of subscribers.values())for(const res of set)res.end();await new Promise(resolve=>server.close(resolve));await db.close()}};
 }
 
 

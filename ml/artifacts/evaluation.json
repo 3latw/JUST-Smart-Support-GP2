@@ -1,0 +1,1221 @@
+{
+  "selected_model": "linear_svm",
+  "selection_metric": "validation macro F1",
+  "seed": 42,
+  "sklearn_version": "1.9.1",
+  "records": 960,
+  "sources": {
+    "synthetic": 960
+  },
+  "by_category": {
+    "registration": 120,
+    "academic": 120,
+    "technical": 120,
+    "financial": 120,
+    "scheduling": 120,
+    "student_affairs": 120,
+    "facilities": 120,
+    "general": 120
+  },
+  "by_language": {
+    "ar": 480,
+    "en": 480
+  },
+  "split_sizes": {
+    "train": 576,
+    "validation": 192,
+    "test": 192
+  },
+  "split_groups": {
+    "train": [
+      "academic-scenario-00",
+      "academic-scenario-01",
+      "academic-scenario-02",
+      "academic-scenario-03",
+      "academic-scenario-06",
+      "academic-scenario-07",
+      "academic-scenario-08",
+      "academic-scenario-10",
+      "academic-scenario-11",
+      "academic-scenario-12",
+      "academic-scenario-16",
+      "academic-scenario-17",
+      "facilities-scenario-00",
+      "facilities-scenario-02",
+      "facilities-scenario-04",
+      "facilities-scenario-05",
+      "facilities-scenario-06",
+      "facilities-scenario-07",
+      "facilities-scenario-09",
+      "facilities-scenario-13",
+      "facilities-scenario-15",
+      "facilities-scenario-17",
+      "facilities-scenario-18",
+      "facilities-scenario-19",
+      "financial-scenario-01",
+      "financial-scenario-03",
+      "financial-scenario-06",
+      "financial-scenario-07",
+      "financial-scenario-08",
+      "financial-scenario-11",
+      "financial-scenario-12",
+      "financial-scenario-14",
+      "financial-scenario-15",
+      "financial-scenario-16",
+      "financial-scenario-17",
+      "financial-scenario-18",
+      "general-scenario-01",
+      "general-scenario-02",
+      "general-scenario-03",
+      "general-scenario-04",
+      "general-scenario-05",
+      "general-scenario-06",
+      "general-scenario-07",
+      "general-scenario-09",
+      "general-scenario-13",
+      "general-scenario-17",
+      "general-scenario-18",
+      "general-scenario-19",
+      "registration-scenario-03",
+      "registration-scenario-04",
+      "registration-scenario-05",
+      "registration-scenario-06",
+      "registration-scenario-07",
+      "registration-scenario-08",
+      "registration-scenario-10",
+      "registration-scenario-15",
+      "registration-scenario-16",
+      "registration-scenario-17",
+      "registration-scenario-18",
+      "registration-scenario-19",
+      "scheduling-scenario-02",
+      "scheduling-scenario-03",
+      "scheduling-scenario-04",
+      "scheduling-scenario-06",
+      "scheduling-scenario-07",
+      "scheduling-scenario-10",
+      "scheduling-scenario-11",
+      "scheduling-scenario-15",
+      "scheduling-scenario-16",
+      "scheduling-scenario-17",
+      "scheduling-scenario-18",
+      "scheduling-scenario-19",
+      "student_affairs-scenario-01",
+      "student_affairs-scenario-02",
+      "student_affairs-scenario-04",
+      "student_affairs-scenario-06",
+      "student_affairs-scenario-10",
+      "student_affairs-scenario-12",
+      "student_affairs-scenario-13",
+      "student_affairs-scenario-14",
+      "student_affairs-scenario-15",
+      "student_affairs-scenario-16",
+      "student_affairs-scenario-17",
+      "student_affairs-scenario-18",
+      "technical-scenario-00",
+      "technical-scenario-02",
+      "technical-scenario-03",
+      "technical-scenario-04",
+      "technical-scenario-06",
+      "technical-scenario-07",
+      "technical-scenario-08",
+      "technical-scenario-10",
+      "technical-scenario-14",
+      "technical-scenario-17",
+      "technical-scenario-18",
+      "technical-scenario-19"
+    ],
+    "validation": [
+      "academic-scenario-09",
+      "academic-scenario-13",
+      "academic-scenario-15",
+      "academic-scenario-18",
+      "facilities-scenario-01",
+      "facilities-scenario-10",
+      "facilities-scenario-12",
+      "facilities-scenario-16",
+      "financial-scenario-04",
+      "financial-scenario-05",
+      "financial-scenario-10",
+      "financial-scenario-13",
+      "general-scenario-11",
+      "general-scenario-12",
+      "general-scenario-15",
+      "general-scenario-16",
+      "registration-scenario-00",
+      "registration-scenario-01",
+      "registration-scenario-02",
+      "registration-scenario-14",
+      "scheduling-scenario-05",
+      "scheduling-scenario-08",
+      "scheduling-scenario-12",
+      "scheduling-scenario-13",
+      "student_affairs-scenario-03",
+      "student_affairs-scenario-07",
+      "student_affairs-scenario-09",
+      "student_affairs-scenario-19",
+      "technical-scenario-09",
+      "technical-scenario-11",
+      "technical-scenario-12",
+      "technical-scenario-16"
+    ],
+    "test": [
+      "academic-scenario-04",
+      "academic-scenario-05",
+      "academic-scenario-14",
+      "academic-scenario-19",
+      "facilities-scenario-03",
+      "facilities-scenario-08",
+      "facilities-scenario-11",
+      "facilities-scenario-14",
+      "financial-scenario-00",
+      "financial-scenario-02",
+      "financial-scenario-09",
+      "financial-scenario-19",
+      "general-scenario-00",
+      "general-scenario-08",
+      "general-scenario-10",
+      "general-scenario-14",
+      "registration-scenario-09",
+      "registration-scenario-11",
+      "registration-scenario-12",
+      "registration-scenario-13",
+      "scheduling-scenario-00",
+      "scheduling-scenario-01",
+      "scheduling-scenario-09",
+      "scheduling-scenario-14",
+      "student_affairs-scenario-00",
+      "student_affairs-scenario-05",
+      "student_affairs-scenario-08",
+      "student_affairs-scenario-11",
+      "technical-scenario-01",
+      "technical-scenario-05",
+      "technical-scenario-13",
+      "technical-scenario-15"
+    ]
+  },
+  "input_sha256": {
+    "synthetic.csv": "9f5bf39e145e0d3692013e1857e258bd83c1685e0399de1605ce6a012dd2db49"
+  },
+  "confidence_selection": [
+    {
+      "threshold": 0.05,
+      "coverage": 0.9583333333333334,
+      "accuracy": 0.9184782608695652
+    },
+    {
+      "threshold": 0.1,
+      "coverage": 0.8958333333333334,
+      "accuracy": 0.9127906976744186
+    },
+    {
+      "threshold": 0.15,
+      "coverage": 0.8697916666666666,
+      "accuracy": 0.9101796407185628
+    },
+    {
+      "threshold": 0.2,
+      "coverage": 0.8177083333333334,
+      "accuracy": 0.9363057324840764
+    },
+    {
+      "threshold": 0.3,
+      "coverage": 0.7135416666666666,
+      "accuracy": 0.9708029197080292
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.5885416666666666,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.4427083333333333,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.3072916666666667,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.125,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.015625,
+      "accuracy": 1.0
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.0,
+      "accuracy": null
+    }
+  ],
+  "threshold": 0.05,
+  "results": {
+    "naive_bayes": {
+      "validation": {
+        "accuracy": 0.8385416666666666,
+        "macro_f1": 0.8392143985113457,
+        "classification_report": {
+          "academic": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1-score": 0.75,
+            "support": 24.0
+          },
+          "facilities": {
+            "precision": 0.8695652173913043,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.851063829787234,
+            "support": 24.0
+          },
+          "financial": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1-score": 0.9333333333333333,
+            "support": 24.0
+          },
+          "general": {
+            "precision": 0.71875,
+            "recall": 0.9583333333333334,
+            "f1-score": 0.8214285714285714,
+            "support": 24.0
+          },
+          "registration": {
+            "precision": 0.9523809523809523,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.8888888888888888,
+            "support": 24.0
+          },
+          "scheduling": {
+            "precision": 0.7741935483870968,
+            "recall": 1.0,
+            "f1-score": 0.8727272727272727,
+            "support": 24.0
+          },
+          "student_affairs": {
+            "precision": 0.7727272727272727,
+            "recall": 0.7083333333333334,
+            "f1-score": 0.7391304347826086,
+            "support": 24.0
+          },
+          "technical": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 24.0
+          },
+          "accuracy": 0.8385416666666666,
+          "macro avg": {
+            "precision": 0.8547021238608283,
+            "recall": 0.8385416666666667,
+            "f1-score": 0.8392143985113457,
+            "support": 192.0
+          },
+          "weighted avg": {
+            "precision": 0.8547021238608283,
+            "recall": 0.8385416666666666,
+            "f1-score": 0.8392143985113458,
+            "support": 192.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            21,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            23,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            20,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            4,
+            0,
+            0,
+            17,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            1,
+            0,
+            2,
+            18
+          ]
+        ],
+        "labels": [
+          "academic",
+          "facilities",
+          "financial",
+          "general",
+          "registration",
+          "scheduling",
+          "student_affairs",
+          "technical"
+        ]
+      },
+      "test": {
+        "accuracy": 0.8802083333333334,
+        "macro_f1": 0.8772785601904042,
+        "classification_report": {
+          "academic": {
+            "precision": 0.7777777777777778,
+            "recall": 0.875,
+            "f1-score": 0.8235294117647058,
+            "support": 24.0
+          },
+          "facilities": {
+            "precision": 0.8275862068965517,
+            "recall": 1.0,
+            "f1-score": 0.9056603773584906,
+            "support": 24.0
+          },
+          "financial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 24.0
+          },
+          "general": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1-score": 0.9411764705882353,
+            "support": 24.0
+          },
+          "registration": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 24.0
+          },
+          "scheduling": {
+            "precision": 0.88,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.8979591836734694,
+            "support": 24.0
+          },
+          "student_affairs": {
+            "precision": 0.7777777777777778,
+            "recall": 0.875,
+            "f1-score": 0.8235294117647058,
+            "support": 24.0
+          },
+          "technical": {
+            "precision": 1.0,
+            "recall": 0.625,
+            "f1-score": 0.7692307692307693,
+            "support": 24.0
+          },
+          "accuracy": 0.8802083333333334,
+          "macro avg": {
+            "precision": 0.8940038314176245,
+            "recall": 0.8802083333333333,
+            "f1-score": 0.8772785601904042,
+            "support": 192.0
+          },
+          "weighted avg": {
+            "precision": 0.8940038314176245,
+            "recall": 0.8802083333333334,
+            "f1-score": 0.8772785601904042,
+            "support": 192.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            21,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            0,
+            18,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            21,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            6,
+            15
+          ]
+        ],
+        "labels": [
+          "academic",
+          "facilities",
+          "financial",
+          "general",
+          "registration",
+          "scheduling",
+          "student_affairs",
+          "technical"
+        ]
+      }
+    },
+    "logistic_regression": {
+      "validation": {
+        "accuracy": 0.8802083333333334,
+        "macro_f1": 0.8798937919904667,
+        "classification_report": {
+          "academic": {
+            "precision": 0.8181818181818182,
+            "recall": 0.75,
+            "f1-score": 0.782608695652174,
+            "support": 24.0
+          },
+          "facilities": {
+            "precision": 0.7931034482758621,
+            "recall": 0.9583333333333334,
+            "f1-score": 0.8679245283018868,
+            "support": 24.0
+          },
+          "financial": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1-score": 0.9333333333333333,
+            "support": 24.0
+          },
+          "general": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 24.0
+          },
+          "registration": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 24.0
+          },
+          "scheduling": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1-score": 0.9411764705882353,
+            "support": 24.0
+          },
+          "student_affairs": {
+            "precision": 0.8695652173913043,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.851063829787234,
+            "support": 24.0
+          },
+          "technical": {
+            "precision": 0.9545454545454546,
+            "recall": 0.875,
+            "f1-score": 0.9130434782608695,
+            "support": 24.0
+          },
+          "accuracy": 0.8802083333333334,
+          "macro avg": {
+            "precision": 0.8842856034104161,
+            "recall": 0.8802083333333334,
+            "f1-score": 0.8798937919904667,
+            "support": 192.0
+          },
+          "weighted avg": {
+            "precision": 0.8842856034104161,
+            "recall": 0.8802083333333334,
+            "f1-score": 0.8798937919904666,
+            "support": 192.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            18,
+            0,
+            0,
+            0,
+            3,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            23,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            21,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            21,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            3,
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21
+          ]
+        ],
+        "labels": [
+          "academic",
+          "facilities",
+          "financial",
+          "general",
+          "registration",
+          "scheduling",
+          "student_affairs",
+          "technical"
+        ]
+      },
+      "test": {
+        "accuracy": 0.890625,
+        "macro_f1": 0.888218954248366,
+        "classification_report": {
+          "academic": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 24.0
+          },
+          "facilities": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 24.0
+          },
+          "financial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 24.0
+          },
+          "general": {
+            "precision": 0.9230769230769231,
+            "recall": 1.0,
+            "f1-score": 0.96,
+            "support": 24.0
+          },
+          "registration": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1-score": 0.9333333333333333,
+            "support": 24.0
+          },
+          "scheduling": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 24.0
+          },
+          "student_affairs": {
+            "precision": 0.7777777777777778,
+            "recall": 0.875,
+            "f1-score": 0.8235294117647058,
+            "support": 24.0
+          },
+          "technical": {
+            "precision": 0.9375,
+            "recall": 0.625,
+            "f1-score": 0.75,
+            "support": 24.0
+          },
+          "accuracy": 0.890625,
+          "macro avg": {
+            "precision": 0.8985443376068376,
+            "recall": 0.890625,
+            "f1-score": 0.888218954248366,
+            "support": 192.0
+          },
+          "weighted avg": {
+            "precision": 0.8985443376068375,
+            "recall": 0.890625,
+            "f1-score": 0.8882189542483659,
+            "support": 192.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            21,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            21,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            6,
+            15
+          ]
+        ],
+        "labels": [
+          "academic",
+          "facilities",
+          "financial",
+          "general",
+          "registration",
+          "scheduling",
+          "student_affairs",
+          "technical"
+        ]
+      }
+    },
+    "linear_svm": {
+      "validation": {
+        "accuracy": 0.9010416666666666,
+        "macro_f1": 0.9011129174585373,
+        "classification_report": {
+          "academic": {
+            "precision": 0.8333333333333334,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.8333333333333334,
+            "support": 24.0
+          },
+          "facilities": {
+            "precision": 0.8275862068965517,
+            "recall": 1.0,
+            "f1-score": 0.9056603773584906,
+            "support": 24.0
+          },
+          "financial": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1-score": 0.9333333333333333,
+            "support": 24.0
+          },
+          "general": {
+            "precision": 0.88,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.8979591836734694,
+            "support": 24.0
+          },
+          "registration": {
+            "precision": 0.9545454545454546,
+            "recall": 0.875,
+            "f1-score": 0.9130434782608695,
+            "support": 24.0
+          },
+          "scheduling": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1-score": 0.9411764705882353,
+            "support": 24.0
+          },
+          "student_affairs": {
+            "precision": 0.8695652173913043,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.851063829787234,
+            "support": 24.0
+          },
+          "technical": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1-score": 0.9333333333333333,
+            "support": 24.0
+          },
+          "accuracy": 0.9010416666666666,
+          "macro avg": {
+            "precision": 0.9067398876319416,
+            "recall": 0.9010416666666667,
+            "f1-score": 0.9011129174585373,
+            "support": 192.0
+          },
+          "weighted avg": {
+            "precision": 0.9067398876319416,
+            "recall": 0.9010416666666666,
+            "f1-score": 0.9011129174585374,
+            "support": 192.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0,
+            0,
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            21,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            22,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            21,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            24,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            3,
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            21
+          ]
+        ],
+        "labels": [
+          "academic",
+          "facilities",
+          "financial",
+          "general",
+          "registration",
+          "scheduling",
+          "student_affairs",
+          "technical"
+        ]
+      },
+      "test": {
+        "accuracy": 0.890625,
+        "macro_f1": 0.8882698592257415,
+        "classification_report": {
+          "academic": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 24.0
+          },
+          "facilities": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "f1-score": 0.8888888888888888,
+            "support": 24.0
+          },
+          "financial": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 24.0
+          },
+          "general": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1-score": 0.9411764705882353,
+            "support": 24.0
+          },
+          "registration": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1-score": 0.9333333333333333,
+            "support": 24.0
+          },
+          "scheduling": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1-score": 0.875,
+            "support": 24.0
+          },
+          "student_affairs": {
+            "precision": 0.7777777777777778,
+            "recall": 0.875,
+            "f1-score": 0.8235294117647058,
+            "support": 24.0
+          },
+          "technical": {
+            "precision": 1.0,
+            "recall": 0.625,
+            "f1-score": 0.7692307692307693,
+            "support": 24.0
+          },
+          "accuracy": 0.890625,
+          "macro avg": {
+            "precision": 0.9020833333333333,
+            "recall": 0.890625,
+            "f1-score": 0.8882698592257415,
+            "support": 192.0
+          },
+          "weighted avg": {
+            "precision": 0.9020833333333332,
+            "recall": 0.890625,
+            "f1-score": 0.8882698592257415,
+            "support": 192.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            21,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            21,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            21,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            6,
+            15
+          ]
+        ],
+        "labels": [
+          "academic",
+          "facilities",
+          "financial",
+          "general",
+          "registration",
+          "scheduling",
+          "student_affairs",
+          "technical"
+        ]
+      }
+    }
+  },
+  "limitation": "Synthetic development benchmark is not evidence of real student generalization. Collect consented anonymous student examples and run independent evaluation."
+}
