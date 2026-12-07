@@ -1,0 +1,54 @@
+name: Test support system
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  sqlite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: npm run check
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_DB: just_test
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: test_only_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U test -d just_test"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+        env:
+          TEST_DATABASE_URL: postgresql://test:test_only_password@localhost:5432/just_test
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t just-support:test .
+      - run: |
+          docker run -d --name just-support-test -p 127.0.0.1:3000:3000 -e DEMO_MODE=true just-support:test
+          curl --fail --retry 15 --retry-delay 1 --retry-all-errors --connect-timeout 2 http://127.0.0.1:3000/api/config
+          curl --fail http://127.0.0.1:3000/
+      - if: always()
+        run: docker logs just-support-test || true
+

@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      DEMO_MODE: "true"
+      SQLITE_FILE: /app/data/support.sqlite
+    volumes:
+      - support-data:/app/data
+volumes:
+  support-data:
