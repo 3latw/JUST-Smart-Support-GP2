@@ -18,9 +18,10 @@ async function probe(url){
 }
 
 async function appStatus(){
- const response=await probe(appUrl);
+ const response=await probe(appUrl+'api/config');
  if (!response)return 'offline';
- return response.ok && (await response.text()).includes('<title>JUST Smart Support</title>') ? 'ready' : 'occupied';
+ const info=response.ok?await response.json().catch(()=>null):null;
+ return info?.version===2 && info.appName==='JUST Smart Support GP2' ? 'ready' : 'occupied';
 }
 
 async function ollamaModels(){
@@ -78,7 +79,8 @@ try {
  if (!Number.isInteger(port) || port<1 || port>65535)throw new Error('PORT must be a valid TCP port.');
  const status=await appStatus();
  if (status==='occupied')throw new Error(`Port ${port} is already in use by another application.`);
- await startOllama();
+ if(process.env.OLLAMA_MODEL||process.argv.includes('--ollama'))await startOllama();
+ else console.log('GP2 classification is ready locally; Ollama is optional.');
  if (status==='offline'){
   await import('./index.js');
   const ready=await waitFor(async()=>await appStatus()==='ready',12000);

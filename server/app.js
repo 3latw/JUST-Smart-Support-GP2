@@ -7,19 +7,16 @@ import {promisify} from 'node:util';
 import {randomInt} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {openDb} from './db.js';
-import {id,now,digest,token,hashPassword,checkPassword,HttpError,requireText,emailOf,passwordOf,safeUser,cookies,canAccess,sensitive} from './security.js';
-import {categories,classify,answer,smartClassify,smartDraft,smartInsight} from './ai.js';
+import {id,now,digest,token,hashPassword,checkPassword,HttpError,requireText,emailOf,passwordOf,safeUser,cookies,canAccess} from './security.js';
+import {answer,smartDraft} from './ai.js';
 import {installGp2} from './gp2.js';
 const root=fileURLToPath(new URL('../public/',import.meta.url));
-const statuses=['open','in_progress','closed'];
-const priorities=['low','normal','high'];
 const select=(v,values,field)=>{if(!values.includes(v))throw new HttpError(400,'Invalid '+field);return v};
-const category=v=>select(v,Object.keys(categories),'category');
 const expire=ms=>new Date(Date.now()+ms).toISOString();
 const mimeTypes={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json','.svg':'image/svg+xml','.png':'image/png'};
 
 function output(res,status,data){res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(data))}
-async function body(req){let total=0;const chunks=[];for await(const c of req){total+=c.length;if(total>8_200_000)throw new HttpError(413,'Payload too large');chunks.push(c)}try{return JSON.parse(Buffer.concat(chunks).toString()||'{}')}catch{throw new HttpError(400,'Invalid JSON')}}
+async function body(req){let total=0;const chunks=[];for await(const c of req){total+=c.length;if(total>8_200_000)throw new HttpError(413,'Payload too large');chunks.push(c)}try{const value=JSON.parse(Buffer.concat(chunks).toString()||'{}');if(!value||typeof value!=='object'||Array.isArray(value))throw Error();return value}catch{throw new HttpError(400,'JSON object required')}}
 function filePayload(f,max=3_000_000){
  const name=requireText(f?.name,'Filename',180).replace(/[^\p{L}\p{N}._ -]/gu,'_');
  const mime=select(f?.mime,['application/pdf','image/png','image/jpeg','text/plain'],'file type');
@@ -42,7 +39,6 @@ export async function createApp(config={}){
 
  const audit=(u,action,target)=>q('INSERT INTO audit VALUES (?,?,?,?,?)',id(),u.id,action,target,now());
  const event=(uid)=>{for(const res of subscribers.get(uid)||[])res.write('event: update\ndata: {}\n\n')};
- const notify=async(uid,message)=>{await q('INSERT INTO notifications VALUES (?,?,?,?,?)',id(),uid,message,null,now());event(uid)};
  const sendEmail=async(to,subject,text)=>{
   if(!config.mailKey||!config.mailFrom){if(demo)return;throw new HttpError(503,'Email delivery is not configured')}
   const r=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+config.mailKey,'Content-Type':'application/json'},body:JSON.stringify({from:config.mailFrom,to:[to],subject,text}),signal:AbortSignal.timeout(12000)});
@@ -75,11 +71,6 @@ export async function createApp(config={}){
  }
  const guard=(u,roles)=>{if(!u||!u.verified)throw new HttpError(401,'Sign in and verify your email');if(roles&&!roles.includes(u.role))throw new HttpError(403,'Not authorized');return u};
  const getTicket=async(u,tid)=>{guard(u);const t=await one('SELECT t.*,m.department_id FROM tickets t JOIN ticket_meta m ON m.ticket_id=t.id WHERE t.id=?',tid);if(!t||!canAccess(u,t))throw new HttpError(404,'Ticket not found');return t};
- const scoped=async(u)=>{guard(u);if(u.role==='student')return q('SELECT * FROM tickets WHERE user_id=? ORDER BY updated_at DESC',u.id);
- if(u.role==='staff')return q('SELECT * FROM tickets WHERE category=? ORDER BY updated_at DESC',u.department);
- return q("SELECT * FROM tickets WHERE category NOT IN ('medical','mental_health') ORDER BY updated_at DESC");};
- const listTicket=async(t,user)=>({...t,...(user.role==='student'?{}:{student:await one('SELECT name,university_id FROM users WHERE id=?',t.user_id)}),replies:await q('SELECT r.id,r.ticket_id,r.message,r.created_at,u.role AS sender_role,u.name AS sender_name FROM replies r JOIN users u ON u.id=r.user_id WHERE r.ticket_id=? ORDER BY r.created_at',t.id),attachments:await q('SELECT id,name,mime FROM attachments WHERE ticket_id=?',t.id)});
- register('GET','/api/config',async()=>({demo,aiEnabled:!!(config.ollamaModel||(config.aiKey&&config.aiModel)),cloudChatAvailable:!!(config.cloudChatEnabled&&config.aiKey&&config.aiModel),categories:Object.keys(categories)}));
  register('POST','/api/register',async({data})=>{
   const email=emailOf(data.email),name=requireText(data.name,'Name',100),universityId=requireText(data.universityId,'University ID',30),password=passwordOf(data.password);
   if(!/^[0-9]{3,30}$/.test(universityId))throw new HttpError(400,'University ID must contain digits only');
@@ -105,33 +96,15 @@ export async function createApp(config={}){
  register('GET','/api/me',async({user})=>({user:user?safeUser(user):null}));
  register('POST','/api/password/forgot',async({data})=>{const u=await one('SELECT * FROM users WHERE email=?',emailOf(data.email));return u?{ok:true,...await makeCode(u,'reset')}:{ok:true}});
  register('POST','/api/password/reset',async({data})=>{const u=await one('SELECT * FROM users WHERE email=?',emailOf(data.email));const password=passwordOf(data.password);if(!u)throw new HttpError(400,'Invalid reset');await consumeCode(u,'reset',data.code);await q('UPDATE users SET password=? WHERE id=?',hashPassword(password),u.id);await q('DELETE FROM sessions WHERE user_id=?',u.id);return{ok:true}});
- register('POST','/api/classify',async({user,data})=>{guard(user);return smartClassify(requireText(data.text,'Text',6000),config)});
  register('POST','/api/assistant',async({user,data})=>{guard(user);return answer(requireText(data.question,'Question',1000),await q('SELECT * FROM documents'),{...config,lang:data.lang,history:data.history,allowCloudChat:data.allowCloudChat===true})});
- register('GET','/api/tickets',async({user})=>Promise.all((await scoped(user)).map(t=>listTicket(t,user))));
- register('POST','/api/tickets',async({user,data})=>{guard(user,['student']);const title=requireText(data.title,'Title',150),description=requireText(data.description,'Description',5000);const suggestion=classify(title+' '+description);const cat=category(data.category||suggestion.category);const priority=select(data.priority||suggestion.priority,priorities,'priority');const files=(data.files||[]);if(!Array.isArray(files)||files.length>2)throw new HttpError(400,'Maximum two attachments');const validated=files.map(f=>filePayload(f));
-  const t={id:id(),user_id:user.id,title,description,category:cat,priority,status:'open',created_at:now(),updated_at:now(),rating:null};
-  await q('INSERT INTO tickets VALUES (?,?,?,?,?,?,?,?,?,?)',...Object.values(t));for(const f of validated)await q('INSERT INTO attachments VALUES (?,?,?,?,?)',id(),t.id,f.name,f.mime,f.data);
-  await audit(user,'ticket.created',t.id);for(const staff of await q("SELECT * FROM users WHERE role <> 'student'"))if(canAccess(staff,t))await notify(staff.id,'New support ticket');return t;
- });
- register('POST','/api/reply',async({user,data})=>{const t=await getTicket(user,data.ticketId);if(t.status==='closed')throw new HttpError(409,'Ticket is closed');const message=requireText(data.message,'Message',4000);await q('INSERT INTO replies VALUES (?,?,?,?,?)',id(),t.id,user.id,message,now());await q('UPDATE tickets SET updated_at=? WHERE id=?',now(),t.id);await audit(user,'ticket.reply',t.id);
-  if(user.role==='student'){for(const staff of await q("SELECT * FROM users WHERE role <> 'student'"))if(canAccess(staff,t))await notify(staff.id,'New reply to a support ticket')}
-  else{await notify(t.user_id,'Support team replied to your ticket');const student=await one('SELECT email FROM users WHERE id=?',t.user_id);if(config.mailKey&&config.mailFrom)try{await sendEmail(student.email,'Support ticket update','You have a new response. Sign into the support portal to view it.')}catch{}}
-  return{ok:true};
- });
- register('POST','/api/status',async({user,data})=>{guard(user,['admin','staff']);const t=await getTicket(user,data.ticketId);const status=select(data.status,statuses,'status');await q('UPDATE tickets SET status=?,updated_at=? WHERE id=?',status,now(),t.id);await notify(t.user_id,'Your support ticket status changed');await audit(user,'ticket.status:'+status,t.id);return{ok:true}});
  register('POST','/api/rate',async({user,data})=>{guard(user,['student']);const t=await getTicket(user,data.ticketId);if(t.status!=='closed'||!Number.isInteger(data.rating)||data.rating<1||data.rating>5)throw new HttpError(400,'Rating must be 1–5 for a closed ticket');await q('UPDATE tickets SET rating=? WHERE id=?',data.rating,t.id);return{ok:true}});
  register('POST','/api/draft',async({user,data})=>{guard(user,['admin','staff']);return smartDraft(await getTicket(user,data.ticketId),data.lang,config)});
  register('GET','/api/notifications',async({user})=>{guard(user);return q('SELECT * FROM notifications WHERE user_id=? ORDER BY created_at DESC LIMIT 100',user.id)});
  register('POST','/api/notifications/read',async({user})=>{guard(user);await q('UPDATE notifications SET read_at=? WHERE user_id=? AND read_at IS NULL',now(),user.id);return{ok:true}});
- register('GET','/api/analytics',async({user})=>{guard(user,['admin','staff']);const tickets=await scoped(user);const byCategory={},byStatus={};for(const t of tickets){byCategory[t.category]=(byCategory[t.category]||0)+1;byStatus[t.status]=(byStatus[t.status]||0)+1}const ratings=tickets.filter(t=>t.rating!==null);const top=Object.entries(byCategory).sort((a,b)=>b[1]-a[1])[0];const stats={total:tickets.length,byCategory,byStatus,highPriority:tickets.filter(t=>t.priority==='high'&&t.status!=='closed').length,averageRating:ratings.length?ratings.reduce((s,t)=>s+t.rating,0)/ratings.length:null,insight:top?'Most reported category: '+top[0]+' ('+top[1]+')':'No tickets yet'};return{...stats,...await smartInsight(stats,config)}});
  register('GET','/api/documents',async({user})=>{guard(user);return q('SELECT id,title,source,created_at FROM documents ORDER BY created_at DESC')});
  register('POST','/api/documents',async({user,data})=>{guard(user,['admin']);if(data.approved!==true)throw new HttpError(400,'Confirm this is approved public knowledge');const title=requireText(data.title,'Title',150),source=requireText(data.source,'Source',300);let content=data.content;if(data.file){const f=filePayload(data.file);if(f.mime==='application/pdf')content=await extractPdf(f.buf);else if(f.mime==='text/plain')content=f.buf.toString('utf8');else throw new HttpError(400,'Use PDF or TXT')}content=requireText(content,'Document content',200000);const doc={id:id(),title,source,content,created_at:now()};await q('INSERT INTO documents VALUES (?,?,?,?,?)',...Object.values(doc));await audit(user,'knowledge.add',doc.id);return{id:doc.id,title,source}});
  register('POST','/api/documents/delete',async({user,data})=>{guard(user,['admin']);await q('DELETE FROM documents WHERE id=?',String(data.id));await audit(user,'knowledge.delete',String(data.id));return{ok:true}});
- register('POST','/api/staff',async({user,data})=>{guard(user,['admin']);const email=emailOf(data.email);if(await one('SELECT id FROM users WHERE email=?',email))throw new HttpError(409,'Email exists');const dept=category(data.department);const u=await createUser({name:requireText(data.name,'Name',100),email,password:passwordOf(data.password),role:'staff',department:dept,verified:1});await audit(user,'staff.created',u.id);return safeUser(u)});
  register('GET','/api/audit',async({user})=>{guard(user,['admin']);return q("SELECT a.id,a.action,a.created_at FROM audit a JOIN users u ON u.id=a.actor WHERE a.action LIKE 'staff.%' OR a.action LIKE 'knowledge.%' ORDER BY a.created_at DESC LIMIT 100")});
- register('GET','/api/appointments',async({user})=>{guard(user);if(user.role==='student')return q('SELECT * FROM appointments WHERE user_id=? ORDER BY created_at DESC',user.id);if(user.role==='staff')return q('SELECT * FROM appointments WHERE department=? ORDER BY created_at DESC',user.department);return q("SELECT * FROM appointments WHERE department NOT IN ('medical','mental_health') ORDER BY created_at DESC")});
- register('POST','/api/appointments',async({user,data})=>{guard(user,['student']);const when=new Date(data.when);if(!Number.isFinite(+when)||+when<Date.now())throw new HttpError(400,'Choose a future appointment');const a={id:id(),user_id:user.id,department:category(data.department),requested_at:when.toISOString(),status:'requested',note:typeof data.note==='string'?data.note.trim().slice(0,500):'',created_at:now()};await q('INSERT INTO appointments VALUES (?,?,?,?,?,?,?)',...Object.values(a));return a});
- register('POST','/api/appointments/status',async({user,data})=>{guard(user,['admin','staff']);const a=await one('SELECT * FROM appointments WHERE id=?',data.id);if(!a||!canAccess(user,{category:a.department,user_id:a.user_id}))throw new HttpError(404,'Appointment not found');const status=select(data.status,['approved','declined'],'status');await q('UPDATE appointments SET status=? WHERE id=?',status,a.id);await notify(a.user_id,'Your appointment request was updated');return{ok:true}});
  const gp2=await installGp2({db,config,register,guard,event,sendEmail,createUser,audit,filePayload});
  const server=createServer(async(req,res)=>{
   res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('X-Frame-Options','DENY');res.setHeader('Referrer-Policy','no-referrer');res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
@@ -152,7 +125,3 @@ export async function createApp(config={}){
  });
  return{server,db,gp2,async close(){await gp2.close();for(const set of subscribers.values())for(const res of set)res.end();await new Promise(resolve=>server.close(resolve));await db.close()}};
 }
-
-
-
-
