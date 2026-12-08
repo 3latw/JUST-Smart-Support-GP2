@@ -26,6 +26,7 @@ See [all demo employee accounts](docs/DEMO-ACCOUNTS.md). Click a shortcut under 
 - TF-IDF/cosine duplicate suggestions, human-reviewed incident linking, incident-wide closure and student notifications.
 - Official-source FAQ management, pre-submission solutions, owner-bound outcome feedback and distinct request-level resolution counts.
 - Reviewed university answers with bilingual concepts, spelling tolerance and source links for E-learning, course schedules, complaints, library and campus services. See [knowledge coverage and limits](docs/UNIVERSITY-KNOWLEDGE.md) and the [source inventory](docs/UNIVERSITY-SOURCES.md). Live seats and private student records are not bundled.
+- Arabic/English greetings and natural social replies, 53 university/student-life topics, academic directories and a [313-question example bank](docs/CAMPUS-QUESTION-BANK.md). Public staff records identify Computer Science professional contacts; other staff details use the official faculty/department directories.
 - Priority-based response/resolution deadlines, reminders and escalation from a periodic backend task with durable deduplication.
 - Scoped dashboard charts for departments/categories/priorities/status, weekly/monthly trends, latest-cycle response/resolution means, overdue requests, satisfaction, linked duplicates and successful recommendations.
 - Optional student research contributions, administrator de-identification/review and CSV export for training.

@@ -2,6 +2,9 @@
 
 ## Unreleased — 2026-12-08
 
+- Added Arabic/English greetings, pleasantries and farewells without creating tickets; mixed greetings retain the real question and original code/text.
+- Expanded student-life coverage with 30 more explanations and service routes, 13 academic destinations, 14 department links and 33 public Computer Science professional staff contacts. Unknown staff details and live availability require official confirmation.
+- Generated a 313-question Arabic/English bank with a full-pipeline coverage check, plus independent checks for campus questions, sensitive history and staff boundaries.
 - Expanded the assistant with 23 reviewed bilingual university topics and traceable source links, Arabic/English paraphrase matching, conservative spelling tolerance and short link follow-ups. Reliable approved documents supersede bundled summaries. Live seat counts and private records require the official service.
 - Added generated university source inventory, maintenance notes and regression checks for grounded answers and unrelated queries.
 - Removed the student academic-department selector and optional deadline field from the UI and request/classification code. Academic tickets route through the normal category mapping; urgency comes from the description. Administrative SLA deadlines remain.
