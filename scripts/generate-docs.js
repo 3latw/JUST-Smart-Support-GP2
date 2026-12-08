@@ -2,6 +2,7 @@ import {readFile,writeFile} from 'node:fs/promises';
 import {schema} from '../server/db.js';
 import {gp2Schema} from '../server/gp2-schema.js';
 import {demoAccounts,demoPassword} from '../server/demo-accounts.js';
+import {universityKnowledgeManifest} from '../server/university-knowledge.js';
 
 const root=new URL('../',import.meta.url),check=process.argv.includes('--check');
 const tables=[...schema,...gp2Schema].filter(s=>s.startsWith('CREATE TABLE')).map(sql=>{const [,name,body]=sql.match(/CREATE TABLE IF NOT EXISTS (\w+) \((.*)\)$/);return {name,columns:body.split(/,(?![^()]*\))/).map(c=>c.trim())}});
@@ -21,7 +22,8 @@ routes.push({method:'GET',path:'/api/events',file:'server/app.js'},{method:'GET'
 routes.sort((a,b)=>a.path.localeCompare(b.path)||a.method.localeCompare(b.method));
 const inventory=['# Implemented API inventory','','Generated from route registrations. Request/response and authorization contracts are explained in [API.md](API.md).','','| Method | Path | Owning source |','|---|---|---|',...routes.map(r=>`| ${r.method} | ${r.path} | [${r.file}](../${r.file}) |`),''];
 const demos=['# Demo accounts','','Generated from `server/demo-accounts.js`. These synthetic shortcuts and accounts exist only in demo mode. Production never creates or exposes them.','','Shared demo password: `'+demoPassword+'`. Every row is an independent account with its own identity and department permissions.','','| Account | الحساب | Sign-in identifier | Role | Department |','|---|---|---|---|---|',...demoAccounts.map(a=>`| ${a.en} | ${a.ar} | ${a.identifier} | ${a.role} | ${a.department||'—'} |`),''];
-for(const [name,lines] of [['docs/DATABASE.md',dictionary],['docs/ER.md',er],['docs/API-inventory.md',inventory],['docs/DEMO-ACCOUNTS.md',demos]]){
+const knowledge=['# Reviewed university source inventory','','Generated from `server/university-knowledge.js`; regenerate with `npm run docs`. These are reviewed summaries, not a live crawl or a complete copy of the university website. Checked dates apply to public pages only; account data, live section counts and individual appointments are never bundled.','','| Topic | Official source | Checked |','|---|---|---|',...universityKnowledgeManifest.map(item=>`| ${item.title} | [${item.id}](${item.url}) | ${item.checkedAt} |`),''];
+for(const [name,lines] of [['docs/DATABASE.md',dictionary],['docs/ER.md',er],['docs/API-inventory.md',inventory],['docs/DEMO-ACCOUNTS.md',demos],['docs/UNIVERSITY-SOURCES.md',knowledge]]){
  const content=lines.join('\n');
  if(check){if((await readFile(new URL(name,root),'utf8')).replace(/\r\n/g,'\n')!==content)throw Error('Documentation drift: '+name)}else await writeFile(new URL(name,root),content);
 }

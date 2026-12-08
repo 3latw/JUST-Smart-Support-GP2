@@ -68,3 +68,11 @@ The academic department selector and student-provided deadline were removed from
 Latest local check: 43 tests reported, 42 passed, none failed, one inherited PDF test skipped for missing Poppler. Three ML pipeline tests passed. New integration tests log in all ten independent department demo employee accounts, validate each role/department, verify admin access to medical attachments/history/appointments/statistics, verify staff isolation, and confirm production neither creates nor exposes demo accounts.
 
 A real browser check confirmed the request form contains only title, description, category, confirmation and files. All twelve demo shortcuts appeared, and the Finance staff shortcut successfully signed into its own department dashboard. Browser error/warning logs were empty. No real student or staff credentials are included in the demo list.
+
+## University knowledge update — 8 December 2026
+
+`npm run check` passed with 46 tests reported: 45 passed, none failed and one existing PDF extraction test skipped locally because Poppler is absent. New checks cover 21 different Arabic/English source-backed questions, spelling variants, a short link follow-up, an approved policy update taking precedence and unrelated questions not selecting a university topic.
+
+The main university homepage, official complaints portal, Course Schedule filters and result columns, IT Help/Services and library FAQ were inspected in a normal browser. E-learning, its current platform and the support guide were also read. The generated [source inventory](UNIVERSITY-SOURCES.md) documents the 23 reviewed topics. This is a bounded knowledge expansion, not an exhaustive crawl, live schedule connection or university-wide measured answer accuracy.
+
+After restarting the local server, a browser smoke check verified a student asking for the Moodle app address, submitting a suggestion, and current seats. Responses displayed the corresponding official links and source controls. The seat question explicitly stated that live counts could not be confirmed.

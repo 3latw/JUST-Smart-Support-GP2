@@ -25,6 +25,7 @@ See [all demo employee accounts](docs/DEMO-ACCOUNTS.md). Click a shortcut under 
 - Attachments, authenticated downloads, conversations, SSE notifications, optional email with a persisted delivery queue, searching, sorting and paginated filtering.
 - TF-IDF/cosine duplicate suggestions, human-reviewed incident linking, incident-wide closure and student notifications.
 - Official-source FAQ management, pre-submission solutions, owner-bound outcome feedback and distinct request-level resolution counts.
+- Reviewed university answers with bilingual concepts, spelling tolerance and source links for E-learning, course schedules, complaints, library and campus services. See [knowledge coverage and limits](docs/UNIVERSITY-KNOWLEDGE.md) and the [source inventory](docs/UNIVERSITY-SOURCES.md). Live seats and private student records are not bundled.
 - Priority-based response/resolution deadlines, reminders and escalation from a periodic backend task with durable deduplication.
 - Scoped dashboard charts for departments/categories/priorities/status, weekly/monthly trends, latest-cycle response/resolution means, overdue requests, satisfaction, linked duplicates and successful recommendations.
 - Optional student research contributions, administrator de-identification/review and CSV export for training.

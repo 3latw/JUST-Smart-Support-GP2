@@ -3,6 +3,7 @@ import {justKnowledgeDocuments,justReferences} from './just-guides.js';
 import {candidateJustCases,findJustCase,matchJustCases} from './just-cases.js';
 import {safeTicketSummary,studentTopic,supportDepartments,supportOutcome} from './student-support.js';
 import {asksForTerm,indexKnowledge,searchKnowledge} from './knowledge-search.js';
+import {matchUniversityKnowledge} from './university-knowledge.js';
 
 export const categories={
  registration:['register','registration','enroll','withdraw','تسجيل','انسحاب','سحب','إضافة','اضافه'],
@@ -31,10 +32,10 @@ const officialKnowledge=Object.fromEntries(['ar','en'].map(lang=>{
  return [lang,{guides:indexKnowledge(documents),terms:indexKnowledge(documents.filter(doc=>doc.definition))}];
 }));
 export function classify(text){const normalized=normalize(text);const matches=Object.entries(categories).map(([category,terms])=>({category,score:terms.filter(t=>normalized.includes(normalize(t))).length})).sort((a,b)=>b.score-a.score); const winner=matches[0];return{category:winner.score?winner.category:'general',priority:/urgent|deadline|عاجل|فوري|اليوم/i.test(normalized)?'high':'normal',mode:'local',reviewRequired:true}}
-export function retrieve(question,docs){
+export function retrieve(question,docs,options={}){
  const asksForDemo = mentionsDemo(question);
  const candidates = docs.filter(doc => asksForDemo || !doc.source.startsWith('Ollama demo fixture'));
- return searchKnowledge(question,indexKnowledge(candidates)).map(({title,source,excerpt})=>({title,source,excerpt}));
+ return searchKnowledge(question,indexKnowledge(candidates),options).map(({title,source,excerpt})=>({title,source,excerpt}));
 }
 
 function modelReply(content){
@@ -111,6 +112,17 @@ export async function answer(question,docs,config={}){
  }
 
  if (explicitOutcome==='resolved') return finish({answer:ar?'تمام، منيح إنها زبطت. إذا صار معك إشي ثاني احكيلي.':'Glad it worked. Let me know if anything else comes up.',sources:[],mode:'guidance'},'resolved');
+ const referenceFollowup=/^(?:طيب\s+)?(?:شو|وين|ايش)\s+(?:ال)?رابط(?:ه|ها|هم)?[؟?!.\s]*$|^(?:what(?:'s| is)|where is) (?:the |its )?link[?!.\s]*$/i.test(normalize(question));
+ const knowledgeQuestion=referenceFollowup && previousQuestions.length ? previousQuestions.at(-1) : question;
+ const universityHit=!mentionsDemo(question) && !sensitiveCategory(category)
+  ? matchUniversityKnowledge(knowledgeQuestion,lang) : null;
+ if(universityHit && (!explicitOutcome || /-(?:contact|help)$|^complaints-/.test(universityHit.id))){
+  // Admin-maintained approved content can supersede a dated bundled summary.
+  const approved=retrieve(knowledgeQuestion,docs,{requireEvidence:true});
+  if(approved.length)return finish({answer:approved.map(source=>source.excerpt).join('\n\n'),sources:approved,mode:'retrieval'},'answered',undefined,{category:universityHit.department,sources:[]});
+  const response=finish({answer:universityHit.answer,sources:[universityHit.source],mode:'official-knowledge'},'answered',undefined,{category:universityHit.department,sources:[]});
+  return {...response,links:[universityHit.link]};
+ }
  if (termRequest && !programmingQuestion && !mentionsDemo(question)) {
   const [term]=searchKnowledge(question,officialKnowledge[lang].terms,{requireEvidence:true});
   if (term)return fromOfficialGuide(term);

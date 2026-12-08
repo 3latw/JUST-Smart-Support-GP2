@@ -1,8 +1,9 @@
 import {supportConcepts} from './just-cases.js';
 
-const genericTerms=new Set('يعني المقصود معنى مفهوم مصطلح تعريف فرق الفرق قصدهم قصدك قول يقصدوا وضح بشرح اشرح ممكن فيني حاب حابه خليني حكي تحكي صار لازم بطلع بيطلع ظهر مكتوب اسال استفسار مستفسر الاقي بلاقي القى اجد طالب جامعي جامعه مشكله طلب خدمة خدمات شي شغله حكي معلومة معلومه زي قولي know tell explain meaning mean means definition difference need would should could service'.split(' '));
+const genericTerms=new Set('كم بقدر many may يعني المقصود معنى مفهوم مصطلح تعريف فرق الفرق قصدهم قصدك قول يقصدوا وضح بشرح اشرح ممكن فيني حاب حابه خليني حكي تحكي صار لازم بطلع بيطلع ظهر مكتوب اسال استفسار مستفسر الاقي بلاقي القى اجد طالب جامعي جامعه مشكله طلب خدمة خدمات شي شغله حكي معلومة معلومه زي قولي know tell explain meaning mean means definition difference need would should could service'.split(' '));
 // Common variants that would otherwise end up in different index entries.
 const equivalents=new Map(Object.entries({
+ وكم:'',استعير:'اعاره',استعاره:'اعاره',يوما:'يوم',ايام:'يوم',
  منسحبه:'منسحب',انسحبت:'اسقاط',منزل:'مسجل',
  ساعات:'ساعه',معتمده:'معتمد',مكتمله:'مكتمل',اكاديميه:'اكاديمي',اكاديميا:'اكاديمي',
  عبر:'',لما:'',الفرق:'',عندي:'',بالنظام:'نظام',رسومها:'رسوم'
