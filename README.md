@@ -12,11 +12,13 @@ npm start
 
 Open http://127.0.0.1:3000. On Windows you can also double-click `Start-JUST.cmd`. **Python, Ollama and API keys are not required to run the delivered trained classifier.** SQLite demo mode requires no npm package installation.
 
-Demo accounts: `student@demo.test`, `admin@demo.test`, `medical@demo.test`, `counseling@demo.test`. Password: `DemoPass123!`. These accounts contain synthetic data; never use them for real deployment. Admins create staff accounts and configure the actual academic/support departments through the UI.
+Demo accounts: `student@demo.test`, `admin@demo.test`, `medical@demo.test`, `counseling@demo.test`. Password: `DemoPass123!`. These accounts contain synthetic data; never use them for real deployment. Every default department has its own demo employee account under Demo accounts. Admins can also create independent accounts for additional employees and configure support departments through the UI.
+
+See [all demo employee accounts](docs/DEMO-ACCOUNTS.md). Click a shortcut under **Demo accounts / حسابات العرض التجريبي** to fill the sign-in form. Administrators see all requests; each employee account sees its own department.
 
 ## Implemented GP2 functionality
 
-- Eight general categories plus separate protected medical/counseling handling.
+- Eight general categories plus medical/counseling handling, with administrator visibility across all departments.
 - Three trained TF-IDF classifier candidates, measured comparison, selected linear SVM integrated into Node.js, and human review on uncertainty or model absence.
 - Automatic category suggestion with student confirmation/correction, four rule-based priorities with reasons, audited staff priority override, and department routing.
 - Departments independent of categories, staff-scoped access, academic department configuration, reassignment with reason, owner reopening and a complete GP2 event timeline.

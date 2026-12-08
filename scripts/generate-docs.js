@@ -1,6 +1,7 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {schema} from '../server/db.js';
 import {gp2Schema} from '../server/gp2-schema.js';
+import {demoAccounts,demoPassword} from '../server/demo-accounts.js';
 
 const root=new URL('../',import.meta.url),check=process.argv.includes('--check');
 const tables=[...schema,...gp2Schema].filter(s=>s.startsWith('CREATE TABLE')).map(sql=>{const [,name,body]=sql.match(/CREATE TABLE IF NOT EXISTS (\w+) \((.*)\)$/);return {name,columns:body.split(/,(?![^()]*\))/).map(c=>c.trim())}});
@@ -19,7 +20,8 @@ for(const name of ['server/app.js','server/gp2.js','server/dataset.js']){const c
 routes.push({method:'GET',path:'/api/events',file:'server/app.js'},{method:'GET',path:'/api/download',file:'server/app.js'});
 routes.sort((a,b)=>a.path.localeCompare(b.path)||a.method.localeCompare(b.method));
 const inventory=['# Implemented API inventory','','Generated from route registrations. Request/response and authorization contracts are explained in [API.md](API.md).','','| Method | Path | Owning source |','|---|---|---|',...routes.map(r=>`| ${r.method} | ${r.path} | [${r.file}](../${r.file}) |`),''];
-for(const [name,lines] of [['docs/DATABASE.md',dictionary],['docs/ER.md',er],['docs/API-inventory.md',inventory]]){
+const demos=['# Demo accounts','','Generated from `server/demo-accounts.js`. These synthetic shortcuts and accounts exist only in demo mode. Production never creates or exposes them.','','Shared demo password: `'+demoPassword+'`. Every row is an independent account with its own identity and department permissions.','','| Account | الحساب | Sign-in identifier | Role | Department |','|---|---|---|---|---|',...demoAccounts.map(a=>`| ${a.en} | ${a.ar} | ${a.identifier} | ${a.role} | ${a.department||'—'} |`),''];
+for(const [name,lines] of [['docs/DATABASE.md',dictionary],['docs/ER.md',er],['docs/API-inventory.md',inventory],['docs/DEMO-ACCOUNTS.md',demos]]){
  const content=lines.join('\n');
  if(check){if((await readFile(new URL(name,root),'utf8')).replace(/\r\n/g,'\n')!==content)throw Error('Documentation drift: '+name)}else await writeFile(new URL(name,root),content);
 }

@@ -363,9 +363,9 @@ test('Complete workflow: verified account, roles, access, tickets, files, assess
   assert.equal((await student('/api/tickets',{title:'x',description:'y',category:'fake'})).status,400);
  });
  await t.test('department isolation and ownership',async()=>{
-  assert.deepEqual((await admin('/api/tickets')).data.map(x=>x.id),[ticket]);
+  assert.deepEqual((await admin('/api/tickets')).data.map(x=>x.id).sort(),[ticket,secret].sort());
   assert.deepEqual((await medical('/api/tickets')).data.map(x=>x.id),[secret]);
-  assert.equal((await admin('/api/reply',{ticketId:secret,message:'forbidden'})).status,404);
+  assert.equal((await admin('/api/reply',{ticketId:secret,message:'Administrator review'})).status,200);
   assert.equal((await medical('/api/status',{ticketId:ticket,status:'closed'})).status,404);
   assert.equal((await other('/api/reply',{ticketId:ticket,message:'forbidden'})).status,404);
   assert.equal((await student('/api/status',{ticketId:ticket,status:'closed'})).status,403);
@@ -390,7 +390,7 @@ test('Complete workflow: verified account, roles, access, tickets, files, assess
  });
  await t.test('appointments and reset',async()=>{
   const a=await student('/api/appointments',{department:'medical',when:new Date(Date.now()+86400000).toISOString(),note:'test'});assert.equal(a.status,200);
-  assert.equal((await admin('/api/appointments/status',{id:a.data.id,status:'approved'})).status,404);
+  assert.equal((await admin('/api/appointments/status',{id:a.data.id,status:'approved'})).status,200);
   assert.equal((await medical('/api/appointments/status',{id:a.data.id,status:'approved'})).status,200);
   const code=await student('/api/password/forgot',{email:'a@example.test'});assert.equal((await student('/api/password/reset',{email:'a@example.test',code:code.data.demoCode,password:'NewStrongPass123!'})).status,200);
   assert.equal((await student('/api/tickets')).status,401);

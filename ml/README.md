@@ -22,7 +22,7 @@ The text pipeline applies Unicode normalization, Arabic diacritic/tatweel remova
 
 Twenty bilingual scenario groups per category yield 160 groups. Each has Arabic/English variants. A fixed random seed assigns groups per category to 60% training, 20% validation and 20% test: 576/192/192 records. Translation and wording variants of one scenario stay together. TF-IDF is fit only on training. Validation Macro-F1 selects among Naive Bayes, Logistic Regression and linear SVM. The model is not refit after the final test evaluation.
 
-The validation set also selects a score-margin threshold targeting at least 90% accepted-label accuracy while maximizing coverage. The confidence value is `1-exp(-top_score_margin)`, **not a calibrated probability**. Unknown vocabulary, a missing model or inadequate margin produces human review. A student-confirmed correction is recorded and may route to the selected category's department. Academic routing also requires a configured academic department.
+The validation set also selects a score-margin threshold targeting at least 90% accepted-label accuracy while maximizing coverage. The confidence value is `1-exp(-top_score_margin)`, **not a calibrated probability**. Unknown vocabulary, a missing model or inadequate margin produces human review. A student-confirmed correction is recorded and may route to the selected category's department. Academic requests use the same category-to-department mapping as other categories.
 
 - [Measured classifier comparison](artifacts/comparison.md)
 - [All metrics, per-class precision/recall/F1 and confusion matrices](artifacts/evaluation.json)

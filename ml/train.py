@@ -37,7 +37,7 @@ def read_dataset(paths):
             for row in csv.DictReader(stream):
                 if row.get('category') not in CATEGORIES or row.get('language') not in ['ar', 'en'] or row.get('priority') not in ['critical', 'high', 'medium', 'low']:
                     raise ValueError('Invalid category, language or priority')
-                if row.get('department') not in ['registration','academic','it','finance','scheduling','student_affairs','facilities','general'] and not re.fullmatch(r'academic-[a-z0-9-]+',row.get('department','')):
+                if row.get('department') not in ['registration','academic','it','finance','scheduling','student_affairs','facilities','general']:
                     raise ValueError('Invalid department')
                 if row.get('source') not in ['synthetic', 'student', 'manual']:
                     raise ValueError('Source must be explicit')

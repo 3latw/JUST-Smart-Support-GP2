@@ -14,7 +14,6 @@ export function cookies(req){return Object.fromEntries((req.headers.cookie||'').
 export const sensitive=category=>['medical','mental_health'].includes(category);
 export function canAccess(user,ticket){
  const department=ticket.department_id||ticket.category;
- const protectedTicket=sensitive(ticket.category)||sensitive(department);
- return user.role==='student'?ticket.user_id===user.id:user.role==='admin'?!protectedTicket:user.role==='staff'&&user.department===department;
+ return user.role==='student'?ticket.user_id===user.id:user.role==='admin'?true:user.role==='staff'&&user.department===department;
 }
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — 2026-12-08
+
+- Removed the student academic-department selector and optional deadline field from the UI and request/classification code. Academic tickets route through the normal category mapping; urgency comes from the description. Administrative SLA deadlines remain.
+- Administrators now see all departments, including medical/counseling tickets, downloads, history, statistics and appointments. Employees remain department-scoped.
+- Added independent demo employee accounts for every default department and login shortcuts under Demo accounts, available only in demo mode.
+
 ## 2.0.0 — 2026-12-07
 
 ### Added

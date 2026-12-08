@@ -77,13 +77,13 @@ Confidence is a transformed top-two score margin, not a calibrated probability. 
 
 Priority rules distinguish immediate examination/deadline problems, urgent work, normal support and routine inquiries using `critical/high/medium/low`. Staff can override a priority with a reason, producing an event and recalculated deadlines. Default SLA values are demonstration settings and can be configured by admins.
 
-Routing uses category mappings to Admission/Registration, IT, Finance, Scheduling, Student Affairs, Facilities and General Review. Academic requests can select a configured academic department; unknown destinations stay with General Review. Reassignment changes permissions immediately; all APIs and downloads recheck the current assignment.
+Routing uses category mappings to Admission/Registration, IT, Finance, Scheduling, Student Affairs, Facilities and General Review. Academic requests use the Academic department mapping; low-confidence classifications stay with General Review. No separate academic department selector or student deadline field is used. Reassignment changes permissions immediately; all APIs and downloads recheck the current assignment.
 
 Duplicate candidates use character TF-IDF and cosine similarity (initial threshold 0.4). Only staff-visible non-protected tickets are compared. Staff create or extend a shared incident after reviewing candidates. Resolving an incident atomically closes its active members and notifies owners. Repeated resolution is safe; no student can see another student's request through similarity results.
 
 FAQ recommendations compare the student's text with approved public questions (initial threshold 0.3), display source-backed answers and request resolved/unresolved feedback. A resolved outcome avoids a new ticket. An unresolved answer can be linked to the submitted ticket. Displaying an answer alone does not count as success. The demo includes eight bilingual starter answers checked against public IT/account and e-learning sources; production requires staff-approved content.
 
-The scheduler scans stored timestamps at startup and every minute. It separately tracks first staff response and latest-cycle resolution. Durable unique job keys prevent repeated in-app reminders/escalations after restart. General escalation targets admins; protected queues stay with their authorized staff. Generic email notifications use a persisted retry queue; external mail delivery is not claimed to be exactly once.
+The scheduler scans stored timestamps at startup and every minute. It separately tracks first staff response and latest-cycle resolution. Durable unique job keys prevent repeated in-app reminders/escalations after restart. Escalation from every department targets administrators; staff access remains limited to their department. Generic email notifications use a persisted retry queue; external mail delivery is not claimed to be exactly once.
 
 The dashboard filters by date, department, category, priority, status and query, and displays totals, distributions, overdue counts, satisfaction, incident-linked ticket counts, successful unique recommendation requests, weekly/monthly trends, frequent normalized titles and mean response/resolution minutes. Time means concern the latest service cycle; past cycles remain in event history. Recommendation-only resolutions are attributed to General Review and are not exposed to unrelated department staff.
 
@@ -95,7 +95,7 @@ The dashboard filters by date, department, category, priority, status and query,
 | Dataset collection | 960 labeled synthetic examples, collection UI, consent/provenance columns, admin review/export | Voluntary real student contributions and supervisor-agreed protocol |
 | Automatic classification | TF-IDF NB/LR/SVM experiment, real metrics and integrated selected model | Independent real student evaluation |
 | Priority detection | Four levels, urgency/deadline/exam rules, audited staff adjustment | Approved priority/SLA operating policy |
-| Routing | Mapping rules, uncertainty review, academic department selection | Final department names and staffed ownership |
+| Routing | Mapping rules, uncertainty review, automatic academic routing | Final department names and staffed ownership |
 | Duplicate detection | TF-IDF/cosine, reviewable candidates, incidents and notifications | Validate thresholds on real examples |
 | Solution recommendation | Approved FAQ database, pre-ticket suggestions, persisted outcome feedback | Continued official-source review and production FAQ approval |
 | Escalation | Stored deadlines, startup/periodic scan, reminders, escalation, restart deduplication | Staffed supervisory response, real mail setup |

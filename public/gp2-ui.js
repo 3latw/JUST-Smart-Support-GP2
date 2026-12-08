@@ -47,14 +47,11 @@ export function createGp2Views(ui){
   let checkedText='',unresolvedRecommendation=null,categoryTouched=false,requestVersion=0,timer,awaitingFeedback=false;
   const categoryAliases={account:'technical',course:'academic',schedule:'scheduling'};
   const confirm=el('input',{type:'checkbox',name:'categoryConfirmed'});
-  const academic=el('select',{name:'academicDepartment','aria-label':tx('القسم الأكاديمي إن كانت المشكلة أكاديمية','Academic department for academic issues')},el('option',{value:''},tx('اختيار القسم الأكاديمي أو المراجعة العامة','Choose academic department or general review')),...departments().filter(d=>d.startsWith('academic-')).map(d=>el('option',{value:d},departmentLabel(d))));
   const f=form([
    field(tx('عنوان المشكلة','Title'),'title','text',{required:true,maxlength:150,value:draft.title||''}),
    field(tx('وصف المشكلة','Description'),'description','textarea',{required:true,maxlength:5000}),
    dropdown(tx('الفئة المقترحة — تقدر تعدّلها','Suggested category — you can correct it'),'category',ui.config().categories,categoryAliases[draft.category]||draft.category||'general'),
    el('label',{},confirm,' ',tx('راجعت الفئة وأؤكد أنها مناسبة','I reviewed and confirm this category')),
-   el('label',{},tx('القسم الأكاديمي إن كانت المشكلة أكاديمية','Academic department for academic issues'),academic),
-   field(tx('موعد نهائي متعلق بالمشكلة (اختياري)','Related deadline (optional)'),'deadline','datetime-local'),
    field(tx('المرفقات — ملفان، 3MB لكل ملف','Attachments — two files, 3MB each'),'files','file',{multiple:true,accept:'image/png,image/jpeg,application/pdf,text/plain'})
   ],tx('متابعة الطلب','Continue'),async(data,formStatus)=>{
    const text=data.title+' '+data.description;
@@ -71,17 +68,17 @@ export function createGp2Views(ui){
    if(awaitingFeedback&&!unresolvedRecommendation){message(formStatus,tx('اختر إذا الحل أفادك، أو اضغط ما انحلت لتكمل الطلب.','Choose whether the solution helped, or select Unresolved to continue.'));return}
    if(!confirm.checked){message(formStatus,tx('راجع الفئة وأكدها قبل الإرسال.','Review and confirm the category before submitting.'));return}
    const files=await Promise.all([...f.elements.files.files].map(ui.downloadFile));
-   await api('/tickets',{...data,files,categoryConfirmed:true,recommendationId:unresolvedRecommendation,deadline:data.deadline?new Date(data.deadline).toISOString():undefined});go();
+   await api('/tickets',{...data,files,categoryConfirmed:true,recommendationId:unresolvedRecommendation});go();
   });
   f.elements.description.value=draft.description||'';
   f.elements.category.addEventListener('change',()=>{categoryTouched=true;confirm.checked=false});
   async function suggest(){
    const text=f.elements.title.value+' '+f.elements.description.value;if(text.trim().length<8)return;
-   const version=++requestVersion;const result=await api('/classify',{text,deadline:f.elements.deadline.value?new Date(f.elements.deadline.value).toISOString():undefined});if(version!==requestVersion)return;
+   const version=++requestVersion;const result=await api('/classify',{text});if(version!==requestVersion)return;
    if(!categoryTouched)f.elements.category.value=result.category;
    suggestion.replaceChildren(...[p(tx('الأولوية المقترحة: ','Suggested priority: ')+label(result.priority)),p(tx('القسم المقترح: ','Suggested department: ')+departmentLabel(result.department)),result.reviewRequired?p(tx('سيتم تأكيد التوجيه بواسطة موظف عند الحاجة.','Staff will review routing when needed.'),'muted'):null].filter(Boolean));
   }
-  for(const input of [f.elements.title,f.elements.description,f.elements.deadline])input.addEventListener('input',()=>{checkedText='';unresolvedRecommendation=null;awaitingFeedback=false;confirm.checked=false;f.querySelector('button[type=submit]').disabled=false;requestVersion++;recommendations.replaceChildren();clearTimeout(timer);timer=setTimeout(()=>suggest().catch(error=>message(suggestion,error.message)),650)});
+  for(const input of [f.elements.title,f.elements.description])input.addEventListener('input',()=>{checkedText='';unresolvedRecommendation=null;awaitingFeedback=false;confirm.checked=false;f.querySelector('button[type=submit]').disabled=false;requestVersion++;recommendations.replaceChildren();clearTimeout(timer);timer=setTimeout(()=>suggest().catch(error=>message(suggestion,error.message)),650)});
   return panel(el('h2',{},tx('طلب دعم جديد','New support ticket')),p(tx('صف المشكلة دون كلمات مرور أو معلومات شخصية غير ضرورية. سنقترح الفئة والأولوية ونبحث عن حل مناسب.','Describe the issue without passwords or unnecessary personal information. We will suggest its category and priority and look for a solution.'),'muted'),suggestion,f,recommendations,status);
  }
 
@@ -143,7 +140,7 @@ export function createGp2Views(ui){
    field(tx('النص المنقح','De-identified text'),'description','textarea',{required:true,maxlength:5000}),dropdown(tx('الفئة','Category'),'category',ui.config().categories.filter(c=>!['medical','mental_health'].includes(c)),row.category),field(tx('معرّف مجموعة السيناريو (بدون اسم الطالب)','Scenario group ID (no student name)'),'groupId','text',{required:true,value:row.group_id||'',pattern:'[A-Za-z][A-Za-z0-9_-]{2,99}'})
   ],tx('اعتماد بعد المراجعة','Approve reviewed example'),async data=>{await api('/dataset/review',{id:row.id,...data,approved:true});await ui.refresh()}),btn(tx('رفض المثال','Reject example'),async()=>{await api('/dataset/review',{id:row.id,approved:false});await ui.refresh()},'secondary'))).map((card,i)=>{card.querySelector('textarea').value=rows[i].description;return card}));
  }
- async function departmentSettings(){return panel(el('h2',{},tx('إدارة الأقسام','Department settings')),p(tx('أضف الجهات الفعلية المخولة بالدعم. ابدأ رمز القسم الأكاديمي بـ academic- ليظهر للطلاب عند توجيه المشكلة الأكاديمية.','Add the actual authorized support offices. Prefix an academic department code with academic- so students can select it for academic requests.'),'muted'),form([
+ async function departmentSettings(){return panel(el('h2',{},tx('إدارة الأقسام','Department settings')),p(tx('أضف الجهات المخولة بالدعم، ثم أنشئ حسابًا مستقلًا لكل موظف واربطه بقسمه.','Add authorized support departments, then create a separate staff account for each employee and assign their department.'),'muted'),form([
   field(tx('رمز القسم','Department code'),'id','text',{required:true,pattern:'[a-z][a-z0-9-]{2,79}',maxlength:80}),field(tx('الاسم بالعربية','Arabic name'),'nameAr','text',{required:true,maxlength:150}),field(tx('الاسم بالإنجليزية','English name'),'nameEn','text',{required:true,maxlength:150})
  ],tx('إضافة القسم','Add department'),async data=>{await api('/departments',data);await ui.reloadConfig();await ui.refresh()}),...ui.config().departments.map(d=>p(d.ar+' / '+d.en)))}
  return {newTicket,ticketCard,tickets,dashboard,incidents,sla,faqs,dataset,departmentSettings};

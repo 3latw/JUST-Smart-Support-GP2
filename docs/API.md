@@ -8,7 +8,7 @@ POST bodies must be JSON; the payload limit is 8.2 MB. Sessions use HttpOnly, Sa
 
 - `student`: own tickets, attachments, recommendations and appointments; optional de-identified research contributions.
 - `staff`: tickets and appointments assigned to `user.department`; full access to an incident requires access to every linked ticket.
-- `admin`: general service oversight, department/staff configuration, public knowledge/FAQ approval, SLA settings and dataset review. Medical and counseling tickets and their statistics remain excluded.
+- `admin`: general service oversight, department/staff configuration, public knowledge/FAQ approval, SLA settings and dataset review. Administrators can access all departments, including medical/counseling tickets, attachments, history, appointments and aggregate statistics. Staff remain limited to their assigned department.
 
 Student category confirmation does not override protected routing detected from the text. Transfer to or from protected departments is rejected. Priority is computed on submission; only authorized staff/admin can override it.
 
@@ -16,7 +16,7 @@ Student category confirmation does not override protected routing detected from 
 
 | Endpoint | Body / behavior |
 |---|---|
-| GET `/api/config` | Public app version, categories, priorities, configured departments and model availability/source. No secrets. |
+| GET `/api/config` | Public app version, categories, priorities, configured departments and model availability/source. Demo mode additionally returns synthetic account shortcuts and their shared demo password; production never returns them. |
 | POST `/api/register` | `name,email,universityId,password`; role input ignored. Returns verification requirement and a demo-only code. |
 | POST `/api/verify` | `email,code` |
 | POST `/api/verification/resend` | `email`; response avoids account enumeration |
@@ -33,8 +33,8 @@ Student category confirmation does not override protected routing detected from 
 
 | Endpoint | Input | Output / rule |
 |---|---|---|
-| POST `/api/classify` | `text`, optional ISO `deadline` | `category,department,priority,reason,confidence,reviewRequired,model,mode`; confidence is a transformed score margin, not a calibrated probability |
-| POST `/api/tickets` | `title,description`, optional `category,categoryConfirmed,academicDepartment,deadline,recommendationId,files` | Ticket and metadata. Suggested and final labels stored separately. A sufficiently confident suggested/corrected category routes by mapping; model uncertainty or absence always routes to general review, even after student confirmation. Academic requests require a configured `academic-*` department or general review. |
+| POST `/api/classify` | `text` | `category,department,priority,reason,confidence,reviewRequired,model,mode`; confidence is a transformed score margin, not a calibrated probability |
+| POST `/api/tickets` | `title,description`, optional `category,categoryConfirmed,recommendationId,files` | Ticket and metadata. Suggested and final labels stored separately. A sufficiently confident suggested/corrected category routes by mapping; model uncertainty or absence always routes to general review, even after student confirmation. Academic requests route to the Academic department through the category mapping; no additional student selector is used. |
 | GET `/api/tickets` | `q,category,priority,status,department,from,to,sort,offset,limit` | Scoped array. Sort: updated/created/priority/oldest. Default 50, maximum 200 per page. ISO date bounds include timestamps; UI converts end date to end of day UTC. |
 | GET `/api/ticket?id=…` | Ticket ID | Ticket, assigned department, SLA timestamps, replies, attachments, event history and optional incident |
 | POST `/api/assign` | `ticketId,department,reason` | Authorized department transfer with timeline event; former staff immediately lose access including downloads |
@@ -68,7 +68,7 @@ Files: at most two PDF, PNG, JPEG or TXT attachments, maximum 3 MB decoded each.
 ## Administration and appointments
 
 - POST `/api/staff`: admin, `name,email,password,department`; creates department-scoped verified staff, no arbitrary role escalation.
-- POST `/api/departments`: admin, `id,nameAr,nameEn`; unique non-sensitive code, academic codes use `academic-` prefix. Protected departments are preconfigured and cannot be introduced through this endpoint.
+- POST `/api/departments`: admin, `id,nameAr,nameEn`; unique non-sensitive code, codes use the same department validation. Protected departments are preconfigured and cannot be introduced through this endpoint.
 - GET `/api/sla`: staff/admin; POST `/api/sla`: admin, `priority,responseMinutes,resolutionMinutes,reminderPercent`. Response 1–43,200 minutes; resolution at least response, at most 525,600; reminder percent 1–99. Applies to new cycles and subsequent priority changes, preserving existing deadlines.
 - GET `/api/analytics`: staff/admin, same date/department/category/priority/status/text filters as tickets. Returns scoped totals, distributions, latest-cycle means, satisfaction, overdue counts, incident-linked count, unique positive recommendation requests, weekly/monthly series and frequent normalized titles. Recommendation-only resolutions belong to General Review and are suppressed by unrelated filters.
 - GET `/api/documents`: authenticated source metadata. POST: admin `title,source,approved:true` and `content` or PDF/TXT `file`; POST `/api/documents/delete`: admin `id`.

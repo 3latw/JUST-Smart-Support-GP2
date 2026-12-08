@@ -10,6 +10,7 @@ import {openDb} from './db.js';
 import {id,now,digest,token,hashPassword,checkPassword,HttpError,requireText,emailOf,passwordOf,safeUser,cookies,canAccess} from './security.js';
 import {answer,smartDraft} from './ai.js';
 import {installGp2} from './gp2.js';
+import {demoAccounts,demoPassword} from './demo-accounts.js';
 const root=fileURLToPath(new URL('../public/',import.meta.url));
 const select=(v,values,field)=>{if(!values.includes(v))throw new HttpError(400,'Invalid '+field);return v};
 const expire=ms=>new Date(Date.now()+ms).toISOString();
@@ -63,10 +64,9 @@ export async function createApp(config={}){
   await q('INSERT INTO users VALUES (?,?,?,?,?,?,?,?,?)',...Object.values(u));return u;
  };
  if(demo){
-  const seeds=[['Demo Student','student@demo.test','student','', '202600001'],['Demo Admin','admin@demo.test','admin','',null],['Medical Staff','medical@demo.test','staff','medical',null],['Counseling Staff','counseling@demo.test','staff','mental_health',null]];
-  for(const [name,email,role,department,universityId] of seeds)if(!await one('SELECT id FROM users WHERE email=?',email))await createUser({name,email,password:'DemoPass123!',role,department:department||null,universityId,verified:1});
+  for(const account of demoAccounts)if(!await one('SELECT id FROM users WHERE email=?',account.email))await createUser({name:account.en,email:account.email,password:demoPassword,role:account.role,department:account.department,universityId:account.role==='student'?account.identifier:null,verified:1});
  }else{
-  if(await one("SELECT id FROM users WHERE email IN ('student@demo.test','admin@demo.test','medical@demo.test','counseling@demo.test')"))throw new Error('Production must use a new database without demo users'); if(!config.adminEmail||!config.adminPassword) {if(!await one("SELECT id FROM users WHERE role='admin'"))throw new Error('Initial admin credentials required outside demo mode')}
+  if(await one('SELECT id FROM users WHERE email IN ('+demoAccounts.map(()=>'?').join(',')+')',...demoAccounts.map(a=>a.email)))throw new Error('Production must use a new database without demo users'); if(!config.adminEmail||!config.adminPassword) {if(!await one("SELECT id FROM users WHERE role='admin'"))throw new Error('Initial admin credentials required outside demo mode')}
   else if(!await one('SELECT id FROM users WHERE email=?',config.adminEmail.toLowerCase()))await createUser({name:'Administrator',email:emailOf(config.adminEmail),password:passwordOf(config.adminPassword),role:'admin',verified:1});
  }
  const guard=(u,roles)=>{if(!u||!u.verified)throw new HttpError(401,'Sign in and verify your email');if(roles&&!roles.includes(u.role))throw new HttpError(403,'Not authorized');return u};

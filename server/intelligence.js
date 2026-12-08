@@ -20,13 +20,12 @@ export function characterCounts(text){
  for(let n=3;n<=5;n++)for(let i=0;i+n<=chars.length;i++){const key=chars.slice(i,i+n).join('');counts.set(key,(counts.get(key)||0)+1)}
  return counts;
 }
-export function detectPriority(text,category='general',deadline,clock=Date.now()){
+export function detectPriority(text,category='general'){
  const s=normalizeText(text);const humanRequired=protectedCategories.includes(category)||/medical|emergency|suicid|self harm|انتحار|طبي|طبية|نفسي|طوارئ/.test(s);
  const exam=/exam|examination|امتحان|اختبار/.test(s);
  const immediate=/one hour|1 hour|within an hour|in an hour|60 minutes|after an hour|بعد ساعة|خلال ساعة|بعد ساعه|هسا|الان|now|minutes|دقائق/.test(s);
- const deadlineHours=deadline?(new Date(deadline).getTime()-clock)/3600000:null;
- if(exam&&(immediate||(deadlineHours!==null&&deadlineHours>=0&&deadlineHours<=1)))return {priority:'critical',reason:'Exam access with an immediate deadline / امتحان بمهلة قريبة جدًا',humanRequired};
- if(/urgent|deadline|عاجل|فوري|اليوم|today|tomorrow|بكرة|غدا/.test(s)||(deadlineHours!==null&&deadlineHours>=0&&deadlineHours<=24))return {priority:'high',reason:'Urgency or deadline within 24 hours / استعجال أو مهلة خلال يوم',humanRequired};
+ if(exam&&immediate)return {priority:'critical',reason:'Immediate exam issue in the description / مشكلة امتحان قريبة بحسب الوصف',humanRequired};
+ if(/urgent|deadline|عاجل|فوري|اليوم|today|tomorrow|بكرة|غدا/.test(s))return {priority:'high',reason:'Urgency expressed in the description / استعجال مذكور في الوصف',humanRequired};
  if(!/cannot|can t|unable|error|wrong|failed|مش قادر|خطا|مشكلة|عطل/.test(s)&&/when|where|what are|متي|وين|اين|شو موعد|next semester|الفصل القادم/.test(s))return {priority:'low',reason:'Routine information request / استفسار غير عاجل',humanRequired};
  return {priority:'medium',reason:'Standard support request / طلب دعم اعتيادي',humanRequired};
 }

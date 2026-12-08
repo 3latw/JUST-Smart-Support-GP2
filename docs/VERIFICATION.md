@@ -58,3 +58,13 @@ These observations are a focused smoke check, not a full screen-reader/contrast/
 - The original GP1 report, ER and API document were not provided. Implementation-aligned replacement documentation is included; unseen originals were not edited.
 
 Before institutional deployment, collect/review actual student examples, confirm authorized departments and operating policy, configure real email delivery, and run the deployment environment's checks. These are explicit external dependencies rather than fabricated completion evidence.
+
+## User-requested update — 8 December 2026
+
+The user explicitly changed the access policy: administrators now access all departments, including medical/counseling tickets, attachments, history, appointments and statistics. The earlier 7 December statement about excluding general admins is historical and superseded. Staff are still restricted to their assigned department; student ownership remains enforced.
+
+The academic department selector and student-provided deadline were removed from both the form and ticket/classification logic. Academic requests use the category mapping; urgency comes from the description. Existing administrative SLA processing is retained.
+
+Latest local check: 43 tests reported, 42 passed, none failed, one inherited PDF test skipped for missing Poppler. Three ML pipeline tests passed. New integration tests log in all ten independent department demo employee accounts, validate each role/department, verify admin access to medical attachments/history/appointments/statistics, verify staff isolation, and confirm production neither creates nor exposes demo accounts.
+
+A real browser check confirmed the request form contains only title, description, category, confirmation and files. All twelve demo shortcuts appeared, and the Finance staff shortcut successfully signed into its own department dashboard. Browser error/warning logs were empty. No real student or staff credentials are included in the demo list.

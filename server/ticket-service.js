@@ -16,7 +16,7 @@ export async function createTicketService(ctx){
   ctx.guard(user);
   if(user.role==='student')return tx.query(ticketSelect+' WHERE t.user_id=? ORDER BY t.updated_at DESC',user.id);
   if(user.role==='staff')return tx.query(ticketSelect+' WHERE m.department_id=? ORDER BY t.updated_at DESC',user.department);
-  return tx.query(ticketSelect+" WHERE t.category NOT IN ('medical','mental_health') AND m.department_id NOT IN ('medical','mental_health') ORDER BY t.updated_at DESC");
+  return tx.query(ticketSelect+' ORDER BY t.updated_at DESC');
  };
  const notify=async(tx,userId,message,key)=>{
   await tx.query('INSERT INTO notifications VALUES (?,?,?,?,?)',id(),userId,message,null,now());
@@ -30,7 +30,7 @@ export async function createTicketService(ctx){
  };
  const mutate=async fn=>{const recipients=new Set();const result=await db.transaction(async tx=>{notificationRecipients.set(tx,recipients);return fn(tx)});for(const uid of recipients)event(uid);return result};
  const deadlines=async(tx,p,stamp)=>{const policy=await tx.one('SELECT * FROM sla_policies WHERE priority=?',p);return {due:new Date(+new Date(stamp)+policy.response_minutes*60000).toISOString(),resolution:new Date(+new Date(stamp)+policy.resolution_minutes*60000).toISOString()}};
- const suggest=(text,deadline)=>{const classification=predict(text,model);return {...classification,...detectPriority(text,classification.category,deadline),mode:model?'tfidf':'manual'}};
+ const suggest=text=>{const classification=predict(text,model);return {...classification,...detectPriority(text,classification.category),mode:model?'tfidf':'manual'}};
  const list=async(t,user,tx=db)=>({...t,
   ...(user.role==='student'?{}:{student:await tx.one('SELECT name,university_id FROM users WHERE id=?',t.user_id)}),
   replies:await tx.query('SELECT r.id,r.message,r.created_at,u.role AS sender_role,u.name AS sender_name FROM replies r JOIN users u ON u.id=r.user_id WHERE r.ticket_id=? ORDER BY r.created_at',t.id),
@@ -40,18 +40,13 @@ export async function createTicketService(ctx){
  });
  const create=async(user,data)=>{
   ctx.guard(user,['student']);const title=requireText(data.title,'Title',150),description=requireText(data.description,'Description',5000);
-  if(data.deadline&&!Number.isFinite(Date.parse(data.deadline)))throw new HttpError(400,'Invalid deadline');
-  const suggestion=suggest(title+' '+description,data.deadline),cat=sensitive(suggestion.category)?suggestion.category:category(data.category||suggestion.category);
+  const suggestion=suggest(title+' '+description),cat=sensitive(suggestion.category)?suggestion.category:category(data.category||suggestion.category);
   const p=priority(suggestion.priority),files=data.files||[];
   if(!Array.isArray(files)||files.length>2)throw new HttpError(400,'Maximum two attachments');const validated=files.map(f=>ctx.filePayload(f));
   // Student corrections are retained; model uncertainty still requires staff review.
   const reviewed=data.categoryConfirmed===true||!!data.category&&canonicalCategory(data.category)!==suggestion.category;
   const protectedTicket=sensitive(cat);
-  let department=protectedTicket?cat:suggestion.reviewRequired?'general':departmentFor(cat);
-  if(cat==='academic'){
-   const chosen=typeof data.academicDepartment==='string'&&data.academicDepartment.startsWith('academic-')?await db.one('SELECT id FROM departments WHERE id=? AND sensitive=0',data.academicDepartment):null;
-   department=chosen&&!suggestion.reviewRequired?chosen.id:'general';
-  }
+  const department=protectedTicket?cat:suggestion.reviewRequired?'general':departmentFor(cat);
   return mutate(async tx=>{
    const stamp=now(),tid=id(),due=await deadlines(tx,p,stamp);
    await tx.query('INSERT INTO tickets VALUES (?,?,?,?,?,?,?,?,?,?)',tid,user.id,title,description,cat,p,'open',stamp,stamp,null);

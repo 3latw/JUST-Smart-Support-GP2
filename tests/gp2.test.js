@@ -33,7 +33,7 @@ test('GP1 migration retains tickets, maps category/priority/staff and only runs 
  let app=await createApp({demo:true,file,schedulerInterval:0});let migrated=await app.db.one('SELECT t.category,t.priority,m.department_id FROM tickets t JOIN ticket_meta m ON m.ticket_id=t.id WHERE t.id=?','legacy-ticket');assert.deepEqual({...migrated},{category:'technical',priority:'medium',department_id:'it'});assert.equal((await app.db.one('SELECT department FROM users WHERE id=?','legacy-staff')).department,'it');await app.close();
  app=await createApp({demo:true,file,schedulerInterval:0});assert.equal((await app.db.query('SELECT * FROM ticket_events WHERE ticket_id=?','legacy-ticket')).length,1);await app.close();
 });
-test('SLA reminders and escalation remain idempotent after restart and sensitive queues stay scoped',async t=>{
+test('SLA reminders and escalation remain idempotent after restart and admins receive escalation from every department',async t=>{
  const directory=await mkdtemp(join(tmpdir(),'gp2-sla-'));t.after(()=>rm(directory,{recursive:true,force:true}));const file=join(directory,'test.sqlite');let app=await createApp({demo:true,file,schedulerInterval:0});
  const student=await app.db.one("SELECT * FROM users WHERE email='student@demo.test'");const ticket=await app.gp2.create(student,{title:'Service issue',description:'Technical support request',category:'technical',categoryConfirmed:true});
  await app.db.query('UPDATE ticket_meta SET cycle_started_at=?,due_at=? WHERE ticket_id=?',new Date(Date.now()-100*60000).toISOString(),new Date(Date.now()+10*60000).toISOString(),ticket.id);await app.gp2.runScheduled();assert.equal((await app.db.query("SELECT * FROM ticket_events WHERE kind='response.reminder'")).length,1);
@@ -41,7 +41,7 @@ test('SLA reminders and escalation remain idempotent after restart and sensitive
  await app.db.query('UPDATE ticket_meta SET due_at=? WHERE ticket_id=?',new Date(Date.now()-60000).toISOString(),ticket.id);await app.gp2.runScheduled();const count=(await app.db.query('SELECT * FROM notifications')).length;await app.close();
  app=await createApp({demo:true,file,schedulerInterval:0});await app.gp2.runScheduled();assert.equal((await app.db.query('SELECT * FROM notifications')).length,count);assert.equal((await app.db.query("SELECT * FROM ticket_events WHERE kind='response.escalated'")).length,1);
  const admin=await app.db.one("SELECT * FROM users WHERE email='admin@demo.test'");const before=(await app.db.query('SELECT * FROM notifications WHERE user_id=?',admin.id)).length;
- const secret=await app.gp2.create(student,{title:'Private health request',description:'Medical clinic assistance',category:'medical'});await app.db.query('UPDATE ticket_meta SET due_at=? WHERE ticket_id=?',new Date(Date.now()-60000).toISOString(),secret.id);await app.gp2.runScheduled();assert.equal((await app.db.query('SELECT * FROM notifications WHERE user_id=?',admin.id)).length,before);await app.close();
+ const secret=await app.gp2.create(student,{title:'Private health request',description:'Medical clinic assistance',category:'medical'});await app.db.query('UPDATE ticket_meta SET due_at=? WHERE ticket_id=?',new Date(Date.now()-60000).toISOString(),secret.id);await app.gp2.runScheduled();assert.ok((await app.db.query('SELECT * FROM notifications WHERE user_id=?',admin.id)).length>before);await app.close();
 });
 test('missing classifier keeps confirmed public requests in general human review',async()=>{
  const app=await createApp({demo:true,file:':memory:',schedulerInterval:0,modelPath:new URL('../ml/artifacts/not-installed.json',import.meta.url)});
@@ -57,7 +57,7 @@ test('GP2 workflow: independent routing, history, transfer isolation, reopen, in
  for(const [c,email] of [[student,'student@demo.test'],[admin,'admin@demo.test'],[medical,'medical@demo.test']])assert.equal((await c('/login',{email,password:'DemoPass123!'})).status,200);
  for(const [c,email,department] of [[it,'it@gp2.test','it'],[finance,'finance@gp2.test','finance']]){assert.equal((await admin('/staff',{name:department,email,department,password:'StrongPass123!'})).status,200);await c('/login',{email,password:'StrongPass123!'})}
  assert.equal((await admin('/departments',{id:'academic-cs',nameAr:'قسم علوم الحاسوب',nameEn:'Computer Science Department'})).status,200);
- const academic=(await student('/tickets',{title:'Wrong project grade',description:'Please review my project grade',category:'academic',categoryConfirmed:true,academicDepartment:'academic-cs'})).data;assert.equal(academic.department_id,'academic-cs');
+ const academic=(await student('/tickets',{title:'Wrong project grade',description:'Please review my project grade',category:'academic',categoryConfirmed:true})).data;assert.equal(academic.department_id,'academic');
  const reg=await other('/register',{name:'Other student',email:'other@gp2.test',universityId:'202699999',password:'StrongPass123!'});await other('/verify',{email:'other@gp2.test',code:reg.data.demoCode});await other('/login',{email:'other@gp2.test',password:'StrongPass123!'});
  const classified=await student('/classify',{text:'I forgot my e-learning password'});assert.equal(classified.status,200);assert.equal(classified.data.category,'technical');assert.ok(classified.data.model);
  const created=await student('/tickets',{title:'Moodle outage',description:'Moodle website unavailable',category:'technical',categoryConfirmed:true,files:[{name:'test.txt',mime:'text/plain',data:Buffer.from('test').toString('base64')}]});assert.equal(created.status,200);const ticket=created.data.id;
@@ -89,8 +89,8 @@ test('GP2 workflow: independent routing, history, transfer isolation, reopen, in
  const countBefore=(await app.db.query('SELECT id FROM tickets')).length;
  assert.equal((await student('/tickets',{title:'Rollback case',description:'Technical request',category:'technical',recommendationId:'someone-elses-recommendation'})).status,404);
  assert.equal((await app.db.query('SELECT id FROM tickets')).length,countBefore);
- const secret=(await student('/tickets',{title:'Medical request',description:'Private medical help',category:'medical'})).data;assert.equal((await admin('/ticket?id='+secret.id)).status,404);
- const disguised=(await student('/tickets',{title:'Private request',description:'I need mental health counseling',category:'technical',categoryConfirmed:true})).data;assert.equal(disguised.department_id,'mental_health');assert.equal((await admin('/ticket?id='+disguised.id)).status,404);
+ const secret=(await student('/tickets',{title:'Medical request',description:'Private medical help',category:'medical'})).data;assert.equal((await admin('/ticket?id='+secret.id)).status,200);
+ const disguised=(await student('/tickets',{title:'Private request',description:'I need mental health counseling',category:'technical',categoryConfirmed:true})).data;assert.equal(disguised.department_id,'mental_health');assert.equal((await admin('/ticket?id='+disguised.id)).status,200);
  assert.equal((await medical('/assign',{ticketId:secret.id,department:'it',reason:'unsafe transfer'})).status,400);
  const late=(await student('/tickets',{title:'Overdue issue',description:'Need technical help',category:'technical',categoryConfirmed:true})).data;
  await app.db.query('UPDATE ticket_meta SET due_at=? WHERE ticket_id=?',new Date(Date.now()-60000).toISOString(),late.id);

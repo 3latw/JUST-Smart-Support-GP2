@@ -1,4 +1,4 @@
-const cacheName='just-gp2-static-v1';
+const cacheName='just-gp2-static-v2';
 const assets=['/','/app.js','/gp2-ui.js','/styles.css','/just-logo.png','/manifest.json'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(c=>c.addAll(assets))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==cacheName).map(k=>caches.delete(k))))));

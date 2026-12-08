@@ -3,6 +3,7 @@ import {createTicketService,ticketSelect} from './ticket-service.js';
 import {ticketCategories,protectedCategories,priorities,departmentDefinitions,canonicalDepartment,cosineMatches,normalizeText} from './intelligence.js';
 import {seedFaqs} from './faq-seed.js';
 import {installDataset} from './dataset.js';
+import {demoAccounts,demoPassword} from './demo-accounts.js';
 
 const params=req=>new URL(req.url,'http://localhost').searchParams;
 const pick=(v,allowed)=>{if(!allowed.includes(v))throw new HttpError(400,'Invalid value');return v};
@@ -17,8 +18,8 @@ export async function installGp2(ctx){
  const {register,db,guard,config,createUser,audit}=ctx,s=await createTicketService(ctx);
  if(config.demo)await seedFaqs(db);
  installDataset(ctx);
- register('GET','/api/config',async()=>({demo:config.demo??false,aiEnabled:!!(config.ollamaModel||(config.aiKey&&config.aiModel)),cloudChatAvailable:!!(config.cloudChatEnabled&&config.aiKey&&config.aiModel),categories:[...ticketCategories,...protectedCategories],departments:(await db.query('SELECT * FROM departments ORDER BY id')).map(d=>({id:d.id,ar:d.name_ar,en:d.name_en})),priorities,model:s.model?{name:s.model.name,trainingSource:s.model.trainingSource,threshold:s.model.threshold}:null,version:2,appName:'JUST Smart Support GP2'}));
- register('POST','/api/classify',async({user,data})=>{guard(user);return s.suggest(requireText(data.text,'Text',6000),data.deadline)});
+ register('GET','/api/config',async()=>({demo:config.demo??false,...(config.demo?{demoAccounts,demoPassword}:{}),aiEnabled:!!(config.ollamaModel||(config.aiKey&&config.aiModel)),cloudChatAvailable:!!(config.cloudChatEnabled&&config.aiKey&&config.aiModel),categories:[...ticketCategories,...protectedCategories],departments:(await db.query('SELECT * FROM departments ORDER BY id')).map(d=>({id:d.id,ar:d.name_ar,en:d.name_en})),priorities,model:s.model?{name:s.model.name,trainingSource:s.model.trainingSource,threshold:s.model.threshold}:null,version:2,appName:'JUST Smart Support GP2'}));
+ register('POST','/api/classify',async({user,data})=>{guard(user);return s.suggest(requireText(data.text,'Text',6000))});
  register('POST','/api/tickets',({user,data})=>s.create(user,data));
  register('GET','/api/tickets',async({user,req})=>{
   const p=params(req),order=pick(p.get('sort')||'updated',['updated','created','priority','oldest']);
@@ -32,10 +33,10 @@ export async function installGp2(ctx){
  register('POST','/api/reopen',({user,data})=>s.reopen(user,data));
  register('POST','/api/reply',({user,data})=>s.reply(user,data));
  register('POST','/api/departments',async({user,data})=>{
-  guard(user,['admin']);const key=requireText(data.id,'Department code',80);if(!/^[a-z][a-z0-9-]{2,79}$/.test(key)||['medical','mental_health'].includes(key))throw new HttpError(400,'Use a unique non-sensitive department code; academic departments start with academic-');
+  guard(user,['admin']);const key=requireText(data.id,'Department code',80);if(!/^[a-z][a-z0-9-]{2,79}$/.test(key)||['medical','mental_health'].includes(key))throw new HttpError(400,'Use a unique non-sensitive department code');
   if(await db.one('SELECT id FROM departments WHERE id=?',key))throw new HttpError(409,'Department already exists');await db.query('INSERT INTO departments VALUES (?,?,?,?)',key,requireText(data.nameAr,'Arabic department name',150),requireText(data.nameEn,'English department name',150),0);await audit(user,'department.created',key);return {id:key};
  });
- register('GET','/api/appointments',async({user})=>{guard(user);if(user.role==='student')return db.query('SELECT * FROM appointments WHERE user_id=? ORDER BY created_at DESC',user.id);if(user.role==='staff')return db.query('SELECT * FROM appointments WHERE department=? ORDER BY created_at DESC',user.department);return db.query("SELECT * FROM appointments WHERE department NOT IN ('medical','mental_health') ORDER BY created_at DESC")});
+ register('GET','/api/appointments',async({user})=>{guard(user);if(user.role==='student')return db.query('SELECT * FROM appointments WHERE user_id=? ORDER BY created_at DESC',user.id);if(user.role==='staff')return db.query('SELECT * FROM appointments WHERE department=? ORDER BY created_at DESC',user.department);return db.query("SELECT * FROM appointments ORDER BY created_at DESC")});
  register('POST','/api/appointments',async({user,data})=>{
   guard(user,['student']);const when=new Date(data.when),department=canonicalDepartment(data.department);if(!Number.isFinite(+when)||+when<Date.now())throw new HttpError(400,'Choose a future appointment');if(!await db.one('SELECT id FROM departments WHERE id=?',department))throw new HttpError(400,'Invalid department');const appointment={id:id(),user_id:user.id,department,requested_at:when.toISOString(),status:'requested',note:typeof data.note==='string'?data.note.trim().slice(0,500):'',created_at:now()};await db.query('INSERT INTO appointments VALUES (?,?,?,?,?,?,?)',...Object.values(appointment));return appointment;
  });
@@ -139,7 +140,7 @@ export async function installGp2(ctx){
      const inserted=await tx.query('INSERT INTO job_events VALUES (?,?,?,?) ON CONFLICT (event_key) DO NOTHING RETURNING event_key',key,t.id,type+'.'+kind,now());if(!inserted.length)continue;
      await s.history(tx,t.id,'system',type+'.'+kind,{deadline,department:t.department_id});
      let recipients=await s.staffFor(tx,t);
-     if(kind==='escalated'&&!sensitive(t.category)&&!sensitive(t.department_id))recipients=recipients.filter(u=>u.role==='admin');
+     if(kind==='escalated')recipients=recipients.filter(u=>u.role==='admin');
      for(const u of recipients)await s.notify(tx,u.id,(kind==='escalated'?'Overdue ticket escalated / تصعيد طلب متأخر':'Ticket deadline approaching / اقترب موعد الطلب'),key);
     }
    }
