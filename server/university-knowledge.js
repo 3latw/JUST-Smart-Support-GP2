@@ -33,7 +33,7 @@ const entries=[
    'The e-learning support guide links videos for submitting assignments and contacting instructors. Open its Videos section; use your course page for assignment-specific requirements.']],
  ['teams-guide','account',help,
   ['دليل تيمز ومنصة الامتحانات','Teams and online examination guides'],
-  [['تيمز','teams','oe'],['دليل','شرح','فيديو','تعلم','امتحان','guide','video']],
+  [['تيمز','teams','oe'],['دليل','شرح','فيديو','تعلم','امتحان','جوله','guide','video']],
   ['شرح برنامج تيمز','بدي دليل للتيمز','جولة بمنصة OE','Teams tutorial video'],
   ['دليل التعلم الإلكتروني فيه فيديوهات Microsoft Teams وجولة في منصة OE للامتحانات. اختر الفيديو المناسب من قسم الفيديوهات.',
    'The e-learning support guide links Microsoft Teams videos and a tour of the OE exam platform in its Videos section.']],
@@ -63,7 +63,7 @@ const entries=[
    'The course schedule legend is green = available, yellow = closed, red = cancelled. Check the section status in the current results.']],
  ['schedule-live','schedule',schedule,
   ['المقاعد ومواعيد المساقات الحالية','Current course seats and times'],
-  [['مقعد','شعبه','مسجلين','مدرس','محاضره'],['كم','هسا','الان','حاليا','باقي','الساعه','current','now','available','when']],
+  [['مقعد','شعبه','مسجلين','مدرس','محاضره'],['كم','هسا','الان','حاليا','حالي','باقي','الساعه','current','now','available','when']],
   ['كم مقعد فاضي هسا بالمادة','شو وقت محاضرة المساق الحالي','مين مدرس المساق هذا الفصل','current available seats in course'],
   ['ما عندي اتصال لحظي ببيانات الشعب، فلا أقدر أؤكد عدد المقاعد أو وقت مساق معيّن الآن. افتح الجدول الدراسي، وحدد الفصل والكلية والقسم ثم «استعلام»، وراجع صف المساق والشعبة. إذا أرسلت تفاصيل النتيجة بقدر أشرحها لك.',
    'I do not have a live connection to section data, so I cannot confirm current seat counts or a particular course time. Select the semester, faculty and department in Course Schedule, then Inquire and check the course and section row. Share the result if you need help interpreting it.']],
@@ -87,7 +87,7 @@ const entries=[
    'IT helpdesk: +962 2 7201000 extension 500. Its published walk-up location is D1-L0, Engineering Buildings. The Help page also links to the official support ticket system.']],
  ['it-services','account',website+'/centers/cic/Pages/Services.aspx',
   ['خدمات مركز الحاسوب والبريد والبرامج','IT accounts, email and software services'],
-  [['حاسوب','اوفيس','onedrive','outlook','برامج','software'],['خدمه','تحميل','تنزيل','برامج','office','download','services']],
+  [['حاسوب','اوفيس','onedrive','outlook','برامج','software'],['مركز','خدمه','تحميل','تنزيل','برامج','office','download','services']],
   ['شو خدمات مركز الحاسوب','وين احمل اوفيس من الجامعة','Office software downloads university'],
   ['دليل خدمات مركز الحاسوب يجمع الحسابات وكلمات المرور والشبكات والبريد وMicrosoft Office وOneDrive والبرامج. افتح القسم المناسب للاطلاع على طريقة الحصول على الخدمة.',
    'The IT services directory covers accounts, passwords, networking, email, Microsoft Office, OneDrive and software. Open the relevant category for its service instructions.']],
@@ -147,7 +147,7 @@ const entries=[
    'Maharat open online courses are at https://open.just.edu.jo/, linked in the homepage resources. Check each course’s page for its conditions.']],
  ['calendar','registration',website+'/calendar',
   ['التقويم الأكاديمي ومواعيد التسجيل','Academic calendar and registration dates'],
-  [['تقويم','عطله','تسجيل'],['موعد','متي','يبدا','calendar','registration','date']],
+  [['تقويم','عطله','تسجيل'],['اكاديمي','موعد','متي','يبدا','calendar','registration','date']],
   ['وين التقويم الاكاديمي','متى يبدا التسجيل هذا الفصل','academic calendar registration dates'],
   ['المواعيد المعتمدة تُراجع من التقويم الأكاديمي المرتبط بالصفحة الرئيسية. اختر السنة والفصل المناسبين؛ ما عندي تأكيد لحظي لموعد التسجيل الخاص بك.',
    'Check the academic calendar linked from the homepage for official dates. Use the relevant year and semester; I cannot confirm your individual live registration appointment.']],
@@ -156,7 +156,7 @@ const entries=[
 // Additional lexical concepts complement the bilingual helpdesk vocabulary.
 // This is explainable retrieval with spelling tolerance, not an embedding model.
 const aliases=[
- ['تطبيق','application','app','التطبيق'],['دليل','شرح','يشرح','يشرحلي','اشرحلي','manual','tutorial'],
+ ['تطبيق','application','app','التطبيق'],['دليل','شرح','يشرح','يشرحلي','اشرحلي','استخدام','استخدم','manual','tutorial'],
  ['تسليم','اسلم','اسلمه','تسلم','submit','submitting','submission'],
  ['قاعه','بقاعده','قاعة','room'],['مدرس','دكتور','instructor','teacher'],
  ['مقعد','مقاعد','seat','seats'],['مفتوح','مفتوحه','open'],
@@ -168,7 +168,8 @@ const aliases=[
  ['لون','اللون','الوان','colour','color'],['دعم','مساعده','support','help'],
  ['تواصل','contact'],['بيت','بالبيت','منزلي','home'],['كم','how many','how long'],
  ['رف','الرف','عالرف','رفوف','shelf','shelves'],['كتاب','books'],['خريطه','خرائط','maps','map'],
- ['شعبه','سكاشن'],['تلفون','تلفونات','هواتف','ارقام'],['جدول','بجدول'],['بريد','ابعث ايميل']
+ ['شعبه','سكاشن'],['تلفون','تلفونات','هواتف','ارقام'],['جدول','بجدول','schedule','timetable'],['بريد','ابعث ايميل'],
+ ['تحميل','احمل','حمل','download'],['حالي','الحالي','current'],['تقويم','calendar'],['تسجيل','registration','register'],['موعد','dates']
 ];
 const equivalent=new Map(aliases.flatMap(([canonical,...variants])=>[canonical,...variants].map(variant=>[variant,canonical])));
 function terms(text){
@@ -226,3 +227,4 @@ export function matchUniversityKnowledge(question,lang='ar'){
 }
 
 export const universityKnowledgeManifest=indexed.map(({id,url,titles,checkedAt})=>({id,url,title:titles[0],checkedAt}));
+export const universityKnowledgeQuestions=entries.flatMap(([id,,url,,,examples])=>examples.map(question=>({topic:id,question,url})));

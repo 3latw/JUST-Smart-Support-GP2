@@ -1,9 +1,12 @@
 import {asksTiming,interpretSupportTurn,mentionsLearning,supportGuidance} from './assistant-guidance.js';
 import {justKnowledgeDocuments,justReferences} from './just-guides.js';
 import {candidateJustCases,findJustCase,matchJustCases} from './just-cases.js';
-import {safeTicketSummary,studentTopic,supportDepartments,supportOutcome} from './student-support.js';
+import {normalizeSupportText,safeTicketSummary,studentTopic,supportDepartments,supportOutcome} from './student-support.js';
 import {asksForTerm,indexKnowledge,searchKnowledge} from './knowledge-search.js';
 import {matchUniversityKnowledge} from './university-knowledge.js';
+import {socialConversation} from './social-conversation.js';
+import {campusDirectoryAnswer} from './campus-directory.js';
+import {matchStudentLifeKnowledge} from './student-life-knowledge.js';
 
 export const categories={
  registration:['register','registration','enroll','withdraw','تسجيل','انسحاب','سحب','إضافة','اضافه'],
@@ -49,6 +52,12 @@ function modelReply(content){
 }
 
 export async function answer(question,docs,config={}){
+ const social=socialConversation(question,config.lang);
+ if(social?.answer)return {answer:social.answer,sources:[],links:[],mode:'conversation',category:'general',support:{department:config.lang==='en'?'General':'عام',status:'answered',offerTicket:false}};
+ if(social?.question){
+  const response=await answer(social.question,docs,config);
+  return {...response,answer:social.prefix+'\n\n'+response.answer};
+ }
  const history = Array.isArray(config.history) ? config.history.slice(-6)
   .filter(turn => ['user','assistant'].includes(turn?.role) && typeof turn.content === 'string')
   .map(turn => ({role:turn.role,content:turn.content.trim().slice(0,450)})) : [];
@@ -98,7 +107,7 @@ export async function answer(question,docs,config={}){
   const department=supportDepartments[proposed][ar?0:1];
   const status = explicitOutcome || outcome;
   const offerTicket = status !== 'resolved';
-  const canDraft = offerTicket && !sensitiveCategory(proposed);
+  const canDraft = offerTicket && !sensitiveCategory(proposed) && !sensitiveCategory(currentCategory) && !sensitiveCategory(category);
   const isNewIssue = !chosenCase && (knownCase || currentCategory !== 'general') && currentCategory !== previousCategory;
   const relevantQuestions = isNewIssue ? [question] : [...previousQuestions.slice(-2),question];
   const links=offerTicket ? referencesFor(proposed,matchedCase).map(({title,url})=>({title,url})) : [];
@@ -114,14 +123,16 @@ export async function answer(question,docs,config={}){
  if (explicitOutcome==='resolved') return finish({answer:ar?'تمام، منيح إنها زبطت. إذا صار معك إشي ثاني احكيلي.':'Glad it worked. Let me know if anything else comes up.',sources:[],mode:'guidance'},'resolved');
  const referenceFollowup=/^(?:طيب\s+)?(?:شو|وين|ايش)\s+(?:ال)?رابط(?:ه|ها|هم)?[؟?!.\s]*$|^(?:what(?:'s| is)|where is) (?:the |its )?link[?!.\s]*$/i.test(normalize(question));
  const knowledgeQuestion=referenceFollowup && previousQuestions.length ? previousQuestions.at(-1) : question;
- const universityHit=!mentionsDemo(question) && !sensitiveCategory(category)
-  ? matchUniversityKnowledge(knowledgeQuestion,lang) : null;
+ const universityHit=!mentionsDemo(question) && !programmingQuestion
+  ? matchStudentLifeKnowledge(normalizeSupportText(knowledgeQuestion),lang)
+   || campusDirectoryAnswer(knowledgeQuestion,lang)
+   || (!sensitiveCategory(category)?matchUniversityKnowledge(knowledgeQuestion,lang):null) : null;
  if(universityHit && (!explicitOutcome || /-(?:contact|help)$|^complaints-/.test(universityHit.id))){
   // Admin-maintained approved content can supersede a dated bundled summary.
   const approved=retrieve(knowledgeQuestion,docs,{requireEvidence:true});
   if(approved.length)return finish({answer:approved.map(source=>source.excerpt).join('\n\n'),sources:approved,mode:'retrieval'},'answered',undefined,{category:universityHit.department,sources:[]});
   const response=finish({answer:universityHit.answer,sources:[universityHit.source],mode:'official-knowledge'},'answered',undefined,{category:universityHit.department,sources:[]});
-  return {...response,links:[universityHit.link]};
+  return {...response,links:universityHit.links||[universityHit.link]};
  }
  if (termRequest && !programmingQuestion && !mentionsDemo(question)) {
   const [term]=searchKnowledge(question,officialKnowledge[lang].terms,{requireEvidence:true});

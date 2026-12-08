@@ -189,7 +189,7 @@ const screens={
    const links=turn.links?.length ? el('ul',{class:'assistant-links','aria-label':tx('روابط من موقع الجامعة','Official university links')},
     ...turn.links.map(({title,url})=>el('li',{},el('a',{href:url,target:'_blank',rel:'noopener noreferrer'},title)))) : null;
    const support=turn.support;
-   const next=support ? el('div',{class:'assistant-next-step'},
+   const next=support?.offerTicket ? el('div',{class:'assistant-next-step'},
     el('span',{class:'assistant-department'},tx('القسم المقترح','Suggested department'),el('b',{},support.department)),
     support.offerTicket ? p(tx('إذا ما فادك الحل، جهّز طلب دعم للقسم المقترح.','If the solution didn’t help, prepare a support ticket for the suggested department.'),'muted') : null,
     support.offerTicket ? btn(tx('جهّز طلب دعم','Prepare a support ticket'),()=>{

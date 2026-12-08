@@ -38,10 +38,14 @@ test('verified university answers handle Arabic paraphrases and English with sou
 test('university corpus does not invent live records, unfamiliar facts, or hijack unrelated questions',async()=>{
  const live=await answer('كم مقعد فاضي هسا بتراكيب البيانات؟',[]);
  assert.doesNotMatch(live.answer,/باقي\s*\d|available\s*\d/i);
- for(const question of ['اشرح recursion في بايثون','ما هي عاصمة البرازيل','كم معدلي الفصلي؟']){
+ for(const question of ['اشرح recursion في بايثون','ما هي عاصمة البرازيل']){
   const response=await answer(question,[]);
   assert.ok(!response.sources.some(source=>source.checkedAt),question);
  }
+ const personal=await answer('كم معدلي الفصلي؟',[]);
+ assert.match(personal.answer,/ما عندي وصول/);
+ assert.doesNotMatch(personal.answer,/معدلك\s*\d|GPA is\s*\d/i);
+ assert.ok(personal.links.some(link=>link.url.includes('/stuservices')));
  const resolved=await answer('زبط',[],{history:[{role:'user',content:'كيف افتح تطبيق مودل'}]});
  assert.equal(resolved.support.status,'resolved');
 });
